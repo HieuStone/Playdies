@@ -69,8 +69,8 @@ export function parentHome(ctx, data) {
           <small>Chơi gần nhất: ${ago(k.lastPlayed)}</small></div>
         <button class="btn green sm" data-id="${k.id}">Tiến độ & quà ▶</button></div>`).join('')}</div>`
       : '<p class="par-note">Chưa có bé nào. Hãy tạo tài khoản cho bé bên dưới để bé bắt đầu chơi nhé!</p>'}
-    <h2>➕ Thêm bé</h2>
-    <form class="panel" id="af" autocomplete="off">
+    <div class="row"><button class="btn green" id="showadd">➕ Thêm bé</button></div>
+    <form class="panel" id="af" autocomplete="off" hidden>
       <p class="par-note">Tạo tài khoản cho bé. Bé dùng tên đăng nhập và mật khẩu này để vào chơi (bé không tự tạo tài khoản được).</p>
       <label>Tên của bé</label><input id="cn" maxlength="20" placeholder="Ví dụ: Na">
       <label>Chọn bạn đồng hành</label><div class="avatars">${AVATARS.map((a, i) => `<button type="button" class="av ${i ? '' : 'on'}" data-a="${a}">${tw(a)}</button>`).join('')}</div>
@@ -84,6 +84,7 @@ export function parentHome(ctx, data) {
         <input id="lu" placeholder="Tên đăng nhập của bé" autocapitalize="none"><label>Mật khẩu của bé</label><input id="lp" type="password" autocomplete="off">
         <div class="err" id="lerr"></div><div class="row"><button class="btn blue">Thêm bé ▶</button></div></form></details>`);
   let avatar = AVATARS[0];
+  $('#showadd', el).onclick = () => { const f = $('#af', el); f.hidden = !f.hidden; if (!f.hidden) { $('#cn', el).focus(); f.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); } };
   $$('.av', el).forEach(b => b.onclick = () => { avatar = b.dataset.a; $$('.av', el).forEach(x => x.classList.toggle('on', x === b)); });
   $('#out', el).onclick = async () => { try { await call('POST', '/api/parent/logout'); } catch { /* bỏ qua */ } ctx.onLogout(); };
   $$('.par-kid .btn', el).forEach(b => b.onclick = () => childDashboard(ctx, data, +b.dataset.id));

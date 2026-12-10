@@ -55,3 +55,4 @@
 .par-link summary{cursor:pointer;font-weight:800;text-align:center}
 .par-link form{margin-top:8px}
 @media(max-width:520px){.par-kid{flex-wrap:wrap}}
+.panel[hidden]{display:none}
