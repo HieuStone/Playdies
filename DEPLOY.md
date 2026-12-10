@@ -21,7 +21,7 @@ Game cần **một tiến trình Node chạy liên tục** (SQLite + phòng ch�
 1. Vào https://dashboard.render.com → **New → Blueprint** → kết nối GitHub và chọn repo `HieuStone/Playdies`.
 2. Render đọc `render.yaml`, tạo web service Docker + ổ đĩa 1GB gắn vào `/data`. Bấm **Apply**.
 3. Xong có địa chỉ `https://pippo-adventure.onrender.com`. Từ giờ mỗi lần `git push` lên `main`, Render tự build và deploy lại.
-4. Gói `starter` (khoảng 7 USD/tháng) mới có ổ đĩa bền. Gói free không có ổ đĩa nên `data.db` sẽ mất mỗi lần deploy/khởi động lại.
+4. Hiện `render.yaml` dùng gói **free**: không có ổ đĩa bền nên `data.db` (tài khoản, tiến độ) mất mỗi lần deploy hoặc khởi động lại; dịch vụ ngủ sau 15 phút không có người vào (lần mở đầu tiên chậm ~30 giây, phòng chạy đua đang mở cũng mất). Muốn giữ dữ liệu thì đổi `plan: starter` (khoảng 7 USD/tháng), bỏ chú thích khối `disk` và `DB_FILE: /data/data.db` trong `render.yaml`.
 
 ## Cách 2b: Dịch vụ container khác (Railway, Fly.io…)
 

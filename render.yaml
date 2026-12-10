@@ -1,20 +1,23 @@
 # Render Blueprint: Dashboard -> New -> Blueprint -> chọn repo này. Sau đó mỗi lần push lên main, Render tự build và deploy lại.
+# Đang dùng gói FREE: không có ổ đĩa bền => data.db (tài khoản, tiến độ) mất mỗi lần deploy/khởi động lại, và dịch vụ ngủ sau 15 phút không có người vào.
+# Khi muốn giữ dữ liệu: đổi plan thành starter, bỏ chú thích khối disk và biến DB_FILE bên dưới.
 services:
   - type: web
     name: pippo-adventure
     runtime: docker
-    plan: starter            # gói free không có ổ đĩa bền => mất data.db mỗi lần deploy
+    plan: free
     region: singapore        # gần Việt Nam
     autoDeployTrigger: commit
     healthCheckPath: /
-    numInstances: 1          # phòng chạy đua nằm trong bộ nhớ nên chỉ chạy 1 instance
-    disk:
-      name: data
-      mountPath: /data       # data.db (tài khoản, tiến độ) nằm ở đây
-      sizeGB: 1
+    # disk:
+    #   name: data
+    #   mountPath: /data
+    #   sizeGB: 1
     envVars:
+      # - key: DB_FILE
+      #   value: /data/data.db
       - key: DB_FILE
-        value: /data/data.db
+        value: /tmp/data.db
       - key: COOKIE_SECURE
         value: "1"
       - key: TRUST_PROXY
