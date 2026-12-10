@@ -16,7 +16,14 @@ Game cần **một tiến trình Node chạy liên tục** (SQLite + phòng ch�
 4. Sao lưu: tắt app (`docker compose stop app`) rồi chép file `data.db` trong volume `data`, ví dụ
    `docker run --rm -v playdies_data:/d -v $PWD:/b alpine cp /d/data.db /b/data.db.bak`; xong `docker compose start app`.
 
-## Cách 2: Dịch vụ container (Railway, Render, Fly.io…)
+## Cách 2a: Render (tự deploy từ GitHub, có sẵn `render.yaml`)
+
+1. Vào https://dashboard.render.com → **New → Blueprint** → kết nối GitHub và chọn repo `HieuStone/Playdies`.
+2. Render đọc `render.yaml`, tạo web service Docker + ổ đĩa 1GB gắn vào `/data`. Bấm **Apply**.
+3. Xong có địa chỉ `https://pippo-adventure.onrender.com`. Từ giờ mỗi lần `git push` lên `main`, Render tự build và deploy lại.
+4. Gói `starter` (khoảng 7 USD/tháng) mới có ổ đĩa bền. Gói free không có ổ đĩa nên `data.db` sẽ mất mỗi lần deploy/khởi động lại.
+
+## Cách 2b: Dịch vụ container khác (Railway, Fly.io…)
 
 Trỏ vào repo (có sẵn `Dockerfile`), gắn **volume bền** vào `/data`, mở cổng 3000. Nền tảng tự cấp HTTPS; giữ nguyên biến `COOKIE_SECURE=1`, `TRUST_PROXY=1`. Chỉ chạy **1 instance** (phòng chạy đua nằm trong bộ nhớ).
 
