@@ -1,0 +1,297 @@
+[
+ {
+  "severity": "high",
+  "file": "dialogues",
+  "world": "g7-energy",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "Open the window and the door all day.",
+  "new": "Keep the air conditioner on all day.",
+  "reason": "Đáp án \"sai\" \"Open the window and the door all day.\" thực ra là cách tiết kiệm điện hợp lý (lấy sáng/gió tự nhiên) nên bé trả lời đúng có thể bị tính sai. Đổi thành hành vi rõ ràng lãng phí điện."
+ },
+ {
+  "severity": "high",
+  "file": "worlds",
+  "world": "g7-energy",
+  "path": [
+   "words",
+   "3",
+   "art"
+  ],
+  "old": null,
+  "new": "",
+  "reason": "\"lightning\" là danh từ không đếm được: tự động ghép thành \"I can see a lightning in the picture\" (sai ngữ pháp). Đặt art rỗng -> \"I can see lightning in the picture.\""
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-summer-bag",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "In an ice cream.",
+  "new": "In a hat.",
+  "reason": "Đáp án sai \"In an ice cream.\" sai ngữ pháp (trẻ đọc phải câu lỗi). Thay bằng câu đúng ngữ pháp nhưng rõ ràng sai nghĩa."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g6-school",
+  "path": [
+   "sentence"
+  ],
+  "old": "There is {art} {w} at my new school.",
+  "new": "Look! There is {art} {w}.",
+  "reason": "Mẫu \"There is a school at my new school\" (từ school) vô nghĩa; \"There is some homework at my new school\" và \"a lunchbox/bicycle at my school\" cũng gượng. Dùng câu trung tính."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g6-school",
+  "path": [
+   "sentenceVi"
+  ],
+  "old": "Ở trường mới của tôi có {vi}.",
+  "new": "Nhìn kìa! Có {vi}.",
+  "reason": "Đi kèm việc đổi sentence của g6-school."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g6-green",
+  "path": [
+   "words",
+   "6"
+  ],
+  "old": {
+   "en": "earth",
+   "vi": "Trái Đất",
+   "img": "1f30d",
+   "art": "the"
+  },
+  "new": null,
+  "reason": "Từ \"earth\" (art=the) ghép thành \"I can see the earth in the green park\" - không hợp nghĩa (Trái Đất không nằm TRONG công viên); \"en\" nên là \"Earth\" viết hoa. Đề xuất thay từ (vd. \"globe\"/\"flower\") hoặc đổi mẫu câu; không sửa được bằng một giá trị đơn giản."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-health",
+  "path": [
+   "words",
+   "11"
+  ],
+  "old": {
+   "en": "virus",
+   "vi": "vi rút",
+   "img": "1f9a0"
+  },
+  "new": null,
+  "reason": "\"I can see a virus in the clinic\" - vi rút không nhìn thấy được. Cân nhắc thay từ khác (vd. \"nurse\") hoặc bỏ khỏi mẫu \"I can see\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g5-classroom",
+  "path": [
+   "words",
+   "3",
+   "img"
+  ],
+  "old": "1f9ee",
+  "new": null,
+  "reason": "Hình 1f9ee là bàn tính (abacus), không phải máy tính bỏ túi (calculator). Cần hình khác nếu có (Twemoji không có emoji máy tính bỏ túi; có thể dùng 1f4f1 hoặc chấp nhận)."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "g5-classroom",
+  "path": [
+   "0",
+   "words"
+  ],
+  "old": [
+   "crayon",
+   "paintbrush"
+  ],
+  "new": [
+   "crayon"
+  ],
+  "reason": "\"paintbrush\" không xuất hiện trong đoạn hội thoại này."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-films",
+  "path": [
+   "words",
+   "0",
+   "vi"
+  ],
+  "old": "phù thủy nam",
+  "new": "pháp sư",
+  "reason": "\"wizard\" thường dịch là \"pháp sư/ông phù thủy\"; \"phù thủy nam\" gượng."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g8-tech",
+  "path": [
+   "words",
+   "11",
+   "en"
+  ],
+  "old": "dna",
+  "new": "DNA",
+  "reason": "Viết tắt phải viết hoa: DNA (lưu ý kiểm tra game có so khớp chữ thường không)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g5-future-jobs",
+  "path": [
+   "words",
+   "11",
+   "vi"
+  ],
+  "old": "thợ chụp ảnh",
+  "new": "nhiếp ảnh gia",
+  "reason": "\"photographer\" tự nhiên hơn là \"nhiếp ảnh gia\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g6-tv",
+  "path": [
+   "words",
+   "5",
+   "vi"
+  ],
+  "old": "khán giả xem",
+  "new": "người xem",
+  "reason": "\"khán giả xem\" thừa chữ; \"viewer\" = \"người xem\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-music",
+  "path": [
+   "sentence"
+  ],
+  "old": "I can see {art} {w} in the art room.",
+  "new": "I can see {art} {w} in the hall.",
+  "reason": "Nhạc cụ (piano, trumpet...) và \"in the art room\" không khớp; thế giới là Sảnh âm nhạc và mỹ thuật."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-music",
+  "path": [
+   "sentenceVi"
+  ],
+  "old": "Tôi thấy {vi} trong phòng nghệ thuật.",
+  "new": "Tôi thấy {vi} trong sảnh.",
+  "reason": "Đi kèm đổi sentence của g7-music."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "g6-cities",
+  "path": [
+   "1",
+   "turns",
+   "2",
+   "choices",
+   "0"
+  ],
+  "old": "They are in my bag.",
+  "new": "They are right here with me.",
+  "reason": "\"Ticket và suitcase ... in my bag\" vô lý (va li không nằm trong túi)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g5-stories",
+  "path": [
+   "words",
+   "3",
+   "img"
+  ],
+  "old": "1f997",
+  "new": null,
+  "reason": "Hình 1f997 là con dế (cricket), không phải châu chấu."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g5-sights",
+  "path": [
+   "words",
+   "0",
+   "img"
+  ],
+  "old": "26e9",
+  "new": null,
+  "reason": "Hình 26e9 là đền thờ Shinto Nhật Bản, dễ gây hiểu nhầm cho \"pagoda\" (chùa). Không có emoji chùa Việt tốt hơn."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g6-cities",
+  "path": [
+   "words",
+   "7",
+   "img"
+  ],
+  "old": "26d1",
+  "new": null,
+  "reason": "Hình 26d1 là mũ cứu hộ có chữ thập, không phải mũ bảo hiểm xe máy."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g6-house",
+  "path": [
+   "words",
+   "3",
+   "img"
+  ],
+  "old": "1f6b0",
+  "new": null,
+  "reason": "Hình 1f6b0 là biểu tượng nước uống được, không minh họa bồn rửa."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g9-past",
+  "path": [
+   "words",
+   "9",
+   "img"
+  ],
+  "old": "1f6fa",
+  "new": null,
+  "reason": "Hình 1f6fa là xe xích lô máy (auto rickshaw), không phải xích lô đạp của Việt Nam."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g8-ethnic",
+  "path": [
+   "words",
+   "8",
+   "img"
+  ],
+  "old": "1f38d",
+  "new": null,
+  "reason": "Hình 1f38d là trang trí tre Nhật (kadomatsu), hơi lệch so với \"bamboo\"."
+ }
+]

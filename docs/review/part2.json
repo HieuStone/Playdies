@@ -1,0 +1,1040 @@
+[
+ {
+  "severity": "high",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "No, I haven't. I only saw it on TV tomorrow.",
+  "new": "Yes, it is. It's very sunny today.",
+  "reason": "Câu \"Yes, I have seen a tornado last night\" (đáp án sai [2]) là câu trả lời thật sự hợp lý với \"Have you ever seen...\" (chỉ sai thì); bé trả lời đúng có thể bị tính sai. Thay cả hai đáp án sai bằng câu sai rõ ràng."
+ },
+ {
+  "severity": "high",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "Yes, I have seen a tornado last night.",
+  "new": "No, I am. It is a pencil case.",
+  "reason": "Xem mục trước: đáp án sai [2] \"Yes, I have seen a tornado last night.\" gần như là câu trả lời đúng."
+ },
+ {
+  "severity": "high",
+  "file": "worlds",
+  "world": "g4-weekend",
+  "path": [
+   "words",
+   "4",
+   "en"
+  ],
+  "old": "clean house",
+  "new": "clean the house",
+  "reason": "\"At the weekend, we clean house\" sai ngữ pháp (thiếu mạo từ). Nhớ cập nhật mảng words của hội thoại D2."
+ },
+ {
+  "severity": "high",
+  "file": "worlds",
+  "world": "g4-weekend",
+  "path": [
+   "words",
+   "5",
+   "en"
+  ],
+  "old": "visit zoo",
+  "new": "visit the zoo",
+  "reason": "\"we visit zoo\" sai ngữ pháp, cần \"the zoo\"."
+ },
+ {
+  "severity": "high",
+  "file": "dialogues",
+  "world": "g4-weekend",
+  "path": [
+   "2",
+   "words",
+   "1"
+  ],
+  "old": "clean house",
+  "new": "clean the house",
+  "reason": "Đồng bộ với đổi en \"clean house\" -> \"clean the house\" (words của đoạn phải khớp en)."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-countryside",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "He feeding the cattle.",
+  "new": "He is riding a camel.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-countryside",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, we are. We grows oranges.",
+  "new": "Yes, we are. We grow oranges.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-countryside",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "They crossing a ferry.",
+  "new": "They ride a camel to the mountain.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-countryside",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "They flew them tomorrow.",
+  "new": "They fly them in the kitchen.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "We should have stayed at home tomorrow.",
+  "new": "We should fly a kite in the wind.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "0",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "It warns danger to people about.",
+  "new": "It means lunch is ready at school.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "It may causes a tsunami.",
+  "new": "It may cause a big birthday party.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "It is a strong tsunami yesterday.",
+  "new": "It is a strong pencil.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "Because heavy rain make the soil to slide down.",
+  "new": "Because the soil likes to dance on the road.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "Yes, they did. They come by helicopter yesterday.",
+  "new": "Yes, they did. They came by submarine.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "We should putting a flashlight, water and some food.",
+  "new": "We should put a big television in it.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-disasters",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "It is in the kitchen yesterday.",
+  "new": "It is in the kitchen.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "We can planting more trees and use less plastic.",
+  "new": "We can throw rubbish into the river.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "It release toxic substance into water.",
+  "new": "It cleans the water for the fish.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I riding a bicycle instead of the motorbike.",
+  "new": "I drive a big car instead of the bicycle.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I have a small carbon footprint yesterday.",
+  "new": "I have a small bag.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "We can turning off the bulb when we leave.",
+  "new": "We can use more plastic bags.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "1",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "Because it are clean and renewable.",
+  "new": "Because it is dirty and it runs out.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Because they are harm sea animals like dugongs.",
+  "new": "Because they are good food for dugongs.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Put it on the recycling bin yesterday.",
+  "new": "Throw it into the river.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g8-environment",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "Put it in recycling the bin.",
+  "new": "Put it in the kitchen sink.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I go to an island yesterday.",
+  "new": "I will go to an island next week.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I will went to a beach last summer.",
+  "new": "I'm going to a beach next summer.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "We take a sailboat yesterday.",
+  "new": "We will take a sailboat tomorrow.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "We are taking a sailboat last week.",
+  "new": "We are taking a sailboat now.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I did have. It is breathtaking.",
+  "new": "Yes, I do. It is breathtaking.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "No, I haven't watch it.",
+  "new": "No, I haven't. It was breathtaking.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Because the scenery are majesty.",
+  "new": "Because the scenery is boring and ugly.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "We should to take a backpack, a map and water.",
+  "new": "We should take a big snowman and a heater.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "We took a backpack because desert.",
+  "new": "We should take a swimming pool.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "No, it doesn't. We could got lost.",
+  "new": "Yes, it is. We always find the way.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "See the rainbow over the beach are the best part.",
+  "new": "Doing homework on the sofa was the best part.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-wonders",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "The best part is yesterday.",
+  "new": "The best part is a big yellow bus.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I like. I'd love to travel to the Moon by rocket.",
+  "new": "No, I wouldn't. I'd love to travel to the Moon by rocket.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "Yes, I am. I'd love to be travel to the Moon.",
+  "new": "Yes, I would. I'd love to travel to the Moon by bicycle.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "They launch by a powerful rocket.",
+  "new": "They are driven by a big bus.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "They are launching with a Moon yesterday.",
+  "new": "They go there by bicycle.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "We can seeing stars, planets and galaxies.",
+  "new": "We can see the sandwiches on the Moon.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "No, I didn't, but I'd love to saw one.",
+  "new": "Yes, I do. I'd love to see one.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "They helps us forecast the weather.",
+  "new": "They help us cook dinner and wash clothes.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "I'm not sure, but scientists still searching.",
+  "new": "No, I don't. Planets are made of cheese.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "I will said hello and took a photo.",
+  "new": "I would eat my pencil case.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-planet",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "I would to say hello.",
+  "new": "I would turn into a banana.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I usually taking the metro because it fast.",
+  "new": "I usually fly a rocket because it is cheap.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I usually get around yesterday by taxi.",
+  "new": "I usually get around by swimming in the river.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Because it usually congested.",
+  "new": "Because it is cheap and always empty.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "It are a skyscraper near the river.",
+  "new": "It's a small tent near the river.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "We'll to stay at a hotel near stadium.",
+  "new": "We'll stay in a tent on the bridge.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "We stayed in the stadium tomorrow.",
+  "new": "We stayed at a hotel last year.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "There is many public amenities like mall and cinema.",
+  "new": "There are no cinemas, no malls and no hospitals.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g9-city",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "It is a bad hygiene.",
+  "new": "It is very noisy and I hate it.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "x-music",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "npc"
+  ],
+  "old": "Where can we listen to music at home?",
+  "new": "What can we use to listen to music at home?",
+  "reason": "Câu NPC dùng \"Where\" nhưng đáp án là \"We can use a radio\" (dụng cụ, không phải nơi chốn); vi cũng hỏi \"bằng gì\". Sửa thành \"What can we use...\"."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-rooms",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "In the kitchen.",
+  "new": "In the bathroom.",
+  "reason": "\"In the kitchen\" cũng có thể là câu trả lời đúng (nhiều nhà có ti vi trong bếp), bé trả lời hợp lý vẫn bị tính sai. Đổi thành nơi rõ ràng không xem ti vi."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g4-party",
+  "path": [
+   "sentenceVi"
+  ],
+  "old": "Bạn có muốn ăn {vi} không?",
+  "new": "Bạn có muốn {vi} không?",
+  "reason": "\"Bạn có muốn ăn {vi} không?\" vô nghĩa với bóng bay, cây nến, món quà, nước chanh (uống). Bỏ chữ \"ăn\"."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g4-weekend",
+  "path": [
+   "words",
+   "10",
+   "en"
+  ],
+  "old": "water plants",
+  "new": "water the plants",
+  "reason": "\"water plants\" nghe thiếu tự nhiên; \"water the plants\" chuẩn hơn."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g4-clothes",
+  "path": [
+   "words",
+   "0",
+   "vi"
+  ],
+  "old": "váy ngắn",
+  "new": "chân váy",
+  "reason": "\"váy ngắn\" nghĩa là miniskirt; skirt là \"chân váy\" (hợp với câu \"Mình muốn mua chân váy\")."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g4-summer",
+  "path": [
+   "words",
+   "5",
+   "img"
+  ],
+  "old": "1f986",
+  "new": null,
+  "reason": "Hình 1f986 là con vịt, không phải hồ nước (lake) -> gây hiểu nhầm (bé sẽ đoán \"duck\"). Nên đổi hình (vd 1f6f6 xuồng, hoặc 1f3de), Twemoji không có emoji \"hồ\" riêng."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g8-countryside",
+  "path": [
+   "words",
+   "2",
+   "img"
+  ],
+  "old": "1f69c",
+  "new": null,
+  "reason": "Hình 1f69c là máy kéo (tractor), không phải máy gặt; trùng hình với \"tractor\" ở thế giới x-farm. Nên đổi sang hình khác (vd 1f33e đã dùng cho crop) hoặc chấp nhận gần đúng."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g8-environment",
+  "path": [
+   "words",
+   "1",
+   "img"
+  ],
+  "old": "1f9ad",
+  "new": null,
+  "reason": "Hình 1f9ad là con hải cẩu (seal), không phải bò biển (dugong); dễ gây hiểu nhầm (cũng trùng nhân vật hải cẩu Sandy ở g4-summer). Hiện Twemoji không có hình dugong; cân nhắc 1f9ad chấp nhận hoặc đổi từ."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g9-wonders",
+  "path": [
+   "words",
+   "10",
+   "vi"
+  ],
+  "old": "vườn quốc gia",
+  "new": "công viên quốc gia",
+  "reason": "en \"park\" nhưng vi \"vườn quốc gia\" lệch nghĩa so với từ; \"công viên\" hợp với park. Câu: \"the park\" khó khớp \"vườn quốc gia\"; đề xuất vi \"công viên\" (hoặc đổi en thành \"national park\")."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g4-party",
+  "path": [
+   "words",
+   "11",
+   "vi"
+  ],
+  "old": "bánh nhỏ",
+  "new": "bánh cupcake",
+  "reason": "\"bánh nhỏ\" mơ hồ; dùng \"bánh cupcake\" cho rõ nghĩa."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "g4-weekend",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "He is on Monday.",
+  "new": "He is in a red bag.",
+  "reason": "Đáp án sai chứa lỗi ngữ pháp (trẻ sẽ đọc phải); thay bằng câu đúng ngữ pháp nhưng sai nghĩa rõ ràng."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g3-breaktime",
+  "path": [
+   "words",
+   "9",
+   "vi"
+  ],
+  "old": "con quay yo-yo",
+  "new": "cái yo-yo",
+  "reason": "yo-yo là đồ chơi yo-yo, không phải \"con quay\" (con quay là spinning top)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g3-breaktime",
+  "path": [
+   "words",
+   "7",
+   "vi"
+  ],
+  "old": "bài",
+  "new": "bài tây",
+  "reason": "\"bài\" mơ hồ (cũng là bài tập/bài học); \"bài tây\" rõ nghĩa. (Có thể cân nhắc lứa tuổi vì liên tưởng cờ bạc.)"
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "x-fairy",
+  "path": [
+   "words",
+   "10",
+   "vi"
+  ],
+  "old": "phù thủy tốt bụng",
+  "new": "pháp sư",
+  "reason": "wizard là \"pháp sư\"; \"phù thủy\" là witch."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "x-camping",
+  "path": [
+   "2",
+   "words"
+  ],
+  "old": [
+   "flashlight",
+   "canoe",
+   "fishing rod"
+  ],
+  "new": [
+   "flashlight",
+   "canoe"
+  ],
+  "reason": "Từ \"fishing rod\" không xuất hiện trong đoạn hội thoại D2 (chỉ có flashlight, canoe); nếu muốn giữ, thêm câu hỏi về cần câu. Đề xuất tạm bỏ khỏi words."
+ }
+]

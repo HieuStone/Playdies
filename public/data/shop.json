@@ -1,0 +1,421 @@
+{
+  "currency": {
+    "name": "xu",
+    "icon": "1fa99"
+  },
+  "freeBase": [
+    "1f43b",
+    "1f43c",
+    "1f98a",
+    "1f438",
+    "1f42f",
+    "1f428"
+  ],
+  "slots": [
+    {
+      "id": "base",
+      "name": "Bạn đồng hành",
+      "icon": "1f43b"
+    },
+    {
+      "id": "hat",
+      "name": "Mũ",
+      "icon": "1f452"
+    },
+    {
+      "id": "face",
+      "name": "Kính",
+      "icon": "1f453"
+    },
+    {
+      "id": "neck",
+      "name": "Cổ",
+      "icon": "1f9e3"
+    },
+    {
+      "id": "held",
+      "name": "Cầm tay",
+      "icon": "1f388"
+    },
+    {
+      "id": "pet",
+      "name": "Thú cưng nhỏ",
+      "icon": "1f425"
+    },
+    {
+      "id": "bg",
+      "name": "Hào quang",
+      "icon": "1f308"
+    }
+  ],
+  "items": [
+    {
+      "id": "base_penguin",
+      "slot": "base",
+      "name": "Penguin",
+      "vi": "Chim cánh cụt",
+      "img": "1f427",
+      "price": 80
+    },
+    {
+      "id": "base_lion",
+      "slot": "base",
+      "name": "Lion",
+      "vi": "Sư tử",
+      "img": "1f981",
+      "price": 80
+    },
+    {
+      "id": "base_monkey",
+      "slot": "base",
+      "name": "Monkey",
+      "vi": "Khỉ con",
+      "img": "1f435",
+      "price": 80
+    },
+    {
+      "id": "base_rabbit",
+      "slot": "base",
+      "name": "Rabbit",
+      "vi": "Thỏ",
+      "img": "1f430",
+      "price": 60
+    },
+    {
+      "id": "base_cat",
+      "slot": "base",
+      "name": "Cat",
+      "vi": "Mèo",
+      "img": "1f431",
+      "price": 60
+    },
+    {
+      "id": "base_dog",
+      "slot": "base",
+      "name": "Dog",
+      "vi": "Cún",
+      "img": "1f436",
+      "price": 60
+    },
+    {
+      "id": "base_pig",
+      "slot": "base",
+      "name": "Piggy",
+      "vi": "Heo con",
+      "img": "1f437",
+      "price": 60
+    },
+    {
+      "id": "base_mouse",
+      "slot": "base",
+      "name": "Mouse",
+      "vi": "Chuột nhắt",
+      "img": "1f42d",
+      "price": 60
+    },
+    {
+      "id": "base_hamster",
+      "slot": "base",
+      "name": "Hamster",
+      "vi": "Chuột hamster",
+      "img": "1f439",
+      "price": 60
+    },
+    {
+      "id": "base_owl",
+      "slot": "base",
+      "name": "Owl",
+      "vi": "Cú mèo",
+      "img": "1f989",
+      "price": 120
+    },
+    {
+      "id": "base_unicorn",
+      "slot": "base",
+      "name": "Unicorn",
+      "vi": "Kỳ lân",
+      "img": "1f984",
+      "price": 200
+    },
+    {
+      "id": "base_dragon",
+      "slot": "base",
+      "name": "Dragon",
+      "vi": "Rồng con",
+      "img": "1f432",
+      "price": 250
+    },
+    {
+      "id": "hat_cap",
+      "slot": "hat",
+      "name": "Cap",
+      "vi": "Mũ lưỡi trai",
+      "img": "1f9e2",
+      "price": 30
+    },
+    {
+      "id": "hat_sun",
+      "slot": "hat",
+      "name": "Sun hat",
+      "vi": "Mũ rơm",
+      "img": "1f452",
+      "price": 40
+    },
+    {
+      "id": "hat_ribbon",
+      "slot": "hat",
+      "name": "Ribbon",
+      "vi": "Nơ xinh",
+      "img": "1f380",
+      "price": 40
+    },
+    {
+      "id": "hat_top",
+      "slot": "hat",
+      "name": "Top hat",
+      "vi": "Mũ chóp cao",
+      "img": "1f3a9",
+      "price": 80
+    },
+    {
+      "id": "hat_grad",
+      "slot": "hat",
+      "name": "Graduation cap",
+      "vi": "Mũ tốt nghiệp",
+      "img": "1f393",
+      "price": 100
+    },
+    {
+      "id": "hat_crown",
+      "slot": "hat",
+      "name": "Crown",
+      "vi": "Vương miện",
+      "img": "1f451",
+      "price": 200
+    },
+    {
+      "id": "face_glasses",
+      "slot": "face",
+      "name": "Glasses",
+      "vi": "Kính cận",
+      "img": "1f453",
+      "price": 30
+    },
+    {
+      "id": "face_goggles",
+      "slot": "face",
+      "name": "Goggles",
+      "vi": "Kính bơi",
+      "img": "1f97d",
+      "price": 50
+    },
+    {
+      "id": "face_shades",
+      "slot": "face",
+      "name": "Sunglasses",
+      "vi": "Kính râm",
+      "img": "1f576",
+      "price": 70
+    },
+    {
+      "id": "neck_scarf",
+      "slot": "neck",
+      "name": "Scarf",
+      "vi": "Khăn quàng",
+      "img": "1f9e3",
+      "price": 40
+    },
+    {
+      "id": "neck_tie",
+      "slot": "neck",
+      "name": "Tie",
+      "vi": "Cà vạt",
+      "img": "1f454",
+      "price": 50
+    },
+    {
+      "id": "neck_medal",
+      "slot": "neck",
+      "name": "Medal",
+      "vi": "Huy chương",
+      "img": "1f3c5",
+      "price": 80
+    },
+    {
+      "id": "neck_gold",
+      "slot": "neck",
+      "name": "Gold medal",
+      "vi": "Huy chương vàng",
+      "img": "1f947",
+      "price": 120
+    },
+    {
+      "id": "held_balloon",
+      "slot": "held",
+      "name": "Balloon",
+      "vi": "Bóng bay",
+      "img": "1f388",
+      "price": 30
+    },
+    {
+      "id": "held_ball",
+      "slot": "held",
+      "name": "Ball",
+      "vi": "Quả bóng",
+      "img": "26bd",
+      "price": 40
+    },
+    {
+      "id": "held_books",
+      "slot": "held",
+      "name": "Books",
+      "vi": "Chồng sách",
+      "img": "1f4da",
+      "price": 50
+    },
+    {
+      "id": "held_flower",
+      "slot": "held",
+      "name": "Sunflower",
+      "vi": "Hoa hướng dương",
+      "img": "1f33b",
+      "price": 50
+    },
+    {
+      "id": "held_guitar",
+      "slot": "held",
+      "name": "Guitar",
+      "vi": "Đàn ghi-ta",
+      "img": "1f3b8",
+      "price": 60
+    },
+    {
+      "id": "held_palette",
+      "slot": "held",
+      "name": "Paint palette",
+      "vi": "Bảng màu",
+      "img": "1f3a8",
+      "price": 60
+    },
+    {
+      "id": "held_teddy",
+      "slot": "held",
+      "name": "Teddy bear",
+      "vi": "Gấu bông",
+      "img": "1f9f8",
+      "price": 70
+    },
+    {
+      "id": "held_wand",
+      "slot": "held",
+      "name": "Magic wand",
+      "vi": "Đũa phép",
+      "img": "1fa84",
+      "price": 150
+    },
+    {
+      "id": "pet_chick",
+      "slot": "pet",
+      "name": "Chick",
+      "vi": "Gà con",
+      "img": "1f425",
+      "price": 80
+    },
+    {
+      "id": "pet_bee",
+      "slot": "pet",
+      "name": "Bee",
+      "vi": "Ong mật",
+      "img": "1f41d",
+      "price": 90
+    },
+    {
+      "id": "pet_ladybug",
+      "slot": "pet",
+      "name": "Ladybug",
+      "vi": "Bọ rùa",
+      "img": "1f41e",
+      "price": 90
+    },
+    {
+      "id": "pet_butterfly",
+      "slot": "pet",
+      "name": "Butterfly",
+      "vi": "Bướm",
+      "img": "1f98b",
+      "price": 100
+    },
+    {
+      "id": "bg_cloud",
+      "slot": "bg",
+      "name": "Cloud",
+      "vi": "Đám mây",
+      "img": "2601",
+      "price": 40
+    },
+    {
+      "id": "bg_sparkle",
+      "slot": "bg",
+      "name": "Sparkles",
+      "vi": "Lấp lánh",
+      "img": "2728",
+      "price": 60
+    },
+    {
+      "id": "bg_heart",
+      "slot": "bg",
+      "name": "Heart",
+      "vi": "Trái tim",
+      "img": "2764",
+      "price": 80
+    },
+    {
+      "id": "bg_star",
+      "slot": "bg",
+      "name": "Star",
+      "vi": "Ngôi sao",
+      "img": "2b50",
+      "price": 100
+    },
+    {
+      "id": "bg_rainbow",
+      "slot": "bg",
+      "name": "Rainbow",
+      "vi": "Cầu vồng",
+      "img": "1f308",
+      "price": 120
+    }
+  ],
+  "economy": {
+    "starCoins": 5,
+    "bossFirstClear": 20,
+    "replayCoins": 1,
+    "replayDailyCap": 20,
+    "dailyGoalQuests": 3,
+    "dailyGoalCoins": 20,
+    "loginStreak": [
+      10,
+      10,
+      15,
+      15,
+      20,
+      20,
+      50
+    ],
+    "parentGiftMax": 500,
+    "parentGiftDailyMax": 1000,
+    "gameDailyCap": 60,
+    "skateRunCoins": [
+      4,
+      7,
+      10
+    ],
+    "raceRankCoins": [
+      14,
+      9,
+      6,
+      4
+    ],
+    "raceFinishCoins": 2
+  }
+}

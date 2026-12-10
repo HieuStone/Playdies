@@ -1,0 +1,6 @@
+{$DOMAIN} {
+	encode gzip
+	reverse_proxy app:3000 {
+		flush_interval -1   # bắt buộc: phòng chạy đua dùng SSE, không được đệm dữ liệu
+	}
+}

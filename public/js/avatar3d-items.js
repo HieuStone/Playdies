@@ -1,0 +1,70 @@
+// Đồ trang trí 3D. Khóa = id trong shop.json. Mỗi hàm trả về Group đã có sẵn vị trí so với đầu/thân/tay.
+export function makeItems(K) {
+  const { T, sph, cyl, cone, tor, cap, grp, box, ML, GLOW, M, noOl } = K;
+  const star = (r, c, d = 0.1) => {
+    const sh = new T.Shape();
+    for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2 + Math.PI / 2, rr = i % 2 ? r * 0.48 : r; sh[i ? 'lineTo' : 'moveTo'](Math.cos(a) * rr, Math.sin(a) * rr); }
+    sh.closePath();
+    const g = K.geo(new T.ExtrudeGeometry(sh, { depth: d, bevelEnabled: true, bevelThickness: d * 0.4, bevelSize: r * 0.07, bevelSegments: 2 }));
+    g.translate(0, 0, -d / 2);
+    const m = new T.Mesh(g, GLOW(c, 0.45)); m.userData.no = true; return grp(m);
+  };
+  const heart = (s, c) => {
+    const sh = new T.Shape(); sh.moveTo(0, -0.5); sh.bezierCurveTo(-0.95, 0.05, -0.5, 0.75, 0, 0.32); sh.bezierCurveTo(0.5, 0.75, 0.95, 0.05, 0, -0.5);
+    const g = K.geo(new T.ExtrudeGeometry(sh, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.08, bevelSize: 0.06, bevelSegments: 3 })); g.translate(0, 0, -0.11);
+    const m = new T.Mesh(g, GLOW(c, 0.35)); m.userData.no = true; m.scale.setScalar(s); return grp(m);
+  };
+  const ring = (c, r = 0.5) => { const t = tor(r, 0.03, c); t.rotation.x = Math.PI / 2; return t; };
+  const at = (g, x, y, z) => { g.position.set(x, y, z); return g; };
+  const coin = (r, c, x, y, z) => { const m = cyl(r, r, 0.05, c, x, y, z); m.rotation.x = Math.PI / 2; return m; };
+
+  const HATS = { // đáy mũ nằm ở y=0, đặt trên đỉnh đầu
+    hat_cap: () => { const g = grp(sph(1, 0xe5483f, 0, 0.14, 0, 0.7, 0.52, 0.7), cyl(0.68, 0.7, 0.1, 0xc23330, 0, 0.03, 0), sph(0.07, 0xffffff, 0, 0.66, 0)); const v = sph(1, 0xc23330, 0, 0.02, 0.72, 0.46, 0.05, 0.4); v.rotation.x = 0.25; g.add(v); return g; },
+    hat_sun: () => grp(cyl(1.05, 1.1, 0.06, 0xffd54a, 0, 0.0, 0), cyl(0.55, 0.62, 0.42, 0xffd54a, 0, 0.22, 0), sph(1, 0xffd54a, 0, 0.44, 0, 0.55, 0.12, 0.55), cyl(0.63, 0.63, 0.12, 0xe5483f, 0, 0.12, 0), at(grp(sph(0.1, 0xff7f9d, 0, 0, 0), sph(1, 0xff7f9d, -0.13, 0, 0, 0.14, 0.09, 0.06), sph(1, 0xff7f9d, 0.13, 0, 0, 0.14, 0.09, 0.06)), 0.4, 0.14, 0.5)),
+    hat_ribbon: () => { const b = grp(sph(0.1, 0xff4f8d), sph(1, 0xff6ea3, -0.28, 0, 0, 0.26, 0.2, 0.1), sph(1, 0xff6ea3, 0.28, 0, 0, 0.26, 0.2, 0.1), sph(0.05, 0xffd1e3, 0, 0, 0.1)); b.userData.free = [0.52, 0.55, 0.45]; b.rotation.z = -0.4; return b; },
+    hat_top: () => grp(cyl(0.9, 0.9, 0.07, 0x25252b, 0, 0, 0), cyl(0.52, 0.52, 0.8, 0x2b2b33, 0, 0.42, 0), cyl(0.535, 0.535, 0.16, 0xe5483f, 0, 0.14, 0), box(0.14, 0.12, 0.02, 0xffd54a, 0, 0.14, 0.54, 0.01)),
+    hat_grad: () => { const g = grp(box(1.5, 0.07, 1.5, 0x1f2a44, 0, 0.36, 0, 0.02), cyl(0.5, 0.55, 0.34, 0x1f2a44, 0, 0.15, 0), sph(0.07, 0xffd54a, 0, 0.43, 0), box(1.0, 0.02, 0.02, 0xffd54a, 0.5, 0.42, 0, 0.005), cyl(0.012, 0.012, 0.4, 0xffd54a, 1.0, 0.22, 0), cyl(0.06, 0.03, 0.22, 0xffd54a, 1.0, -0.06, 0)); g.children[0].rotation.y = 0.78; return g; },
+    hat_crown: () => { const g = grp(cyl(0.5, 0.54, 0.3, 0xffcc33, 0, 0.15, 0), tor(0.52, 0.04, 0xffb300, 0, 0.02, 0)); g.children[1].rotation.x = Math.PI / 2; for (let i = 0; i < 5; i++) { const a = i / 5 * Math.PI * 2, x = Math.sin(a) * 0.46, z = Math.cos(a) * 0.46; g.add(at(cone(0.13, 0.36, 0xffcc33), x, 0.46, z), at(sph(0.07, [0xe5483f, 0x3ec1ff, 0x6bd66b, 0xff8cd0, 0xb18cff][i]), x, 0.67, z)); } return g; },
+  };
+  const hatY = { hat_cap: 0.62, hat_sun: 0.62, hat_top: 0.66, hat_grad: 0.68, hat_crown: 0.68 };
+
+  const lens = (c, o = 0.35) => noOl(new T.Mesh(K.geo(new T.CircleGeometry(0.2, 32)), ML(c, { transparent: true, opacity: o, side: T.DoubleSide })));
+  const FACES = { // đặt ngang mắt, z trước mặt
+    face_glasses: () => { const g = grp(tor(0.21, 0.03, 0x4a3b6b, -0.37, 0, 0), tor(0.21, 0.03, 0x4a3b6b, 0.37, 0, 0), cyl(0.014, 0.014, 0.16, 0x4a3b6b, 0, 0.05, 0), lens(0xbfe3ff)); g.children[3].position.set(-0.37, 0, 0.0); const l2 = lens(0xbfe3ff); l2.position.set(0.37, 0, 0); g.add(l2); g.children[2].rotation.z = Math.PI / 2; return g; },
+    face_goggles: () => { const g = grp(tor(0.23, 0.065, 0xff8a1f, -0.37, 0, 0), tor(0.23, 0.065, 0xff8a1f, 0.37, 0, 0), box(0.2, 0.08, 0.07, 0xff8a1f, 0, 0, 0, 0.02)); const a = lens(0x58b4ff, 0.5), b = lens(0x58b4ff, 0.5); a.scale.setScalar(1.1); b.scale.setScalar(1.1); a.position.set(-0.37, 0, 0); b.position.set(0.37, 0, 0); g.add(a, b); return g; },
+    face_shades: () => grp(sph(1, 0x15151a, -0.37, 0, 0, 0.26, 0.2, 0.06), sph(1, 0x15151a, 0.37, 0, 0, 0.26, 0.2, 0.06), box(0.24, 0.045, 0.045, 0x15151a, 0, 0.06, 0, 0.01), sph(1, 0x5a6b9a, -0.43, 0.06, 0.06, 0.07, 0.03, 0.02), sph(1, 0x5a6b9a, 0.31, 0.06, 0.06, 0.07, 0.03, 0.02)),
+  };
+  const NECKS = { // gốc ở cổ (giữa thân, trên cao); thân rộng ~0.45 ở đây
+    neck_scarf: () => { const r = ring(0xe5483f, 0.48); r.material = M(0xe5483f); r.geometry = K.geo(new T.TorusGeometry(0.58, 0.14, 16, 48)); r.scale.set(1, 0.85, 1); return grp(r, box(0.24, 0.62, 0.1, 0xe5483f, 0.28, -0.32, 0.6, 0.04), box(0.25, 0.07, 0.11, 0xffffff, 0.28, -0.48, 0.6, 0.02), box(0.25, 0.07, 0.11, 0xffffff, 0.28, -0.28, 0.6, 0.02)); },
+    neck_tie: () => { const up = cone(0.11, 0.22, 0x2f6fe5, 0, -0.2, 0.62); up.scale.z = 0.4; const dn = cone(0.17, 0.4, 0x2f6fe5, 0, -0.5, 0.64); dn.rotation.x = Math.PI; dn.scale.z = 0.4; return grp(sph(0.1, 0x2459c2, 0, -0.04, 0.58, 1.1, 0.8, 0.8), up, dn); },
+    neck_medal: () => grp(ring(0xe5483f, 0.56), grp(...[-1, 1].map(x => { const b = box(0.12, 0.62, 0.03, 0xe5483f, x * 0.2, -0.22, 0.62, 0.01); b.rotation.z = x * 0.42; return b; })), coin(0.25, 0xcd7f32, 0, -0.58, 0.68), at(star(0.16, 0xe9b074, 0.04), 0, -0.58, 0.73), grp()),
+    neck_gold: () => grp(ring(0x3ec1ff, 0.56), grp(...[-1, 1].map(x => { const b = box(0.12, 0.62, 0.03, 0x3ec1ff, x * 0.2, -0.22, 0.62, 0.01); b.rotation.z = x * 0.42; return b; })), coin(0.27, 0xffcc33, 0, -0.58, 0.68), at(star(0.17, 0xfff0a0, 0.04), 0, -0.58, 0.73), grp()),
+  };
+  Object.values(NECKS).forEach(f => f); // vòng cổ xoay phẳng nằm trong từng hàm
+  const rot = (g, x, y, z) => { g.rotation.set(x, y, z); return g; };
+  const HELD = { // gốc ở lòng bàn tay phải
+    held_balloon: () => { const g = grp(sph(1, 0xff4d6d, 0, 1.25, 0, 0.36, 0.44, 0.36), cone(0.05, 0.1, 0xe03355, 0, 0.8, 0), sph(1, 0xffffff, -0.1, 1.38, 0.28, 0.07, 0.1, 0.03)); g.add(noOl(cyl(0.006, 0.006, 0.8, 0xffffff, 0, 0.4, 0))); g.userData.sway = 1; g.userData.hold = [0.15, 0.3]; return g; },
+    held_ball: () => { const g = grp(sph(0.3, 0xffffff)); const sp = [[0, 0.3, 0.05], [0.28, 0.1, 0.1], [-0.28, 0.1, 0.1], [0.17, -0.24, 0.1], [-0.17, -0.24, 0.1], [0, -0.04, 0.3]]; sp.forEach(([x, y, z]) => { const p = sph(0.09, 0x25252b, x, y, z, 1, 1, 0.5); p.lookAt(x * 2, y * 2, z * 2 + 0.01); g.add(p); }); g.position.y = 0.0; g.userData.hold = [0.0, 0.3, -0.22]; return g; },
+    held_books: () => { const g = grp(box(0.55, 0.14, 0.4, 0xe5483f, 0, -0.1, 0, 0.03), box(0.5, 0.14, 0.38, 0x2f9fe5, 0.02, 0.04, 0, 0.03), box(0.55, 0.14, 0.4, 0x6bd66b, -0.01, 0.18, 0, 0.03), box(0.5, 0.05, 0.02, 0xfff6dd, 0.02, 0.04, 0.2, 0.01), box(0.02, 0.14, 0.4, 0xffd54a, -0.25, 0.18, 0, 0.005)); g.userData.hold = [0.22, 0.3, -0.25]; return g; },
+    held_flower: () => { const g = grp(cyl(0.025, 0.03, 1.0, 0x4aa84a, 0, 0.4, 0), sph(1, 0x4aa84a, 0.12, 0.35, 0, 0.14, 0.05, 0.08)); g.children[1].rotation.z = -0.5; const hd = grp(sph(0.13, 0x6e4c2d, 0, 0, 0.06, 1, 1, 0.6)); for (let i = 0; i < 10; i++) { const a = i / 10 * Math.PI * 2; hd.add(sph(1, i % 2 ? 0xffd54a : 0xffe680, Math.cos(a) * 0.2, Math.sin(a) * 0.2, 0, 0.09, 0.13, 0.04)); hd.children.at(-1).rotation.z = a - Math.PI / 2; } hd.position.set(0, 0.95, 0.04); g.add(hd); g.rotation.z = -0.35; g.userData.hold = [0.12, 0.32]; return g; },
+    held_guitar: () => { const g = grp(sph(1, 0xd98a3d, 0, -0.1, 0, 0.34, 0.38, 0.14), sph(1, 0xd98a3d, 0, 0.2, 0, 0.26, 0.27, 0.14), cyl(0.1, 0.1, 0.05, 0x3b2a20, 0, 0.0, 0.12), box(0.08, 0.8, 0.06, 0x5a3a22, 0, 0.8, 0, 0.01), box(0.12, 0.16, 0.06, 0x3b2a20, 0, 1.28, 0, 0.02)); g.children[2].rotation.x = Math.PI / 2; for (let i = -1; i <= 1; i++) g.add(noOl(cyl(0.004, 0.004, 1.3, 0xeeeeee, i * 0.025, 0.55, 0.09))); g.rotation.z = -1.15; g.scale.setScalar(0.7); g.userData.hold = [0.0, 0.3, -0.12]; return g; },
+    held_palette: () => { const g = grp(sph(1, 0xe8c9a0, 0, 0, 0, 0.42, 0.06, 0.34)); [[0xff4d6d, -0.2, 0.1], [0xffd54a, 0, 0.2], [0x4ac0ff, 0.2, 0.08], [0x6bd66b, 0.12, -0.14]].forEach(([c, x, z]) => g.add(sph(0.07, c, x, 0.06, z, 1, 0.6, 1))); g.add(noOl(cyl(0.07, 0.07, 0.08, 0x2b1d2e, -0.22, 0, -0.1))); const br = cyl(0.015, 0.015, 0.5, 0x8a5a33, 0.3, 0.3, 0.1); br.rotation.z = -0.3; g.add(br, cone(0.03, 0.08, 0xe5483f, 0.4, 0.58, 0.1)); g.rotation.x = 1.3; g.position.set(0.05, 0.1, 0.1); g.scale.setScalar(0.85); g.userData.hold = [-0.1, 0.25, -0.15]; return g; },
+    held_teddy: () => { const c = 0xc48a56; const g = grp(sph(0.26, c, 0, 0.1, 0), sph(0.19, c, 0, 0.45, 0), sph(0.08, c, -0.15, 0.62, 0), sph(0.08, c, 0.15, 0.62, 0), sph(0.07, 0xf0d2a6, 0, 0.42, 0.17, 1, 0.8, 0.8), sph(0.03, 0x111111, -0.07, 0.5, 0.17), sph(0.03, 0x111111, 0.07, 0.5, 0.17), sph(0.025, 0x3b2a20, 0, 0.44, 0.23), sph(0.1, c, -0.25, 0.15, 0.03), sph(0.1, c, 0.25, 0.15, 0.03), sph(0.12, c, -0.12, -0.12, 0.05), sph(0.12, c, 0.12, -0.12, 0.05)); g.add(at(cone(0.07, 0.16, 0xe5483f), 0, 0.28, 0.12)); g.children.at(-1).visible = false; g.scale.setScalar(1.1); g.position.set(0, -0.1, 0.1); g.userData.hold = [-0.05, 0.28, -0.22]; return g; },
+    held_wand: () => { const g = grp(cyl(0.028, 0.028, 1.0, 0xb18cff, 0, 0.35, 0), cyl(0.03, 0.03, 0.14, 0xffd54a, 0, -0.1, 0)); const s = star(0.26, 0xffe14d, 0.1); s.position.y = 0.95; s.userData.spin = true; g.add(s); g.rotation.z = -0.35; g.userData.hold = [0.12, 0.32]; for (let i = 0; i < 4; i++) { const sp = star(0.07, 0xffffff, 0.04); sp.userData.orb = { a: i * 1.57, r: 0.38, y: 0.95, sp: 1.6, cx: 0, cz: 0 }; g.add(sp); } return g; },
+  };
+  const eyes2 = (g, y, z, dx) => [-1, 1].forEach(x => g.add(noOl(sph(1, 0x111111, x * dx, y, z, 0.03, 0.035, 0.03))));
+  const PETS = { // bé nhỏ nằm bên trái trước nhân vật
+    pet_chick: () => { const g = grp(sph(1, 0xffe14d, 0, 0, 0, 0.26, 0.24, 0.24), sph(1, 0xffe14d, 0, 0.26, 0.04, 0.2, 0.19, 0.19), at(cone(0.04, 0.1, 0xff9f1a), 0, 0.25, 0.22), sph(1, 0xffd23a, -0.2, 0.02, 0, 0.06, 0.12, 0.1), sph(1, 0xffd23a, 0.2, 0.02, 0, 0.06, 0.12, 0.1), sph(1, 0xff9f1a, -0.08, -0.25, 0.06, 0.08, 0.03, 0.1), sph(1, 0xff9f1a, 0.08, -0.25, 0.06, 0.08, 0.03, 0.1)); g.children[2].rotation.x = Math.PI / 2; eyes2(g, 0.3, 0.17, 0.08); return g; },
+    pet_bee: () => { const g = grp(sph(1, 0xffd54a, 0, 0, 0, 0.18, 0.18, 0.24), sph(1, 0x25252b, 0, 0, -0.06, 0.19, 0.19, 0.05), sph(1, 0x25252b, 0, 0, 0.06, 0.19, 0.19, 0.05), sph(1, 0xffe14d, 0, 0.02, 0.22, 0.14, 0.14, 0.14), cone(0.03, 0.08, 0x25252b, 0, 0, -0.27)); g.children[4].rotation.x = -Math.PI / 2; eyes2(g, 0.05, 0.33, 0.05); [-1, 1].forEach(x => { const w = sph(1, 0xdff1ff, x * 0.16, 0.2, 0, 0.18, 0.03, 0.12); w.userData.wing = x; w.material = ML(0xdff1ff, { transparent: true, opacity: 0.75 }); w.userData.no = true; g.add(w); }); g.userData.float = 1; return g; },
+    pet_ladybug: () => { const g = grp(sph(1, 0xe5483f, 0, 0, 0, 0.26, 0.2, 0.28), sph(1, 0x25252b, 0, 0.0, 0.26, 0.15, 0.13, 0.1), sph(0.03, 0x25252b, -0.1, 0.17, -0.05), sph(0.03, 0x25252b, 0.1, 0.17, 0.05), sph(0.03, 0x25252b, 0.1, 0.15, -0.15), sph(0.03, 0x25252b, -0.1, 0.15, 0.1), cyl(0.008, 0.008, 0.2, 0x25252b, 0, 0.17, 0)); g.children[6].rotation.x = Math.PI / 2; g.children[6].rotation.z = Math.PI / 2; eyes2(g, 0.04, 0.34, 0.05); return g; },
+    pet_butterfly: () => { const g = grp(cap(0.035, 0.22, 0x3a2f45)); [-1, 1].forEach(x => { const w = grp(sph(1, 0xb18cff, x * 0.22, 0.08, 0, 0.22, 0.26, 0.03), sph(1, 0xff8fd0, x * 0.16, -0.14, 0, 0.14, 0.16, 0.03), sph(0.05, 0xffffff, x * 0.26, 0.12, 0.03)); w.userData.wing = x; g.add(w); }); [-1, 1].forEach(x => { const a = cyl(0.006, 0.006, 0.2, 0x3a2f45, x * 0.04, 0.2, 0); a.rotation.z = -x * 0.3; g.add(a); }); g.userData.float = 1; return g; },
+  };
+  const BGS = { // phía sau nhân vật
+    bg_cloud: () => { const g = grp(); [[-1.0, 1.1, 0.5], [1.0, 2.2, 0.45], [0.2, 3.2, 0.42], [-0.8, 3.0, 0.4], [1.2, 0.5, 0.4]].forEach(([x, y, r]) => { const c = grp(sph(r, 0xffffff, 0, 0, 0, 1.2, 0.8, 0.8), sph(r * 0.8, 0xffffff, r * 0.9, -0.05, 0, 1.1, 0.8, 0.8), sph(r * 0.7, 0xffffff, -r * 0.9, -0.1, 0, 1.1, 0.8, 0.8), sph(r * 0.7, 0xffffff, 0, r * 0.4, 0, 1, 0.8, 0.8)); c.position.set(x, y, -1.1); c.userData.drift = x; g.add(c); }); return g; },
+    bg_sparkle: () => { const g = grp(); for (let i = 0; i < 12; i++) { const s = star(0.12 + (i % 3) * 0.05, [0xffe14d, 0xffffff, 0xffb3e6][i % 3], 0.05); s.userData.orb = { a: i / 12 * Math.PI * 2, r: 1.5 + (i % 3) * 0.2, y: 0.7 + (i * 0.37) % 2.4, sp: 0.4 + (i % 3) * 0.15 }; g.add(s); } return g; },
+    bg_heart: () => { const g = grp(); for (let i = 0; i < 9; i++) { const h = heart(0.2 + (i % 3) * 0.09, [0xff5d8a, 0xff9ab8, 0xff3b6b][i % 3]); h.userData.orb = { a: i / 9 * Math.PI * 2, r: 1.45 + (i % 2) * 0.3, y: 0.6 + (i * 0.33) % 2.6, sp: 0.35, rise: 1 }; g.add(h); } return g; },
+    bg_star: () => { const g = grp(); const big = star(1.6, 0xffd54a, 0.3); big.position.set(0, 1.75, -2.0); big.userData.bill = 1; big.userData.wob = 1; g.add(big); for (let i = 0; i < 6; i++) { const s = star(0.1, 0xffffff, 0.04); s.userData.orb = { a: i, r: 1.6, y: 0.8 + i * 0.4, sp: 0.5 }; g.add(s); } return g; },
+    bg_rainbow: () => { const g = grp(); [0xff5d5d, 0xffa64d, 0xffe14d, 0x6bd66b, 0x58b4ff, 0xa78bfa].forEach((c, i) => { const t = new T.Mesh(K.geo(new T.TorusGeometry(2.0 - i * 0.17, 0.09, 12, 64, Math.PI)), M(c)); t.position.set(0, 0.55, -1.2); t.userData.no = true; g.add(t); }); [-1, 1].forEach(x => { const c = grp(sph(0.35, 0xffffff, 0, 0, 0, 1.3, 0.8, 0.8), sph(0.28, 0xffffff, 0.3, 0.0, 0, 1.2, 0.8, 0.8), sph(0.28, 0xffffff, -0.3, -0.02, 0, 1.2, 0.8, 0.8)); c.position.set(x * 1.95, 0.5, -1.15); g.add(c); }); return g; },
+  };
+  return { HATS, hatY, FACES, NECKS, HELD, PETS, BGS, star };
+}

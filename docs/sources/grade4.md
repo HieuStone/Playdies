@@ -1,0 +1,7 @@
+# Nguồn tham khảo (Global Success lớp 4)
+- g4-jobs – Unit 12 Jobs: https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-12-lop-4.jsp ; https://loigiaihay.com/unit-12-jobs-sbt-tieng-anh-4-global-success-a150407.html ; https://www.vietjack.com/tieng-anh-4-moi/trac-nghiem-unit-12-jobs.jsp
+- g4-skills – Unit 5 Things we can do: https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-5-lop-4.jsp ; https://loigiaihay.com/unit-5-things-we-can-do-sbt-tieng-anh-4-global-success-a148054.html
+- g4-weather – Unit 16 Weather: https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-16-lop-4.jsp ; https://loigiaihay.com/unit-16-weather-sbt-tieng-anh-4-global-success-a151456.html
+- g4-zoo – Unit 19 The animal world: https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-19-lop-4.jsp ; https://loigiaihay.com/unit-19-the-animal-world-sbt-tieng-anh-4-global-success-a151460.html
+- g4-city – Unit 16 Weather (places) + Unit 18 At the shopping centre: https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-16-lop-4.jsp ; https://loigiaihay.com/unit-16-weather-sbt-tieng-anh-4-global-success-a151456.html ; https://vietjack.com/tieng-anh-4-moi/tu-vung-unit-18-lop-4.jsp ; https://loigiaihay.com/unit-18-at-the-shopping-centre-sbt-tieng-anh-4-global-success-a151459.html
+Lưu ý: danh sách unit GS4 thật: U12 Jobs, U5 Things we can do, U16 Weather, U19 The animal world, U18 At the shopping centre... (không phải bộ "Let's go to the bookshop" của sách thí điểm cũ).

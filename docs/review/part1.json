@@ -1,0 +1,1292 @@
+[
+ {
+  "severity": "high",
+  "file": "dialogues",
+  "world": "g7-food",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "About three.",
+  "new": "Yes, we do.",
+  "reason": "\"About three.\" là câu trả lời có thể chấp nhận được cho \"How much beef...\" (bé có thể coi là đúng - thiếu đơn vị) => nguy cơ đáp án sai bị hiểu là đúng; thay bằng đáp án sai rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g3-colours",
+  "path": [
+   "words",
+   "9",
+   "img"
+  ],
+  "old": "1f338",
+  "new": "1f496",
+  "reason": "Hình hoa anh đào (1f338) không rõ là \"màu hồng\", dễ nhầm với hoa; các màu khác đều là chấm tròn. Đề xuất 1f496 (tim hồng) hoặc đổi hình (1f496 là phương án sẵn có trong img/tw)."
+ },
+ {
+  "severity": "medium",
+  "file": "worlds",
+  "world": "g4-jobs",
+  "path": [
+   "introVi"
+  ],
+  "old": "Cục tác! Gà Rosie đây. Một chú lười buồn ngủ đang ngủ trước cổng Phố Nghề Nghiệp. Học từ về nghề nghiệp để đánh thức bạn ấy nhé!",
+  "new": "Cục tác! Gà Rosie đây. Một chú lười buồn ngủ đang ngủ trước cổng Thị Trấn Công Việc. Học từ về nghề nghiệp để đánh thức bạn ấy nhé!",
+  "reason": "Tên thế giới tiếng Việt là \"Thị Trấn Công Việc\" nhưng introVi ghi \"Phố Nghề Nghiệp\" (tên của thế giới g3-jobs) - nhầm tên."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-toys",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I has a kite.",
+  "new": "She has a kite.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-toys",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "He have a car.",
+  "new": "She has a car.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-toys",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "They has buses.",
+  "new": "I have a bus.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-toys",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "She have a doll.",
+  "new": "I have a doll.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-colours",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "They're orange.",
+  "new": "It's black.",
+  "reason": "\"They're orange.\" đúng màu nhưng sai số ít/nhiều; bé trả lời đúng màu có thể bị tính sai - thay bằng đáp án sai rõ ràng."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-outdoor",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "He skating.",
+  "new": "He's swimming.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-outdoor",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "He's skate.",
+  "new": "He's cycling.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g3-outdoor",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I likes football.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-jobs",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "He's a farm.",
+  "new": "He's forty years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-jobs",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "She's a hospital.",
+  "new": "She's thirty years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-jobs",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "No, he doesn't. He's a chef.",
+  "new": "No, he isn't. He's a pilot.",
+  "reason": "Đáp án sai hiện tại 'No, he doesn't...' sai ngữ pháp; chọn đáp án sai nhưng đúng ngữ pháp và mâu thuẫn với câu đúng (He's a chef)."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-skills",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I cooks.",
+  "new": "I'm ten years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-skills",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "I can sings.",
+  "new": "Yes, I am.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-skills",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I does.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-skills",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "No, I don't can.",
+  "new": "No, I'm not.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "It's a sunny.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "It's rainy day.",
+  "new": "Yes, I can.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "It's a cloudy.",
+  "new": "Yes, it is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "It's a snowy.",
+  "new": "Yes, it can.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "It is foggy yesterday.",
+  "new": "Yes, it was.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-weather",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "It were foggy.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "It's an lion.",
+  "new": "It's a giraffe.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (con hươu không gầm nên rõ ràng sai)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "They're a hippo.",
+  "new": "Yes, they are.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "Because to dance beautiful.",
+  "new": "Yes, they are.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I want see kangaroos.",
+  "new": "I'm ten years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I want to seeing kangaroos.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-city",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I go want to the cinema.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g4-city",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I'm cinema, thank you.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "She like dancing.",
+  "new": "Yes, she does.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (non-answer cho câu hỏi wh)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "She is dancing like.",
+  "new": "I like dancing.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (sai ngôi: hỏi về chị)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "I'm camping no.",
+  "new": "I'm ten years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-tet",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I went to a fireworks show tomorrow.",
+  "new": "Yes, I will.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-tet",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "I bought some roses tomorrow.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-weather",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "It cold and snowy.",
+  "new": "Yes, it is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-weather",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "No, it don't.",
+  "new": "No, I can't.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-weather",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "Yes, I does.",
+  "new": "Yes, I am.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-transport",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "You can get there at bus.",
+  "new": "It's a bus.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-transport",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I go at bicycle.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-transport",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I'm go bicycle.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-health",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I am healthy yesterday.",
+  "new": "I'm ten years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-health",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I do yoga every days.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-health",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "I like broccoli is.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g5-health",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I play. Football do.",
+  "new": "Yes, I am.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-neighbourhood",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "There are a cinema.",
+  "new": "Yes, there is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-sports",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I plays football.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-sports",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "No, he don't.",
+  "new": "No, I can't.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-sports",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I'm.",
+  "new": "Yes, I am.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-sports",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "I like swim.",
+  "new": "No, I can't.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-wonders",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "We should to take it.",
+  "new": "Yes, we should.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (non-answer)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g6-wonders",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "We can go in desert.",
+  "new": "Yes, we can.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-food",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I like to breakfast.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-food",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I like.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-food",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "We need two much.",
+  "new": "Yes, we do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-food",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I'm.",
+  "new": "Yes, it is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-traffic",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I go to bus.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-traffic",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I wear it motorbike.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-traffic",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "They should to speed.",
+  "new": "They should speed up.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-traffic",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "They are should stop.",
+  "new": "They should drive faster.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-traffic",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "No, it don't.",
+  "new": "Yes, it is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (và \"Yes, it is\" sai nghĩa vì đi xe đạp trước xe tải là nguy hiểm)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I like jog.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "0",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I'm like yoga.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "0",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, I'm.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "Yes, she likes.",
+  "new": "Yes, she is.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "No, she don't.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "He enjoy photography.",
+  "new": "I enjoy photography.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "He is photography.",
+  "new": "Yes, he does.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "Because I am read.",
+  "new": "I'm ten years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "1"
+  ],
+  "old": "I prefers dancing.",
+  "new": "Yes, I do.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "0",
+   "choices",
+   "2"
+  ],
+  "old": "I am prefer dancing.",
+  "new": "I'm fine, thank you.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "1"
+  ],
+  "old": "He love fishing.",
+  "new": "She loves fishing.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (sai ngôi: hỏi về ông)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "1",
+   "choices",
+   "2"
+  ],
+  "old": "He is fishing love.",
+  "new": "Yes, he does.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "1"
+  ],
+  "old": "She like cooking.",
+  "new": "He likes cooking.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp. (sai ngôi: hỏi về mẹ)"
+ },
+ {
+  "severity": "medium",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "2",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "She cooking likes.",
+  "new": "She's forty years old.",
+  "reason": "Đáp án sai có lỗi ngữ pháp (trẻ sẽ đọc phải câu sai); thay bằng câu sai rõ ràng nhưng đúng ngữ pháp."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g3-toys",
+  "path": [
+   "words",
+   "4",
+   "img"
+  ],
+  "old": "1f38e",
+  "new": null,
+  "reason": "1f38e là búp bê Nhật (hina) không giống \"doll\" thông thường; trong bộ tw hiện có không có emoji búp bê thích hợp hơn - cân nhắc thêm file (vd. 1fa86 hoặc 1f9f8 đã dùng cho teddy)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g3-jobs",
+  "path": [
+   "words",
+   "6",
+   "img"
+  ],
+  "old": "1f469-200d-1f393",
+  "new": null,
+  "reason": "\"pupil\" dùng hình tốt nghiệp (mũ cử nhân) - gợi nghĩa \"graduate/student đại học\" hơn học sinh tiểu học. Cân nhắc đổi hình trẻ em đi học nếu có."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g3-jobs",
+  "path": [
+   "introVi"
+  ],
+  "old": "Vù vù! Ong Bận Rộn đây. Lười Sloth đang ngủ gật trước cổng. Học các nghề nghiệp để đánh thức bạn ấy nhé!",
+  "new": "Vù vù! Ong Bận Rộn đây. Chú lười Sloth đang ngủ gật trước cổng. Học các nghề nghiệp để đánh thức bạn ấy nhé!",
+  "reason": "\"Lười Sloth\" đọc khó hiểu; \"chú lười Sloth\" tự nhiên hơn."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g4-jobs",
+  "path": [
+   "words",
+   "3",
+   "vi"
+  ],
+  "old": "chú cảnh sát",
+  "new": "cảnh sát",
+  "reason": "Mẫu câu \"Chú của mình là {vi}\" ghép với \"chú cảnh sát\" bị lặp \"chú ... chú\"; dùng \"cảnh sát\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g4-jobs",
+  "path": [
+   "words",
+   "1",
+   "img"
+  ],
+  "old": "1f469-200d-2695-fe0f",
+  "new": null,
+  "reason": "Câu mẫu \"My uncle is a nurse/teacher\" nhưng hình nurse (1f469...) và teacher là nữ; hình nam tương ứng (1f468-...) chưa có trong img/tw. Cân nhắc thêm file để khớp \"uncle\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g4-weather",
+  "path": [
+   "words",
+   "9",
+   "vi"
+  ],
+  "old": "khô hạn",
+  "new": "khô hanh",
+  "reason": "\"khô hạn\" nghĩa là hạn hán, nặng nề cho \"Hôm nay trời khô hạn\"; thống nhất với g5-weather là \"khô hanh\"."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g6-neighbourhood",
+  "path": [
+   "words",
+   "2",
+   "img"
+  ],
+  "old": "1f6d5",
+  "new": null,
+  "reason": "1f6d5 là đền Hindu, không phù hợp \"ngôi đền\" Việt Nam; cân nhắc hình khác (vd. 26e9 hoặc thêm file mới)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-traffic",
+  "path": [
+   "words",
+   "8",
+   "img"
+  ],
+  "old": "26d1",
+  "new": null,
+  "reason": "26d1 là mũ cứu hộ có chữ thập, không giống mũ bảo hiểm đi xe máy; cân nhắc hình khác (vd. thêm 1f6b4 không phù hợp; nên thêm file mũ bảo hiểm)."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-hobbies",
+  "path": [
+   "introVi"
+  ],
+  "old": "Xin chào! Mình là Hana nhím. Một chú rồng chán đời chưa có sở thích nào nên đang ủ rũ ở cổng. Học từ về sở thích để làm bạn ấy vui lên nhé!",
+  "new": "Xin chào! Mình là nhím Hana. Một chú rồng chán đời chưa có sở thích nào nên đang ủ rũ ở cổng. Học từ về sở thích để làm bạn ấy vui lên nhé!",
+  "reason": "\"Hana nhím\" đảo trật tự; \"nhím Hana\" tự nhiên hơn."
+ },
+ {
+  "severity": "low",
+  "file": "worlds",
+  "world": "g7-food",
+  "path": [
+   "words",
+   "5",
+   "vi"
+  ],
+  "old": "bơ",
+  "new": "bơ (từ sữa)",
+  "reason": "Ở miền Nam \"bơ\" còn nghĩa là quả bơ (avocado); ghi rõ để khỏi hiểu nhầm."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "g4-zoo",
+  "path": [
+   "1",
+   "turns",
+   "1",
+   "choices",
+   "0"
+  ],
+  "old": "Because they dance beautifully.",
+  "new": "Because they're beautiful.",
+  "reason": "Công chỉ xòe đuôi (không hẳn \"dance\"); câu chung \"they're beautiful\" an toàn hơn. Đổi cả đáp án đúng."
+ },
+ {
+  "severity": "low",
+  "file": "dialogues",
+  "world": "g7-hobbies",
+  "path": [
+   "1",
+   "turns",
+   "2",
+   "choices",
+   "2"
+  ],
+  "old": "Because yes.",
+  "new": "Because it's on the table.",
+  "reason": "\"Because yes.\" sai ngữ pháp/vô nghĩa; thay bằng câu sai rõ ràng, đúng ngữ pháp."
+ }
+]

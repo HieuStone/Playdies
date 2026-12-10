@@ -1,0 +1,17 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Kiểm tra cú pháp
+        run: for f in server/*.js public/js/*.js; do node --check "$f"; done
+      - name: Khởi động thử server
+        run: |
+          PORT=3099 DB_FILE=/tmp/ci.db node server/server.js & sleep 2
+          curl -fsS localhost:3099/ >/dev/null && curl -fsS -o /dev/null -w '%{http_code}\n' -X POST localhost:3099/api/race/create | grep 401
+      - name: Build Docker
+        run: docker build -t pippo .

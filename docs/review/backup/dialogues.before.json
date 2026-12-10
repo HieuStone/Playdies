@@ -1,0 +1,7588 @@
+{
+  "animals": [
+    {
+      "words": [
+        "dog",
+        "cat"
+      ],
+      "turns": [
+        {
+          "npc": "Hello! Do you like dogs?",
+          "vi": "Xin chào! Bạn có thích chó không?",
+          "choices": [
+            "Yes, I do.",
+            "I'm fine, thank you.",
+            "It's a cat."
+          ]
+        },
+        {
+          "npc": "What's this? It's small and it says meow.",
+          "vi": "Đây là gì? Nó nhỏ và kêu meo meo.",
+          "choices": [
+            "It's a cat.",
+            "It's a dog.",
+            "It's an elephant."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "monkey",
+        "elephant",
+        "tiger"
+      ],
+      "turns": [
+        {
+          "npc": "We are at the zoo! What's that animal? It has a long nose.",
+          "vi": "Chúng ta ở sở thú! Con vật kia là gì? Nó có cái mũi dài.",
+          "choices": [
+            "It's an elephant.",
+            "It's a monkey.",
+            "It's a duck."
+          ]
+        },
+        {
+          "npc": "Can monkeys climb trees?",
+          "vi": "Khỉ có biết trèo cây không?",
+          "choices": [
+            "Yes, they can.",
+            "Yes, it is.",
+            "No, I don't."
+          ]
+        },
+        {
+          "npc": "Look at the tiger! Is it a big cat?",
+          "vi": "Nhìn con hổ kìa! Nó là một con mèo lớn phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I can.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "duck",
+        "fish",
+        "rabbit"
+      ],
+      "turns": [
+        {
+          "npc": "What's that in the pond? It can swim and it says quack!",
+          "vi": "Con gì ở trong ao thế? Nó biết bơi và kêu quạc quạc!",
+          "choices": [
+            "It's a duck.",
+            "It's a rabbit.",
+            "It's a zebra."
+          ]
+        },
+        {
+          "npc": "Can a fish fly?",
+          "vi": "Con cá có biết bay không?",
+          "choices": [
+            "No, it can't.",
+            "Yes, it can.",
+            "Yes, I do."
+          ]
+        }
+      ]
+    }
+  ],
+  "kitchen": [
+    {
+      "words": [
+        "milk",
+        "bread"
+      ],
+      "turns": [
+        {
+          "npc": "Hello! What would you like?",
+          "vi": "Xin chào! Bạn muốn dùng gì?",
+          "choices": [
+            "I'd like some milk, please.",
+            "I'm fine, thank you.",
+            "Yes, I do."
+          ]
+        },
+        {
+          "npc": "Here is your milk. Would you like some bread?",
+          "vi": "Sữa của bạn đây. Bạn có muốn ăn chút bánh mì không?",
+          "choices": [
+            "Yes, please.",
+            "Yes, I am.",
+            "No, it isn't."
+          ]
+        },
+        {
+          "npc": "Here you are!",
+          "vi": "Của bạn đây!",
+          "choices": [
+            "Thank you.",
+            "I'm sorry.",
+            "Yes, I do."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "rice",
+        "chicken"
+      ],
+      "turns": [
+        {
+          "npc": "Are you hungry?",
+          "vi": "Bạn có đói không?",
+          "choices": [
+            "Yes, I am.",
+            "Yes, I do.",
+            "No, it isn't."
+          ]
+        },
+        {
+          "npc": "I have rice and chicken. Do you like chicken?",
+          "vi": "Mình có cơm và thịt gà. Bạn có thích thịt gà không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "apple",
+        "water",
+        "egg"
+      ],
+      "turns": [
+        {
+          "npc": "What's this? It's round and red. You can eat it.",
+          "vi": "Đây là gì? Nó tròn và màu đỏ. Bạn có thể ăn nó.",
+          "choices": [
+            "It's an apple.",
+            "It's an egg.",
+            "It's a cake."
+          ]
+        },
+        {
+          "npc": "Great! What would you like to drink?",
+          "vi": "Giỏi lắm! Bạn muốn uống gì?",
+          "choices": [
+            "I'd like some water, please.",
+            "I'm eight years old.",
+            "It's an egg."
+          ]
+        }
+      ]
+    }
+  ],
+  "plants": [
+    {
+      "words": [
+        "leaf",
+        "tree",
+        "flower"
+      ],
+      "turns": [
+        {
+          "npc": "Look at the tree! What's this? It's green and it's on the tree.",
+          "vi": "Nhìn cái cây kìa! Đây là gì? Nó màu xanh và ở trên cây.",
+          "choices": [
+            "It's a leaf.",
+            "It's a mushroom.",
+            "It's a carrot."
+          ]
+        },
+        {
+          "npc": "Do you like flowers?",
+          "vi": "Bạn có thích hoa không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "It's a tree."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "sunflower",
+        "cactus",
+        "rose"
+      ],
+      "turns": [
+        {
+          "npc": "Look at the sunflower! What colour is it?",
+          "vi": "Nhìn hoa hướng dương kìa! Nó màu gì?",
+          "choices": [
+            "It's yellow.",
+            "It's a flower.",
+            "Yes, it is."
+          ]
+        },
+        {
+          "npc": "What's this? It has sharp spikes and it lives in the desert.",
+          "vi": "Đây là gì? Nó có gai nhọn và sống ở sa mạc.",
+          "choices": [
+            "It's a cactus.",
+            "It's a rose.",
+            "It's a sunflower."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "carrot",
+        "corn",
+        "mushroom"
+      ],
+      "turns": [
+        {
+          "npc": "What's this? It's orange and rabbits love it.",
+          "vi": "Đây là gì? Nó màu cam và những chú thỏ rất thích nó.",
+          "choices": [
+            "It's a carrot.",
+            "It's corn.",
+            "It's a mushroom."
+          ]
+        },
+        {
+          "npc": "Do you like corn?",
+          "vi": "Bạn có thích bắp ngô không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "It's a carrot."
+          ]
+        }
+      ]
+    }
+  ],
+  "home": [
+    {
+      "words": [
+        "mother",
+        "father"
+      ],
+      "turns": [
+        {
+          "npc": "This is my mother.",
+          "vi": "Đây là mẹ của mình.",
+          "choices": [
+            "Nice to meet you.",
+            "Yes, I do.",
+            "It's a lamp."
+          ]
+        },
+        {
+          "npc": "Is that your father?",
+          "vi": "Kia là bố của bạn phải không?",
+          "choices": [
+            "Yes, he is.",
+            "Yes, she is.",
+            "No, I don't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "brother",
+        "sister",
+        "baby"
+      ],
+      "turns": [
+        {
+          "npc": "How many brothers do you have?",
+          "vi": "Bạn có mấy anh/em trai?",
+          "choices": [
+            "I have one brother.",
+            "I'm ten.",
+            "It's a big house."
+          ]
+        },
+        {
+          "npc": "Look at the baby! Is the baby happy?",
+          "vi": "Nhìn em bé kìa! Em bé có vui không?",
+          "choices": [
+            "Yes, she is.",
+            "Yes, I do.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "house",
+        "bedroom",
+        "bathroom",
+        "lamp",
+        "chair"
+      ],
+      "turns": [
+        {
+          "npc": "Welcome to my house! Where is the lamp?",
+          "vi": "Chào mừng đến nhà mình! Cái đèn ở đâu?",
+          "choices": [
+            "It's in the bedroom.",
+            "It's a chair.",
+            "Yes, it is."
+          ]
+        },
+        {
+          "npc": "Please sit on the chair.",
+          "vi": "Mời bạn ngồi lên ghế.",
+          "choices": [
+            "Thank you.",
+            "Goodbye.",
+            "I'm sorry."
+          ]
+        }
+      ]
+    }
+  ],
+  "ocean": [
+    {
+      "words": [
+        "whale",
+        "shark"
+      ],
+      "turns": [
+        {
+          "npc": "Look! It's very big and blue. What is it?",
+          "vi": "Nhìn kìa! Nó rất to và màu xanh. Đó là con gì?",
+          "choices": [
+            "It's a whale.",
+            "It's a crab.",
+            "It's a seal."
+          ]
+        },
+        {
+          "npc": "Can a shark swim?",
+          "vi": "Cá mập có biết bơi không?",
+          "choices": [
+            "Yes, it can.",
+            "Yes, I am.",
+            "No, it can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "octopus",
+        "squid",
+        "crab"
+      ],
+      "turns": [
+        {
+          "npc": "It has eight long arms! What is it?",
+          "vi": "Nó có tám cái tay dài! Đó là con gì?",
+          "choices": [
+            "It's an octopus.",
+            "It's a whale.",
+            "It's a seal."
+          ]
+        },
+        {
+          "npc": "Do you like squid?",
+          "vi": "Bạn có thích mực ống không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it can.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "turtle",
+        "seal",
+        "shrimp",
+        "lobster"
+      ],
+      "turns": [
+        {
+          "npc": "Look at the turtle. Is it fast?",
+          "vi": "Nhìn con rùa kìa. Nó có nhanh không?",
+          "choices": [
+            "No, it isn't. It's slow.",
+            "Yes, it is. It's fast.",
+            "Yes, I do."
+          ]
+        },
+        {
+          "npc": "What's this? It plays with a ball on its nose.",
+          "vi": "Đây là con gì? Nó tung bóng trên mũi.",
+          "choices": [
+            "It's a seal.",
+            "It's a shrimp.",
+            "It's a lobster."
+          ]
+        }
+      ]
+    }
+  ],
+  "school": [
+    {
+      "words": [
+        "pencil",
+        "ruler",
+        "scissors"
+      ],
+      "turns": [
+        {
+          "npc": "What do you have in your school bag?",
+          "vi": "Bạn có gì trong cặp sách?",
+          "choices": [
+            "I have a pencil and a ruler.",
+            "I'm in Class 3A.",
+            "I like music very much."
+          ]
+        },
+        {
+          "npc": "Can I borrow your ruler, please?",
+          "vi": "Cho mình mượn cái thước kẻ của bạn nhé?",
+          "choices": [
+            "Sure. Here you are.",
+            "No, thank you. I'm full.",
+            "Yes, it's a notebook."
+          ]
+        },
+        {
+          "npc": "What do you use to cut paper in art class?",
+          "vi": "Bạn dùng gì để cắt giấy trong giờ mỹ thuật?",
+          "choices": [
+            "I use scissors.",
+            "I use a book.",
+            "I use a pen."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "maths",
+        "music",
+        "art"
+      ],
+      "turns": [
+        {
+          "npc": "What subjects do you have today?",
+          "vi": "Hôm nay bạn có những môn học nào?",
+          "choices": [
+            "I have maths and music.",
+            "I have a ruler and a pen.",
+            "I go to school by bus."
+          ]
+        },
+        {
+          "npc": "You sing very well! Do you like music?",
+          "vi": "Bạn hát hay lắm! Bạn có thích môn Âm nhạc không?",
+          "choices": [
+            "Yes, I do. Thank you!",
+            "No, thank you. I'm full.",
+            "Yes, it is. It's a book."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "science",
+        "book",
+        "notebook"
+      ],
+      "turns": [
+        {
+          "npc": "What's your favourite subject?",
+          "vi": "Môn học yêu thích của bạn là gì?",
+          "choices": [
+            "My favourite subject is science.",
+            "My favourite colour is red.",
+            "I like my blue pen."
+          ]
+        },
+        {
+          "npc": "Why do you like science?",
+          "vi": "Vì sao bạn thích môn Khoa học?",
+          "choices": [
+            "Because it's fun.",
+            "Because it's a book.",
+            "Because I'm eight."
+          ]
+        },
+        {
+          "npc": "Please open your book, class.",
+          "vi": "Cả lớp hãy mở sách ra nào.",
+          "choices": [
+            "OK, Teacher.",
+            "No, I don't.",
+            "Yes, I like it."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-body": [
+    {
+      "words": [
+        "nose",
+        "ear"
+      ],
+      "turns": [
+        {
+          "npc": "Touch your nose!",
+          "vi": "Hãy chạm vào mũi của bạn!",
+          "choices": [
+            "OK! I touch my nose.",
+            "It's an ear.",
+            "Nice to meet you."
+          ]
+        },
+        {
+          "npc": "What's that? You use it to hear music.",
+          "vi": "Đây là gì? Bạn dùng nó để nghe nhạc.",
+          "choices": [
+            "It's an ear.",
+            "It's a nose.",
+            "It's a hand."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "mouth",
+        "hair",
+        "hand"
+      ],
+      "turns": [
+        {
+          "npc": "Open your mouth!",
+          "vi": "Hãy mở miệng ra!",
+          "choices": [
+            "OK! Ah!",
+            "Yes, it is.",
+            "It's a mouth."
+          ]
+        },
+        {
+          "npc": "What's this? It's on your head and it's black.",
+          "vi": "Đây là gì? Nó ở trên đầu bạn và màu đen.",
+          "choices": [
+            "It's hair.",
+            "It's a hand.",
+            "It's a mouth."
+          ]
+        },
+        {
+          "npc": "Now touch your hand!",
+          "vi": "Giờ hãy chạm vào bàn tay của bạn!",
+          "choices": [
+            "OK!",
+            "Goodbye.",
+            "I'm nine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "eye",
+        "tooth",
+        "foot"
+      ],
+      "turns": [
+        {
+          "npc": "Open your eyes!",
+          "vi": "Hãy mở mắt ra!",
+          "choices": [
+            "OK!",
+            "Yes, I do.",
+            "I'm fine, thank you."
+          ]
+        },
+        {
+          "npc": "What's that? It's small and white. You brush it every day.",
+          "vi": "Đây là gì? Nó nhỏ và màu trắng. Bạn đánh răng mỗi ngày.",
+          "choices": [
+            "It's a tooth.",
+            "It's a foot.",
+            "It's an eye."
+          ]
+        },
+        {
+          "npc": "Touch your foot!",
+          "vi": "Hãy chạm vào bàn chân của bạn!",
+          "choices": [
+            "OK!",
+            "You're welcome.",
+            "It's a foot."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-colours": [
+    {
+      "words": [
+        "red",
+        "yellow"
+      ],
+      "turns": [
+        {
+          "npc": "Look at the strawberry! What colour is it?",
+          "vi": "Nhìn quả dâu kìa! Nó màu gì?",
+          "choices": [
+            "It's red.",
+            "It's a strawberry.",
+            "Yes, it is."
+          ]
+        },
+        {
+          "npc": "Is the banana yellow?",
+          "vi": "Quả chuối màu vàng phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "It's red."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "blue",
+        "green",
+        "white"
+      ],
+      "turns": [
+        {
+          "npc": "What colour is the sky today?",
+          "vi": "Hôm nay bầu trời màu gì?",
+          "choices": [
+            "It's blue.",
+            "It's green.",
+            "It's black."
+          ]
+        },
+        {
+          "npc": "What colour is the grass?",
+          "vi": "Cỏ màu gì?",
+          "choices": [
+            "It's green.",
+            "It's white.",
+            "It's pink."
+          ]
+        },
+        {
+          "npc": "Are the clouds white?",
+          "vi": "Những đám mây màu trắng phải không?",
+          "choices": [
+            "Yes, they are.",
+            "Yes, it is.",
+            "No, I don't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "orange",
+        "brown",
+        "black"
+      ],
+      "turns": [
+        {
+          "npc": "What colour is the carrot?",
+          "vi": "Củ cà rốt màu gì?",
+          "choices": [
+            "It's orange.",
+            "It's blue.",
+            "They're orange."
+          ]
+        },
+        {
+          "npc": "What colour is chocolate?",
+          "vi": "Sô-cô-la màu gì?",
+          "choices": [
+            "It's brown.",
+            "It's pink.",
+            "It's blue."
+          ]
+        },
+        {
+          "npc": "Is the cat black?",
+          "vi": "Con mèo màu đen phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, I can't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-toys": [
+    {
+      "words": [
+        "kite",
+        "car"
+      ],
+      "turns": [
+        {
+          "npc": "What do you have?",
+          "vi": "Bạn có đồ chơi gì?",
+          "choices": [
+            "I have a kite.",
+            "I has a kite.",
+            "I'm a kite."
+          ]
+        },
+        {
+          "npc": "Look at Nam! What does he have?",
+          "vi": "Nhìn Nam kìa! Bạn ấy có gì?",
+          "choices": [
+            "He has a car.",
+            "He have a car.",
+            "I have a car."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bus",
+        "plane",
+        "train"
+      ],
+      "turns": [
+        {
+          "npc": "Lan and Mai are my friends. What do they have?",
+          "vi": "Lan và Mai là bạn của mình. Các bạn ấy có gì?",
+          "choices": [
+            "They have buses.",
+            "They has buses.",
+            "He has a bus."
+          ]
+        },
+        {
+          "npc": "Look up! Is it a plane?",
+          "vi": "Nhìn lên kìa! Đó là máy bay phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "doll",
+        "ball",
+        "robot"
+      ],
+      "turns": [
+        {
+          "npc": "Linda is my friend. What does she have?",
+          "vi": "Linda là bạn của mình. Bạn ấy có gì?",
+          "choices": [
+            "She has a doll.",
+            "She have a doll.",
+            "They have a doll."
+          ]
+        },
+        {
+          "npc": "Do you like toys?",
+          "vi": "Bạn có thích đồ chơi không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "It's a ball."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-jobs": [
+    {
+      "words": [
+        "doctor",
+        "teacher"
+      ],
+      "turns": [
+        {
+          "npc": "Look at my mother! What's her job?",
+          "vi": "Nhìn mẹ mình kìa! Mẹ làm nghề gì?",
+          "choices": [
+            "She's a doctor.",
+            "She's doctor.",
+            "It's a doctor."
+          ]
+        },
+        {
+          "npc": "Is your father a teacher?",
+          "vi": "Bố bạn là giáo viên phải không?",
+          "choices": [
+            "Yes, he is.",
+            "Yes, she is.",
+            "Yes, I do."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "singer",
+        "farmer",
+        "cook"
+      ],
+      "turns": [
+        {
+          "npc": "Listen! She sings songs on TV. What's her job?",
+          "vi": "Nghe nè! Cô ấy hát trên TV. Cô ấy làm nghề gì?",
+          "choices": [
+            "She's a singer.",
+            "She's a cook.",
+            "She's a farmer."
+          ]
+        },
+        {
+          "npc": "Is he a farmer? He works on a farm with cows.",
+          "vi": "Chú ấy là nông dân phải không? Chú làm việc ở nông trại với bò.",
+          "choices": [
+            "Yes, he is.",
+            "Yes, she is.",
+            "Yes, it does."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "pilot",
+        "artist",
+        "firefighter"
+      ],
+      "turns": [
+        {
+          "npc": "What's his job? He flies a plane.",
+          "vi": "Chú ấy làm nghề gì? Chú lái máy bay.",
+          "choices": [
+            "He's a pilot.",
+            "He's a firefighter.",
+            "He's an artist."
+          ]
+        },
+        {
+          "npc": "Is she an artist? She paints pictures.",
+          "vi": "Cô ấy là họa sĩ phải không? Cô vẽ tranh.",
+          "choices": [
+            "Yes, she is.",
+            "Yes, he is.",
+            "No, I don't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-outdoor": [
+    {
+      "words": [
+        "running",
+        "walking",
+        "skating"
+      ],
+      "turns": [
+        {
+          "npc": "Do you like running?",
+          "vi": "Bạn có thích chạy bộ không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "Yes, it is."
+          ]
+        },
+        {
+          "npc": "What's he doing? He has roller skates.",
+          "vi": "Bạn ấy đang làm gì? Bạn ấy có đôi giày patin.",
+          "choices": [
+            "He's skating.",
+            "He skating.",
+            "He's skate."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cycling",
+        "painting",
+        "swimming"
+      ],
+      "turns": [
+        {
+          "npc": "What's she doing? She's on a bike.",
+          "vi": "Bạn ấy đang làm gì? Bạn ấy ngồi trên xe đạp.",
+          "choices": [
+            "She's cycling.",
+            "She's painting.",
+            "She's swimming."
+          ]
+        },
+        {
+          "npc": "What are they doing? They are in the pool.",
+          "vi": "Các bạn ấy đang làm gì? Các bạn ở trong hồ bơi.",
+          "choices": [
+            "They're swimming.",
+            "They're cycling.",
+            "They're painting."
+          ]
+        },
+        {
+          "npc": "Do you like painting?",
+          "vi": "Bạn có thích vẽ tranh không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "No, I can."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "football",
+        "badminton",
+        "volleyball"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like?",
+          "vi": "Bạn thích gì?",
+          "choices": [
+            "I like football.",
+            "I likes football.",
+            "I'm football."
+          ]
+        },
+        {
+          "npc": "Let's play badminton!",
+          "vi": "Mình cùng chơi cầu lông nhé!",
+          "choices": [
+            "OK, let's go!",
+            "Yes, I am.",
+            "It's badminton."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-jobs": [
+    {
+      "words": [
+        "farmer",
+        "teacher"
+      ],
+      "turns": [
+        {
+          "npc": "What does your uncle do?",
+          "vi": "Chú của bạn làm nghề gì?",
+          "choices": [
+            "He's a farmer.",
+            "He's fine, thank you.",
+            "Yes, he does."
+          ]
+        },
+        {
+          "npc": "Where does he work?",
+          "vi": "Chú ấy làm việc ở đâu?",
+          "choices": [
+            "He works on a farm.",
+            "He's a farm.",
+            "Yes, he works."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "nurse"
+      ],
+      "turns": [
+        {
+          "npc": "What does your mother do?",
+          "vi": "Mẹ của bạn làm nghề gì?",
+          "choices": [
+            "She's a nurse.",
+            "She's nine.",
+            "Yes, she does."
+          ]
+        },
+        {
+          "npc": "Where does she work?",
+          "vi": "Mẹ làm việc ở đâu?",
+          "choices": [
+            "She works at a hospital.",
+            "She's a hospital.",
+            "Yes, she is."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "pilot",
+        "firefighter",
+        "chef"
+      ],
+      "turns": [
+        {
+          "npc": "Is your father a pilot?",
+          "vi": "Bố bạn là phi công phải không?",
+          "choices": [
+            "Yes, he is.",
+            "Yes, he does.",
+            "No, he can't."
+          ]
+        },
+        {
+          "npc": "Is your brother a firefighter?",
+          "vi": "Anh bạn là lính cứu hỏa phải không?",
+          "choices": [
+            "No, he isn't. He's a chef.",
+            "No, he doesn't. He's a chef.",
+            "Yes, I am."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-skills": [
+    {
+      "words": [
+        "swim",
+        "dance"
+      ],
+      "turns": [
+        {
+          "npc": "Can you swim?",
+          "vi": "Bạn biết bơi không?",
+          "choices": [
+            "Yes, I can.",
+            "Yes, I do.",
+            "No, I'm not."
+          ]
+        },
+        {
+          "npc": "Can your sister dance?",
+          "vi": "Chị bạn biết nhảy múa không?",
+          "choices": [
+            "Yes, she can.",
+            "Yes, she is.",
+            "No, she doesn't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cook",
+        "sing"
+      ],
+      "turns": [
+        {
+          "npc": "What can you do?",
+          "vi": "Bạn biết làm gì?",
+          "choices": [
+            "I can cook.",
+            "I cooks.",
+            "I'm fine, thank you."
+          ]
+        },
+        {
+          "npc": "Can your dad sing?",
+          "vi": "Bố bạn biết hát không?",
+          "choices": [
+            "No, he can't.",
+            "No, he isn't.",
+            "I can sings."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "skate",
+        "paint",
+        "climb"
+      ],
+      "turns": [
+        {
+          "npc": "Can you skate?",
+          "vi": "Bạn biết trượt patin không?",
+          "choices": [
+            "No, I can't, but I can paint.",
+            "Yes, I does.",
+            "No, I don't can."
+          ]
+        },
+        {
+          "npc": "Can monkeys climb trees?",
+          "vi": "Khỉ có biết leo cây không?",
+          "choices": [
+            "Yes, they can.",
+            "Yes, they do.",
+            "No, it can't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-weather": [
+    {
+      "words": [
+        "sunny",
+        "rainy"
+      ],
+      "turns": [
+        {
+          "npc": "What's the weather like today?",
+          "vi": "Hôm nay thời tiết thế nào?",
+          "choices": [
+            "It's sunny.",
+            "It's a sunny.",
+            "I'm sunny."
+          ]
+        },
+        {
+          "npc": "Do you like rainy days?",
+          "vi": "Bạn có thích những ngày mưa không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "It's rainy day."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cloudy",
+        "windy",
+        "stormy"
+      ],
+      "turns": [
+        {
+          "npc": "What's the weather like in Hue today?",
+          "vi": "Hôm nay thời tiết ở Huế thế nào?",
+          "choices": [
+            "It's cloudy and windy.",
+            "It's a cloudy.",
+            "I'm cloudy and windy."
+          ]
+        },
+        {
+          "npc": "Is it stormy?",
+          "vi": "Trời có bão không?",
+          "choices": [
+            "No, it isn't.",
+            "No, I don't.",
+            "No, it can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "snowy",
+        "hot",
+        "freezing",
+        "foggy"
+      ],
+      "turns": [
+        {
+          "npc": "It's snowy in Sapa. Is it hot there?",
+          "vi": "Ở Sa Pa có tuyết. Ở đó có nóng không?",
+          "choices": [
+            "No, it isn't. It's freezing.",
+            "Yes, I am.",
+            "It's a snowy."
+          ]
+        },
+        {
+          "npc": "What was the weather like yesterday?",
+          "vi": "Hôm qua thời tiết thế nào?",
+          "choices": [
+            "It was foggy.",
+            "It is foggy yesterday.",
+            "It were foggy."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-zoo": [
+    {
+      "words": [
+        "lion",
+        "giraffe"
+      ],
+      "turns": [
+        {
+          "npc": "What animal is this? It roars loudly.",
+          "vi": "Đây là con vật gì? Nó gầm rất to.",
+          "choices": [
+            "It's a lion.",
+            "They're lions.",
+            "It's an lion."
+          ]
+        },
+        {
+          "npc": "Do you like giraffes?",
+          "vi": "Bạn có thích hươu cao cổ không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "It's a giraffe."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "hippo",
+        "peacock"
+      ],
+      "turns": [
+        {
+          "npc": "What are those animals?",
+          "vi": "Những con vật kia là gì?",
+          "choices": [
+            "They're hippos.",
+            "It's a hippo.",
+            "They're a hippo."
+          ]
+        },
+        {
+          "npc": "Why do you like peacocks?",
+          "vi": "Vì sao bạn thích chim công?",
+          "choices": [
+            "Because they dance beautifully.",
+            "Yes, I do.",
+            "Because to dance beautiful."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "kangaroo",
+        "penguin"
+      ],
+      "turns": [
+        {
+          "npc": "What animal do you want to see?",
+          "vi": "Bạn muốn xem con vật nào?",
+          "choices": [
+            "I want to see kangaroos.",
+            "I want see kangaroos.",
+            "I want to seeing kangaroos."
+          ]
+        },
+        {
+          "npc": "Can penguins fly?",
+          "vi": "Chim cánh cụt có biết bay không?",
+          "choices": [
+            "No, they can't.",
+            "Yes, they do.",
+            "No, it isn't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-city": [
+    {
+      "words": [
+        "bakery",
+        "supermarket"
+      ],
+      "turns": [
+        {
+          "npc": "Let's go to the bakery!",
+          "vi": "Chúng ta đến tiệm bánh nhé!",
+          "choices": [
+            "Great! Let's go.",
+            "Yes, I am.",
+            "It's a bakery."
+          ]
+        },
+        {
+          "npc": "Do you want to go to the supermarket with me?",
+          "vi": "Bạn có muốn đến siêu thị với mình không?",
+          "choices": [
+            "Yes, let's go!",
+            "Yes, it is.",
+            "I'm fine, thanks."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cinema",
+        "bookshop",
+        "hospital"
+      ],
+      "turns": [
+        {
+          "npc": "Where do you want to go?",
+          "vi": "Bạn muốn đi đâu?",
+          "choices": [
+            "I want to go to the cinema.",
+            "I go want to the cinema.",
+            "I'm cinema, thank you."
+          ]
+        },
+        {
+          "npc": "Is the bookshop near the hospital?",
+          "vi": "Hiệu sách có ở gần bệnh viện không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "park",
+        "stadium",
+        "hotel"
+      ],
+      "turns": [
+        {
+          "npc": "Where is the hotel?",
+          "vi": "Khách sạn ở đâu?",
+          "choices": [
+            "It's near the park.",
+            "It's a hotel.",
+            "Yes, it is."
+          ]
+        },
+        {
+          "npc": "Is the stadium opposite the park?",
+          "vi": "Sân vận động có đối diện công viên không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, it does.",
+            "It's a stadium."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-hobbies": [
+    {
+      "words": [
+        "reading",
+        "painting"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like doing in your free time?",
+          "vi": "Lúc rảnh bạn thích làm gì?",
+          "choices": [
+            "I like reading.",
+            "I'm fine, thank you.",
+            "It's on the table."
+          ]
+        },
+        {
+          "npc": "Do you like painting?",
+          "vi": "Bạn có thích vẽ tranh không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "No, it isn't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "swimming",
+        "cycling",
+        "skating"
+      ],
+      "turns": [
+        {
+          "npc": "What do you do at the weekend?",
+          "vi": "Cuối tuần bạn làm gì?",
+          "choices": [
+            "I often go swimming.",
+            "I'm ten years old.",
+            "He often goes swimming."
+          ]
+        },
+        {
+          "npc": "Does your brother like cycling?",
+          "vi": "Anh trai bạn có thích đạp xe không?",
+          "choices": [
+            "Yes, he does.",
+            "Yes, he is.",
+            "No, I don't."
+          ]
+        },
+        {
+          "npc": "How often do you go skating?",
+          "vi": "Bạn đi trượt băng bao lâu một lần?",
+          "choices": [
+            "I sometimes go skating.",
+            "Yes, I do.",
+            "It's skating."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "dancing",
+        "cooking",
+        "camping"
+      ],
+      "turns": [
+        {
+          "npc": "What does your sister like doing?",
+          "vi": "Chị bạn thích làm gì?",
+          "choices": [
+            "She likes dancing.",
+            "She like dancing.",
+            "She is dancing like."
+          ]
+        },
+        {
+          "npc": "Do you like cooking?",
+          "vi": "Bạn có thích nấu ăn không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I can.",
+            "No, she doesn't."
+          ]
+        },
+        {
+          "npc": "Let's go camping this weekend!",
+          "vi": "Cuối tuần này mình đi cắm trại nhé!",
+          "choices": [
+            "Great idea!",
+            "Yes, it is.",
+            "I'm camping no."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-tet": [
+    {
+      "words": [
+        "fireworks",
+        "party"
+      ],
+      "turns": [
+        {
+          "npc": "Where will you go at Tet?",
+          "vi": "Tết này bạn sẽ đi đâu?",
+          "choices": [
+            "I'll go to a fireworks show.",
+            "I went to a fireworks show tomorrow.",
+            "I'm fine, thank you."
+          ]
+        },
+        {
+          "npc": "Will you go to a New Year party?",
+          "vi": "Bạn sẽ đi tiệc năm mới chứ?",
+          "choices": [
+            "Yes, I will.",
+            "Yes, I do.",
+            "No, I don't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "blossom",
+        "lantern",
+        "roses"
+      ],
+      "turns": [
+        {
+          "npc": "Will you decorate the house for Tet?",
+          "vi": "Bạn sẽ trang trí nhà đón Tết chứ?",
+          "choices": [
+            "Yes, I will. I'll buy some blossom.",
+            "Yes, I do.",
+            "No, it isn't."
+          ]
+        },
+        {
+          "npc": "What will you buy at the flower festival?",
+          "vi": "Bạn sẽ mua gì ở hội hoa?",
+          "choices": [
+            "I'll buy some roses.",
+            "I bought some roses tomorrow.",
+            "Yes, I will."
+          ]
+        },
+        {
+          "npc": "Look at the red lantern! Is it beautiful?",
+          "vi": "Nhìn đèn lồng đỏ kìa! Nó đẹp không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, I can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "envelope",
+        "gift",
+        "sweets"
+      ],
+      "turns": [
+        {
+          "npc": "What will you get at Tet?",
+          "vi": "Tết này bạn sẽ nhận được gì?",
+          "choices": [
+            "I'll get a lucky money envelope.",
+            "I'm at Tet.",
+            "Yes, I will."
+          ]
+        },
+        {
+          "npc": "Will you give a gift to your grandma?",
+          "vi": "Bạn sẽ tặng quà cho bà chứ?",
+          "choices": [
+            "Yes, I will.",
+            "Yes, it is.",
+            "No, she isn't."
+          ]
+        },
+        {
+          "npc": "Would you like some sweets?",
+          "vi": "Bạn có muốn ăn kẹo không?",
+          "choices": [
+            "Yes, please.",
+            "Yes, I will.",
+            "No, it isn't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-weather": [
+    {
+      "words": [
+        "sunny",
+        "rainy"
+      ],
+      "turns": [
+        {
+          "npc": "How's the weather today?",
+          "vi": "Hôm nay thời tiết thế nào?",
+          "choices": [
+            "It's sunny.",
+            "I'm sunny.",
+            "It's a sun."
+          ]
+        },
+        {
+          "npc": "Is it rainy today?",
+          "vi": "Hôm nay trời có mưa không?",
+          "choices": [
+            "No, it isn't. It's sunny.",
+            "No, I'm not.",
+            "Yes, I do."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cold",
+        "snowy",
+        "windy"
+      ],
+      "turns": [
+        {
+          "npc": "What's the weather like in winter?",
+          "vi": "Mùa đông thời tiết thế nào?",
+          "choices": [
+            "It's cold and snowy.",
+            "It cold and snowy.",
+            "I'm cold and snowy."
+          ]
+        },
+        {
+          "npc": "Is it windy today?",
+          "vi": "Hôm nay có gió không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "Yes, it does."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "hot",
+        "stormy",
+        "foggy"
+      ],
+      "turns": [
+        {
+          "npc": "Is it hot in summer?",
+          "vi": "Mùa hè trời có nóng không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I am.",
+            "No, it don't."
+          ]
+        },
+        {
+          "npc": "Look at the dark sky! Is it stormy?",
+          "vi": "Nhìn bầu trời tối kìa! Có bão phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, it can't."
+          ]
+        },
+        {
+          "npc": "It's foggy. Can you see the bus?",
+          "vi": "Trời có sương mù. Bạn có thấy xe buýt không?",
+          "choices": [
+            "No, I can't.",
+            "No, it doesn't.",
+            "Yes, I does."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-transport": [
+    {
+      "words": [
+        "bus",
+        "taxi"
+      ],
+      "turns": [
+        {
+          "npc": "Excuse me! How can I get to Hoan Kiem Lake?",
+          "vi": "Xin lỗi! Làm sao để đến Hồ Hoàn Kiếm?",
+          "choices": [
+            "You can get there by bus.",
+            "You can get there at bus.",
+            "Yes, you can."
+          ]
+        },
+        {
+          "npc": "Is it far away?",
+          "vi": "Nó có xa không?",
+          "choices": [
+            "Yes, it is. Let's go by taxi.",
+            "Yes, I do.",
+            "No, it can't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bicycle",
+        "boat",
+        "train"
+      ],
+      "turns": [
+        {
+          "npc": "How do you go to school?",
+          "vi": "Bạn đến trường bằng gì?",
+          "choices": [
+            "I go by bicycle.",
+            "I go at bicycle.",
+            "I'm go bicycle."
+          ]
+        },
+        {
+          "npc": "How can we get to the island?",
+          "vi": "Làm sao để đến hòn đảo?",
+          "choices": [
+            "You can get there by boat.",
+            "Yes, I can.",
+            "It's an island."
+          ]
+        },
+        {
+          "npc": "Is a train fast?",
+          "vi": "Tàu hỏa có nhanh không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, it does.",
+            "No, I don't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "plane",
+        "helicopter",
+        "rocket"
+      ],
+      "turns": [
+        {
+          "npc": "How can I get to the moon?",
+          "vi": "Làm sao để lên mặt trăng?",
+          "choices": [
+            "You can get there by rocket.",
+            "Yes, you can.",
+            "It's a moon."
+          ]
+        },
+        {
+          "npc": "Does your uncle go to Da Nang by plane?",
+          "vi": "Chú bạn đi Đà Nẵng bằng máy bay à?",
+          "choices": [
+            "Yes, he does.",
+            "Yes, he is.",
+            "No, I don't."
+          ]
+        },
+        {
+          "npc": "Look! What's that in the sky? It has a big fan on top.",
+          "vi": "Nhìn kìa! Gì trên trời thế? Nó có cái quạt lớn ở trên.",
+          "choices": [
+            "It's a helicopter.",
+            "It's a bicycle.",
+            "It's a taxi."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-health": [
+    {
+      "words": [
+        "yoga",
+        "jogging"
+      ],
+      "turns": [
+        {
+          "npc": "How do you stay healthy?",
+          "vi": "Bạn giữ gìn sức khỏe bằng cách nào?",
+          "choices": [
+            "I do yoga every day.",
+            "I am healthy yesterday.",
+            "I do yoga every days."
+          ]
+        },
+        {
+          "npc": "How often do you go jogging?",
+          "vi": "Bạn chạy bộ bao lâu một lần?",
+          "choices": [
+            "Three times a week.",
+            "Yes, I do.",
+            "It's jogging."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "salad",
+        "broccoli",
+        "fruit"
+      ],
+      "turns": [
+        {
+          "npc": "Do you eat healthy food?",
+          "vi": "Bạn có ăn đồ ăn lành mạnh không?",
+          "choices": [
+            "Yes, I do. I eat a lot of fruit.",
+            "Yes, I am.",
+            "No, I can't."
+          ]
+        },
+        {
+          "npc": "What do you like in your salad?",
+          "vi": "Bạn thích gì trong món rau trộn?",
+          "choices": [
+            "I like broccoli.",
+            "I like broccoli is.",
+            "I'm broccoli."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "football",
+        "badminton",
+        "sleep"
+      ],
+      "turns": [
+        {
+          "npc": "Do you play sports?",
+          "vi": "Bạn có chơi thể thao không?",
+          "choices": [
+            "Yes, I do. I play football.",
+            "Yes, I play. Football do.",
+            "No, I'm not."
+          ]
+        },
+        {
+          "npc": "How often do you play badminton?",
+          "vi": "Bạn chơi cầu lông bao lâu một lần?",
+          "choices": [
+            "Twice a week.",
+            "Yes, I do.",
+            "It's badminton."
+          ]
+        },
+        {
+          "npc": "Do you sleep well at night?",
+          "vi": "Ban đêm bạn ngủ ngon không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, I am.",
+            "No, it isn't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-neighbourhood": [
+    {
+      "words": [
+        "temple",
+        "cathedral",
+        "museum"
+      ],
+      "turns": [
+        {
+          "npc": "Is there a temple in your neighbourhood?",
+          "vi": "Khu phố bạn có ngôi đền nào không?",
+          "choices": [
+            "Yes, there is.",
+            "Yes, there are.",
+            "No, it isn't."
+          ]
+        },
+        {
+          "npc": "Is the cathedral far from your school?",
+          "vi": "Nhà thờ lớn có xa trường bạn không?",
+          "choices": [
+            "No, it's very near.",
+            "Yes, there is.",
+            "It's on Sunday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "station",
+        "hospital",
+        "supermarket"
+      ],
+      "turns": [
+        {
+          "npc": "Excuse me, where is the station?",
+          "vi": "Xin lỗi, ga tàu ở đâu vậy?",
+          "choices": [
+            "It's next to the supermarket.",
+            "It's a big station.",
+            "Yes, I like it."
+          ]
+        },
+        {
+          "npc": "How can I get to the hospital?",
+          "vi": "Làm sao để tôi đến bệnh viện?",
+          "choices": [
+            "Go straight and turn left.",
+            "Yes, it can.",
+            "It's busy and noisy."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cinema",
+        "library",
+        "bank"
+      ],
+      "turns": [
+        {
+          "npc": "What is there near your house?",
+          "vi": "Gần nhà bạn có gì?",
+          "choices": [
+            "There is a cinema and a bank.",
+            "There are a cinema.",
+            "I am a student."
+          ]
+        },
+        {
+          "npc": "Do you like your neighbourhood?",
+          "vi": "Bạn có thích khu phố của mình không?",
+          "choices": [
+            "Yes, I do. It's very friendly.",
+            "Yes, it does.",
+            "No, I'm not."
+          ]
+        },
+        {
+          "npc": "Where do you read books?",
+          "vi": "Bạn đọc sách ở đâu?",
+          "choices": [
+            "At the library.",
+            "By the bank.",
+            "On Sunday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-sports": [
+    {
+      "words": [
+        "football",
+        "badminton",
+        "karate"
+      ],
+      "turns": [
+        {
+          "npc": "What sports do you play?",
+          "vi": "Bạn chơi những môn thể thao nào?",
+          "choices": [
+            "I play football and badminton.",
+            "I plays football.",
+            "I am football."
+          ]
+        },
+        {
+          "npc": "Do you do karate?",
+          "vi": "Bạn có tập karate không?",
+          "choices": [
+            "Yes, I do. I practise on Saturdays.",
+            "Yes, it is.",
+            "No, he don't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "swimming",
+        "cycling",
+        "skating"
+      ],
+      "turns": [
+        {
+          "npc": "How often do you go swimming?",
+          "vi": "Bạn đi bơi bao lâu một lần?",
+          "choices": [
+            "Twice a week.",
+            "For two hours.",
+            "Yesterday."
+          ]
+        },
+        {
+          "npc": "Do you like cycling?",
+          "vi": "Bạn có thích đạp xe không?",
+          "choices": [
+            "Yes, I do. It keeps me fit.",
+            "Yes, I'm.",
+            "I like swim."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "tennis",
+        "basketball",
+        "volleyball"
+      ],
+      "turns": [
+        {
+          "npc": "Which sport do you play with a racket and a net?",
+          "vi": "Môn nào chơi bằng vợt và lưới?",
+          "choices": [
+            "Tennis.",
+            "Volleyball.",
+            "Basketball."
+          ]
+        },
+        {
+          "npc": "Why do you like basketball?",
+          "vi": "Vì sao bạn thích bóng rổ?",
+          "choices": [
+            "Because it's exciting.",
+            "Because I do.",
+            "Because tomorrow."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-wonders": [
+    {
+      "words": [
+        "backpack",
+        "compass",
+        "suncream"
+      ],
+      "turns": [
+        {
+          "npc": "We are going to the desert. What should we take?",
+          "vi": "Chúng ta sắp đến sa mạc. Nên mang gì nhỉ?",
+          "choices": [
+            "We should take a compass and suncream.",
+            "We took a compass yesterday.",
+            "We should to take it."
+          ]
+        },
+        {
+          "npc": "Is your backpack heavy?",
+          "vi": "Ba lô của bạn có nặng không?",
+          "choices": [
+            "No, it isn't. It's light.",
+            "No, I don't.",
+            "Yes, he is."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "island",
+        "boat",
+        "desert"
+      ],
+      "turns": [
+        {
+          "npc": "How can we get to the island?",
+          "vi": "Làm sao để chúng ta ra đảo?",
+          "choices": [
+            "We can go by boat.",
+            "We can go in desert.",
+            "We are an island."
+          ]
+        },
+        {
+          "npc": "Is the desert hot?",
+          "vi": "Sa mạc có nóng không?",
+          "choices": [
+            "Yes, it is. It's very hot and dry.",
+            "Yes, it does.",
+            "No, there isn't."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "rock",
+        "plaster",
+        "mountain"
+      ],
+      "turns": [
+        {
+          "npc": "I fell on a rock! Do you have a plaster?",
+          "vi": "Mình bị ngã vào tảng đá! Bạn có băng dán không?",
+          "choices": [
+            "Yes, here you are.",
+            "Yes, I am.",
+            "No, it's a mountain."
+          ]
+        },
+        {
+          "npc": "Is it a high mountain?",
+          "vi": "Đó có phải ngọn núi cao không?",
+          "choices": [
+            "Yes, it's very high.",
+            "Yes, it has.",
+            "No, I don't."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-food": [
+    {
+      "words": [
+        "pancake",
+        "butter",
+        "tea"
+      ],
+      "turns": [
+        {
+          "npc": "What would you like for breakfast?",
+          "vi": "Bạn muốn ăn gì cho bữa sáng?",
+          "choices": [
+            "I'd like some pancakes with butter.",
+            "I like to breakfast.",
+            "Yes, I would."
+          ]
+        },
+        {
+          "npc": "Would you like some tea?",
+          "vi": "Bạn uống chút trà nhé?",
+          "choices": [
+            "Yes, please.",
+            "Yes, I like.",
+            "No, I'm not."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "onion",
+        "salt",
+        "beef"
+      ],
+      "turns": [
+        {
+          "npc": "How much beef do we need for the soup?",
+          "vi": "Chúng ta cần bao nhiêu thịt bò cho món súp?",
+          "choices": [
+            "About three hundred grams.",
+            "About three.",
+            "Yes, we need."
+          ]
+        },
+        {
+          "npc": "How many onions do we need?",
+          "vi": "Chúng ta cần bao nhiêu củ hành?",
+          "choices": [
+            "We need two.",
+            "We need two much.",
+            "We need a little."
+          ]
+        },
+        {
+          "npc": "Do we need any salt?",
+          "vi": "Chúng ta có cần muối không?",
+          "choices": [
+            "Yes, a little.",
+            "Yes, a few.",
+            "Yes, many."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "omelette",
+        "lemonade",
+        "pie"
+      ],
+      "turns": [
+        {
+          "npc": "Which dish is made with eggs and fried in a pan?",
+          "vi": "Món nào làm từ trứng và rán trong chảo?",
+          "choices": [
+            "An omelette.",
+            "Lemonade.",
+            "A pie."
+          ]
+        },
+        {
+          "npc": "Would you like a glass of lemonade?",
+          "vi": "Bạn uống một ly nước chanh nhé?",
+          "choices": [
+            "Yes, please. It's very hot today.",
+            "Yes, I'm.",
+            "No, it isn't a pie."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-traffic": [
+    {
+      "words": [
+        "bus",
+        "bicycle",
+        "motorbike",
+        "helmet"
+      ],
+      "turns": [
+        {
+          "npc": "How do you go to school?",
+          "vi": "Bạn đến trường bằng gì?",
+          "choices": [
+            "I go by bus.",
+            "I go to bus.",
+            "Yes, I go."
+          ]
+        },
+        {
+          "npc": "You should wear a helmet when you ride a motorbike.",
+          "vi": "Bạn nên đội mũ bảo hiểm khi đi xe máy.",
+          "choices": [
+            "Yes, I always wear one.",
+            "Yes, I wear it motorbike.",
+            "No, it's not a helmet."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "pedestrian",
+        "taxi",
+        "ambulance"
+      ],
+      "turns": [
+        {
+          "npc": "Who walks on the pavement?",
+          "vi": "Ai đi bộ trên vỉa hè?",
+          "choices": [
+            "A pedestrian.",
+            "An ambulance.",
+            "A taxi."
+          ]
+        },
+        {
+          "npc": "The ambulance is coming. What should drivers do?",
+          "vi": "Xe cứu thương đang đến. Các tài xế nên làm gì?",
+          "choices": [
+            "They should move to the side.",
+            "They should to speed.",
+            "They are should stop."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "tram",
+        "truck",
+        "tractor"
+      ],
+      "turns": [
+        {
+          "npc": "Which vehicle runs on rails in the city?",
+          "vi": "Phương tiện nào chạy trên đường ray trong thành phố?",
+          "choices": [
+            "A tram.",
+            "A tractor.",
+            "A taxi."
+          ]
+        },
+        {
+          "npc": "Is it safe to ride a bike in front of a truck?",
+          "vi": "Đi xe đạp ngay trước xe tải có an toàn không?",
+          "choices": [
+            "No, it isn't. It's dangerous.",
+            "Yes, it does.",
+            "No, it don't."
+          ]
+        },
+        {
+          "npc": "Where do farmers drive a tractor?",
+          "vi": "Nông dân lái máy kéo ở đâu?",
+          "choices": [
+            "In the fields.",
+            "By the tractor.",
+            "Under the bus."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-hobbies": [
+    {
+      "words": [
+        "jogging",
+        "gardening",
+        "yoga"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like doing in your free time?",
+          "vi": "Rảnh rỗi bạn thích làm gì?",
+          "choices": [
+            "I like jogging in the park.",
+            "I like jog.",
+            "I'm like yoga."
+          ]
+        },
+        {
+          "npc": "Is gardening a good hobby?",
+          "vi": "Làm vườn có phải sở thích hay không?",
+          "choices": [
+            "Yes, it is. It's relaxing.",
+            "Yes, I'm.",
+            "Yes, it does."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "painting",
+        "photography",
+        "reading"
+      ],
+      "turns": [
+        {
+          "npc": "Does your sister like painting?",
+          "vi": "Chị bạn có thích vẽ tranh không?",
+          "choices": [
+            "Yes, she does.",
+            "Yes, she likes.",
+            "No, she don't."
+          ]
+        },
+        {
+          "npc": "What does your brother enjoy doing?",
+          "vi": "Anh bạn thích làm gì?",
+          "choices": [
+            "He enjoys photography.",
+            "He enjoy photography.",
+            "He is photography."
+          ]
+        },
+        {
+          "npc": "Why do you love reading?",
+          "vi": "Vì sao bạn yêu thích đọc sách?",
+          "choices": [
+            "Because it's interesting.",
+            "Because I am read.",
+            "Because yes."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "singing",
+        "dancing",
+        "fishing",
+        "knitting",
+        "cooking"
+      ],
+      "turns": [
+        {
+          "npc": "Do you prefer singing or dancing?",
+          "vi": "Bạn thích hát hơn hay nhảy hơn?",
+          "choices": [
+            "I prefer dancing.",
+            "I prefers dancing.",
+            "I am prefer dancing."
+          ]
+        },
+        {
+          "npc": "My grandma enjoys knitting. What about your grandpa?",
+          "vi": "Bà mình thích đan len. Còn ông bạn thì sao?",
+          "choices": [
+            "He loves fishing.",
+            "He love fishing.",
+            "He is fishing love."
+          ]
+        },
+        {
+          "npc": "What is your mum's hobby?",
+          "vi": "Sở thích của mẹ bạn là gì?",
+          "choices": [
+            "She likes cooking.",
+            "She like cooking.",
+            "She cooking likes."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-countryside": [
+    {
+      "words": [
+        "farmer",
+        "cattle",
+        "horse"
+      ],
+      "turns": [
+        {
+          "npc": "Look at that farmer! What is he doing?",
+          "vi": "Nhìn người nông dân kia! Ông ấy đang làm gì thế?",
+          "choices": [
+            "He is feeding the cattle.",
+            "Yes, he is very hospitable.",
+            "He feeding the cattle."
+          ]
+        },
+        {
+          "npc": "Have you ever ridden a horse?",
+          "vi": "Bạn đã bao giờ cưỡi ngựa chưa?",
+          "choices": [
+            "Yes, I have. It was great fun.",
+            "Yes, it is. It was great fun.",
+            "No, I ride it to the cinema."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "harvester",
+        "crop",
+        "orchard"
+      ],
+      "turns": [
+        {
+          "npc": "What is the big machine in the field?",
+          "vi": "Cỗ máy lớn trên cánh đồng là gì vậy?",
+          "choices": [
+            "It's a harvester. It helps farmers gather the crops.",
+            "It's a harvester. It helps the crops gather farmers.",
+            "It's very hospitable, thank you."
+          ]
+        },
+        {
+          "npc": "Do you grow fruit trees in an orchard?",
+          "vi": "Nhà bạn có trồng cây ăn quả trong vườn không?",
+          "choices": [
+            "Yes, we do. We grow oranges and lychees.",
+            "Yes, we are. We grows oranges.",
+            "No, we don't. I am in an orchard."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "ferry",
+        "kite",
+        "mountain"
+      ],
+      "turns": [
+        {
+          "npc": "How do people cross the river in your village?",
+          "vi": "Người dân làng bạn qua sông bằng cách nào?",
+          "choices": [
+            "They take a ferry.",
+            "They crossing a ferry.",
+            "It is a very long river."
+          ]
+        },
+        {
+          "npc": "Where do children fly kites in the countryside?",
+          "vi": "Trẻ em thả diều ở đâu ở vùng quê?",
+          "choices": [
+            "They fly them in the open fields.",
+            "Yes, they fly them.",
+            "They flew them tomorrow."
+          ]
+        },
+        {
+          "npc": "Is the view from the mountain picturesque?",
+          "vi": "Cảnh nhìn từ trên núi có đẹp như tranh không?",
+          "choices": [
+            "Yes, it is. It's really picturesque.",
+            "Yes, I do. It's really picturesque.",
+            "No, it doesn't. It's a kite."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-disasters": [
+    {
+      "words": [
+        "storm",
+        "tornado",
+        "siren"
+      ],
+      "turns": [
+        {
+          "npc": "The weather bureau warned that a powerful storm is coming. What should we do?",
+          "vi": "Đài khí tượng cảnh báo một cơn bão mạnh sắp đến. Chúng ta nên làm gì?",
+          "choices": [
+            "We should stay at home and listen to the news.",
+            "We should go swimming at the beach.",
+            "We should have stayed at home tomorrow."
+          ]
+        },
+        {
+          "npc": "Have you ever seen a tornado?",
+          "vi": "Bạn đã bao giờ thấy lốc xoáy chưa?",
+          "choices": [
+            "No, I haven't. I've only seen one on TV.",
+            "No, I haven't. I only saw it on TV tomorrow.",
+            "Yes, I have seen a tornado last night."
+          ]
+        },
+        {
+          "npc": "What does the siren mean?",
+          "vi": "Tiếng còi báo động có nghĩa là gì?",
+          "choices": [
+            "It warns people about danger.",
+            "It warns danger to people about.",
+            "It is a very hot day."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "earthquake",
+        "landslide",
+        "tsunami"
+      ],
+      "turns": [
+        {
+          "npc": "What can happen after a strong earthquake under the sea?",
+          "vi": "Điều gì có thể xảy ra sau một trận động đất mạnh dưới biển?",
+          "choices": [
+            "It may cause a tsunami.",
+            "It may causes a tsunami.",
+            "It is a strong tsunami yesterday."
+          ]
+        },
+        {
+          "npc": "Why did the landslide block the road?",
+          "vi": "Tại sao vụ sạt lở lại chặn mất con đường?",
+          "choices": [
+            "Because heavy rain made the soil slide down.",
+            "Because the road is very beautiful.",
+            "Because heavy rain make the soil to slide down."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "volcano",
+        "rescuer",
+        "helicopter",
+        "flashlight"
+      ],
+      "turns": [
+        {
+          "npc": "The volcano erupted last week. Did the rescuers arrive quickly?",
+          "vi": "Núi lửa đã phun trào tuần trước. Lực lượng cứu hộ có đến nhanh không?",
+          "choices": [
+            "Yes, they did. They came by helicopter.",
+            "Yes, they were. They came by helicopter.",
+            "Yes, they did. They come by helicopter yesterday."
+          ]
+        },
+        {
+          "npc": "What should we put in an emergency kit?",
+          "vi": "Chúng ta nên bỏ gì vào bộ dụng cụ khẩn cấp?",
+          "choices": [
+            "We should put a flashlight, water and some food in it.",
+            "We should putting a flashlight, water and some food.",
+            "It is in the kitchen yesterday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-environment": [
+    {
+      "words": [
+        "factory",
+        "earth",
+        "forest"
+      ],
+      "turns": [
+        {
+          "npc": "What can we do to protect the environment?",
+          "vi": "Chúng ta có thể làm gì để bảo vệ môi trường?",
+          "choices": [
+            "We can plant more trees and use less plastic.",
+            "We can planting more trees and use less plastic.",
+            "Yes, we can. It is the environment."
+          ]
+        },
+        {
+          "npc": "Why is the factory a problem for the river?",
+          "vi": "Tại sao nhà máy là mối lo cho dòng sông?",
+          "choices": [
+            "It releases toxic substances into the water.",
+            "It release toxic substance into water.",
+            "Because it is very big and yellow."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bicycle",
+        "bulb",
+        "sun"
+      ],
+      "turns": [
+        {
+          "npc": "How do you get to school to reduce your carbon footprint?",
+          "vi": "Bạn đến trường bằng cách nào để giảm dấu chân carbon?",
+          "choices": [
+            "I ride a bicycle instead of taking the motorbike.",
+            "I riding a bicycle instead of the motorbike.",
+            "I have a small carbon footprint yesterday."
+          ]
+        },
+        {
+          "npc": "How can we save electricity at home?",
+          "vi": "Làm sao chúng ta tiết kiệm điện ở nhà?",
+          "choices": [
+            "We can turn off the bulb when we leave the room.",
+            "We can turning off the bulb when we leave.",
+            "We can turn on all the bulbs all day."
+          ]
+        },
+        {
+          "npc": "Why is energy from the sun good for the environment?",
+          "vi": "Tại sao năng lượng từ Mặt Trời tốt cho môi trường?",
+          "choices": [
+            "Because it is clean and renewable.",
+            "Because it are clean and renewable.",
+            "Because it makes more pollution."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "recycling",
+        "bin",
+        "bag",
+        "dugong"
+      ],
+      "turns": [
+        {
+          "npc": "Why should we stop using single-use plastic bags?",
+          "vi": "Tại sao ta nên ngừng dùng túi nhựa dùng một lần?",
+          "choices": [
+            "Because they harm sea animals like dugongs.",
+            "Because they are harm sea animals like dugongs.",
+            "Because they help dugongs to live longer."
+          ]
+        },
+        {
+          "npc": "Where should I throw this empty plastic bottle?",
+          "vi": "Mình nên vứt chai nhựa rỗng này ở đâu?",
+          "choices": [
+            "Put it in the recycling bin.",
+            "Put it on the recycling bin yesterday.",
+            "Put it in recycling the bin."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-wonders": [
+    {
+      "words": [
+        "island",
+        "beach",
+        "sailboat"
+      ],
+      "turns": [
+        {
+          "npc": "Where did you go on your summer holiday?",
+          "vi": "Kỳ nghỉ hè bạn đã đi đâu?",
+          "choices": [
+            "I went to an island with a lovely beach.",
+            "I go to an island yesterday.",
+            "I will went to a beach last summer."
+          ]
+        },
+        {
+          "npc": "How did you get to the island?",
+          "vi": "Bạn đã ra đảo bằng cách nào?",
+          "choices": [
+            "We took a sailboat.",
+            "We take a sailboat yesterday.",
+            "We are taking a sailboat last week."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "sunrise",
+        "park",
+        "camera"
+      ],
+      "turns": [
+        {
+          "npc": "Have you ever watched the sunrise in a national park?",
+          "vi": "Bạn đã bao giờ ngắm bình minh trong một vườn quốc gia chưa?",
+          "choices": [
+            "Yes, I have. It was breathtaking.",
+            "Yes, I did have. It is breathtaking.",
+            "No, I haven't watch it."
+          ]
+        },
+        {
+          "npc": "Why do so many tourists bring a camera here?",
+          "vi": "Tại sao nhiều du khách mang máy ảnh đến đây vậy?",
+          "choices": [
+            "Because the scenery is majestic.",
+            "Because the scenery are majesty.",
+            "Because the camera is very hungry."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "desert",
+        "backpack",
+        "map",
+        "compass",
+        "rainbow",
+        "beach"
+      ],
+      "turns": [
+        {
+          "npc": "What should we take on a trip to the desert?",
+          "vi": "Chúng ta nên mang gì cho chuyến đi sa mạc?",
+          "choices": [
+            "We should take a backpack, a map and plenty of water.",
+            "We should to take a backpack, a map and water.",
+            "We took a backpack because desert."
+          ]
+        },
+        {
+          "npc": "Is it easy to find our way without a compass?",
+          "vi": "Không có la bàn thì có dễ tìm đường không?",
+          "choices": [
+            "No, it isn't. We could get lost.",
+            "No, it doesn't. We could got lost.",
+            "Yes, it is. We could get lost."
+          ]
+        },
+        {
+          "npc": "What a great trip! What was the best part?",
+          "vi": "Chuyến đi tuyệt quá! Phần nào tuyệt nhất?",
+          "choices": [
+            "Seeing the rainbow over the beach was the best part.",
+            "See the rainbow over the beach are the best part.",
+            "The best part is yesterday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-planet": [
+    {
+      "words": [
+        "astronaut",
+        "rocket",
+        "moon"
+      ],
+      "turns": [
+        {
+          "npc": "Would you like to be an astronaut in the future?",
+          "vi": "Sau này bạn có muốn làm phi hành gia không?",
+          "choices": [
+            "Yes, I would. I'd love to travel to the Moon by rocket.",
+            "Yes, I like. I'd love to travel to the Moon by rocket.",
+            "Yes, I am. I'd love to be travel to the Moon."
+          ]
+        },
+        {
+          "npc": "How do astronauts get into space?",
+          "vi": "Các phi hành gia lên không gian bằng cách nào?",
+          "choices": [
+            "They are launched by a powerful rocket.",
+            "They launch by a powerful rocket.",
+            "They are launching with a Moon yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "telescope",
+        "star",
+        "galaxy",
+        "comet",
+        "planet"
+      ],
+      "turns": [
+        {
+          "npc": "What can we see through a telescope?",
+          "vi": "Chúng ta có thể thấy gì qua kính thiên văn?",
+          "choices": [
+            "We can see stars, planets and even distant galaxies.",
+            "We can seeing stars, planets and galaxies.",
+            "We can see the telescope through us."
+          ]
+        },
+        {
+          "npc": "Our galaxy is called the Milky Way. Have you ever seen a comet?",
+          "vi": "Thiên hà của ta gọi là Ngân Hà. Bạn đã bao giờ thấy sao chổi chưa?",
+          "choices": [
+            "No, I haven't, but I'd love to see one.",
+            "No, I didn't, but I'd love to saw one.",
+            "Yes, I am. It was a comet."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "satellite",
+        "planet",
+        "alien",
+        "ufo"
+      ],
+      "turns": [
+        {
+          "npc": "Why are satellites useful for us?",
+          "vi": "Vệ tinh hữu ích với chúng ta vì sao?",
+          "choices": [
+            "They help us forecast the weather and send signals.",
+            "They helps us forecast the weather.",
+            "They are useful because they are aliens."
+          ]
+        },
+        {
+          "npc": "Do you believe there is life on another planet?",
+          "vi": "Bạn có tin có sự sống trên hành tinh khác không?",
+          "choices": [
+            "I'm not sure, but scientists are still searching.",
+            "I'm not sure, but scientists still searching.",
+            "Yes, I do. I saw a UFO in my kitchen."
+          ]
+        },
+        {
+          "npc": "If an alien landed near your school, what would you do?",
+          "vi": "Nếu người ngoài hành tinh hạ cánh gần trường, bạn sẽ làm gì?",
+          "choices": [
+            "I would say hello and take a photo.",
+            "I will said hello and took a photo.",
+            "I would to say hello."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-city": [
+    {
+      "words": [
+        "metro",
+        "bus",
+        "taxi"
+      ],
+      "turns": [
+        {
+          "npc": "How do you usually get around the city?",
+          "vi": "Bạn thường di chuyển quanh thành phố bằng gì?",
+          "choices": [
+            "I usually take the metro because it's fast.",
+            "I usually taking the metro because it fast.",
+            "I usually get around yesterday by taxi."
+          ]
+        },
+        {
+          "npc": "Why don't you go by bus during rush hour?",
+          "vi": "Sao bạn không đi xe buýt vào giờ cao điểm?",
+          "choices": [
+            "Because it is usually congested.",
+            "Because it usually congested.",
+            "Because it is very quiet."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "skyscraper",
+        "bridge",
+        "hotel",
+        "stadium"
+      ],
+      "turns": [
+        {
+          "npc": "What is the tallest building in your city?",
+          "vi": "Tòa nhà cao nhất thành phố bạn là gì?",
+          "choices": [
+            "It's a skyscraper near the river.",
+            "It are a skyscraper near the river.",
+            "It's tall, thank you."
+          ]
+        },
+        {
+          "npc": "Where will you stay during the football match?",
+          "vi": "Bạn sẽ ở đâu trong trận bóng đá?",
+          "choices": [
+            "We'll stay at a hotel near the stadium.",
+            "We'll to stay at a hotel near stadium.",
+            "We stayed in the stadium tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "mall",
+        "cinema",
+        "hospital",
+        "monorail"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like about living in a big city?",
+          "vi": "Bạn thích điều gì khi sống ở thành phố lớn?",
+          "choices": [
+            "There are many public amenities, like malls and cinemas.",
+            "There is many public amenities like mall and cinema.",
+            "It is a bad hygiene."
+          ]
+        },
+        {
+          "npc": "Is there a hospital near your apartment?",
+          "vi": "Gần căn hộ của bạn có bệnh viện không?",
+          "choices": [
+            "Yes, there is. It's only five minutes away.",
+            "Yes, it is. It's only five minutes away.",
+            "No, it isn't. It's a hospital."
+          ]
+        },
+        {
+          "npc": "Do you often take the monorail to the cinema?",
+          "vi": "Bạn có hay đi tàu điện trên cao tới rạp chiếu phim không?",
+          "choices": [
+            "Yes, I do. It's cheap and comfortable.",
+            "Yes, I am. It's cheap and comfortable.",
+            "Yes, it does. It's cheap and comfortable."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-pirates": [
+    {
+      "words": [
+        "map",
+        "treasure"
+      ],
+      "turns": [
+        {
+          "npc": "Ahoy! Look at this old map. What do we want to find?",
+          "vi": "Ê hoi! Nhìn tấm bản đồ cũ này. Chúng ta muốn tìm gì?",
+          "choices": [
+            "We want to find the treasure.",
+            "We want to find a snowman.",
+            "We want to find my homework."
+          ]
+        },
+        {
+          "npc": "Where is the treasure on the map?",
+          "vi": "Kho báu ở đâu trên bản đồ?",
+          "choices": [
+            "It's on a small island.",
+            "It's a yellow banana.",
+            "I am eight years old."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "key",
+        "lock"
+      ],
+      "turns": [
+        {
+          "npc": "We found a big lock! What do we need to open it?",
+          "vi": "Ta tìm thấy ổ khóa lớn! Ta cần gì để mở nó?",
+          "choices": [
+            "We need a key.",
+            "We need a sandwich.",
+            "We need a bicycle."
+          ]
+        },
+        {
+          "npc": "Here is a key. Does it open the lock?",
+          "vi": "Đây là chiếc chìa khóa. Nó có mở được ổ khóa không?",
+          "choices": [
+            "Yes, it does!",
+            "Yes, I am a teacher.",
+            "No, it is Monday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "compass",
+        "telescope",
+        "sailboat"
+      ],
+      "turns": [
+        {
+          "npc": "We are on our sailboat. How do we find north?",
+          "vi": "Ta đang trên thuyền buồm. Làm sao tìm hướng bắc?",
+          "choices": [
+            "We use a compass.",
+            "We use a spoon.",
+            "We use a pillow."
+          ]
+        },
+        {
+          "npc": "What do we use to see far away?",
+          "vi": "Ta dùng gì để nhìn thật xa?",
+          "choices": [
+            "We use a telescope.",
+            "We use a toothbrush.",
+            "We use a pencil case."
+          ]
+        },
+        {
+          "npc": "Land ahead! What is our ship?",
+          "vi": "Thấy đất liền rồi! Tàu của ta là gì?",
+          "choices": [
+            "It's a sailboat.",
+            "It's a cheese pizza.",
+            "It's a red carrot."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-farm": [
+    {
+      "words": [
+        "cow",
+        "pig"
+      ],
+      "turns": [
+        {
+          "npc": "Good morning! Which animal gives us milk?",
+          "vi": "Chào buổi sáng! Con vật nào cho ta sữa?",
+          "choices": [
+            "The cow gives us milk.",
+            "The pig gives us milk and shoes.",
+            "The tractor gives us milk."
+          ]
+        },
+        {
+          "npc": "Oink, oink! Who is that?",
+          "vi": "Ụt ịt! Đó là ai?",
+          "choices": [
+            "It's a pig.",
+            "It's a sailboat.",
+            "It's a toothbrush."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "hen",
+        "rooster",
+        "chick"
+      ],
+      "turns": [
+        {
+          "npc": "Cock-a-doodle-doo! Who says that?",
+          "vi": "Ò ó o! Ai kêu như vậy?",
+          "choices": [
+            "The rooster says that.",
+            "The sheep says that.",
+            "The fish says that."
+          ]
+        },
+        {
+          "npc": "The hen has a baby. What is it?",
+          "vi": "Gà mái có một em bé. Đó là gì?",
+          "choices": [
+            "It's a chick.",
+            "It's a horse.",
+            "It's a tractor."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "farmer",
+        "tractor",
+        "sheep"
+      ],
+      "turns": [
+        {
+          "npc": "Who drives the tractor on the farm?",
+          "vi": "Ai lái máy kéo ở nông trại?",
+          "choices": [
+            "The farmer drives it.",
+            "The sheep drives it.",
+            "The moon drives it."
+          ]
+        },
+        {
+          "npc": "What does the farmer have in the field?",
+          "vi": "Bác nông dân có gì ngoài đồng?",
+          "choices": [
+            "He has a lot of sheep.",
+            "He has a lot of rockets.",
+            "He has a lot of snowmen."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-insects": [
+    {
+      "words": [
+        "bee",
+        "butterfly"
+      ],
+      "turns": [
+        {
+          "npc": "Bzzz! Which insect makes honey?",
+          "vi": "Vo ve! Côn trùng nào làm ra mật ong?",
+          "choices": [
+            "A bee makes honey.",
+            "A snail makes honey.",
+            "A mosquito makes honey."
+          ]
+        },
+        {
+          "npc": "Look at the pretty colours! What is it?",
+          "vi": "Nhìn màu sắc đẹp kìa! Đó là gì?",
+          "choices": [
+            "It's a butterfly.",
+            "It's a bicycle.",
+            "It's a refrigerator."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "ant",
+        "snail"
+      ],
+      "turns": [
+        {
+          "npc": "Which bug is very small and works in a line?",
+          "vi": "Con vật nào rất nhỏ và đi thành hàng?",
+          "choices": [
+            "An ant is small and works in a line.",
+            "A whale works in a line.",
+            "A bus is small."
+          ]
+        },
+        {
+          "npc": "Which animal is slow and has a shell on its back?",
+          "vi": "Con vật nào chậm và có vỏ trên lưng?",
+          "choices": [
+            "A snail is slow.",
+            "An ant is a cake.",
+            "A bee is a book."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "ladybird",
+        "caterpillar",
+        "spider"
+      ],
+      "turns": [
+        {
+          "npc": "It's red with black dots. What is it?",
+          "vi": "Nó màu đỏ có chấm đen. Đó là gì?",
+          "choices": [
+            "It's a ladybird.",
+            "It's a tomato soup.",
+            "It's a school bag."
+          ]
+        },
+        {
+          "npc": "It eats leaves and will become a butterfly. What is it?",
+          "vi": "Nó ăn lá và sẽ hóa thành bướm. Đó là gì?",
+          "choices": [
+            "It's a caterpillar.",
+            "It's a spider.",
+            "It's a ruler."
+          ]
+        },
+        {
+          "npc": "Which one has eight legs?",
+          "vi": "Con nào có tám chân?",
+          "choices": [
+            "A spider has eight legs.",
+            "A butterfly has eight wheels.",
+            "A worm has eight wings."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-birds": [
+    {
+      "words": [
+        "eagle",
+        "owl"
+      ],
+      "turns": [
+        {
+          "npc": "Which bird flies high and has strong eyes?",
+          "vi": "Loài chim nào bay cao và có đôi mắt tinh?",
+          "choices": [
+            "An eagle flies high.",
+            "An owl is a sandwich.",
+            "A pencil flies high."
+          ]
+        },
+        {
+          "npc": "Hoo hoo! Which bird says that at night?",
+          "vi": "Hu hu! Loài chim nào kêu vậy vào ban đêm?",
+          "choices": [
+            "An owl says that.",
+            "A duck is a table.",
+            "A penguin is a lamp."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "flamingo",
+        "peacock",
+        "swan"
+      ],
+      "turns": [
+        {
+          "npc": "Which bird is pink and stands on one leg?",
+          "vi": "Loài chim nào màu hồng và đứng một chân?",
+          "choices": [
+            "A flamingo is pink.",
+            "A swan is a purple tomato.",
+            "A peacock is a pink pillow."
+          ]
+        },
+        {
+          "npc": "Which bird has a big, colourful tail?",
+          "vi": "Loài chim nào có chiếc đuôi to nhiều màu?",
+          "choices": [
+            "A peacock has one.",
+            "A bus has one.",
+            "A cheese has one."
+          ]
+        },
+        {
+          "npc": "Which white bird swims on the lake?",
+          "vi": "Loài chim trắng nào bơi trên hồ?",
+          "choices": [
+            "A swan swims on the lake.",
+            "A swan drives a car.",
+            "A swan is a banana."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "parrot",
+        "nest",
+        "feather"
+      ],
+      "turns": [
+        {
+          "npc": "Hello! Which bird can talk to us?",
+          "vi": "Xin chào! Loài chim nào biết nói chuyện với ta?",
+          "choices": [
+            "A parrot can talk.",
+            "A nest can talk.",
+            "A feather can drive."
+          ]
+        },
+        {
+          "npc": "Where do birds keep their eggs?",
+          "vi": "Chim giữ trứng ở đâu?",
+          "choices": [
+            "In a nest.",
+            "In a shoe.",
+            "In a computer."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-fairy": [
+    {
+      "words": [
+        "castle",
+        "princess",
+        "crown"
+      ],
+      "turns": [
+        {
+          "npc": "Once upon a time, who lived in the castle?",
+          "vi": "Ngày xửa ngày xưa, ai sống trong lâu đài?",
+          "choices": [
+            "A princess lived in the castle.",
+            "A tractor lived in the castle.",
+            "A banana lived in the castle."
+          ]
+        },
+        {
+          "npc": "What does the princess wear on her head?",
+          "vi": "Công chúa đội gì trên đầu?",
+          "choices": [
+            "She wears a crown.",
+            "She wears a bucket of soup.",
+            "She wears a bicycle."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "fairy",
+        "wand"
+      ],
+      "turns": [
+        {
+          "npc": "Look! A little fairy is flying. What does she hold?",
+          "vi": "Nhìn kìa! Nàng tiên nhỏ đang bay. Cô ấy cầm gì?",
+          "choices": [
+            "She holds a wand.",
+            "She holds a fridge.",
+            "She holds a lorry."
+          ]
+        },
+        {
+          "npc": "Can the fairy make magic?",
+          "vi": "Nàng tiên có làm được phép màu không?",
+          "choices": [
+            "Yes, she can.",
+            "Yes, I'm nine years old.",
+            "No, it's raining."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "unicorn",
+        "prince",
+        "mermaid"
+      ],
+      "turns": [
+        {
+          "npc": "Which animal has a horn and is magical?",
+          "vi": "Con vật nào có sừng và rất kỳ diệu?",
+          "choices": [
+            "A unicorn.",
+            "A spoon.",
+            "A sandwich."
+          ]
+        },
+        {
+          "npc": "The prince is kind. Who does he meet in the sea?",
+          "vi": "Hoàng tử tốt bụng. Chàng gặp ai ở biển?",
+          "choices": [
+            "He meets a mermaid.",
+            "He meets a desk.",
+            "He meets a computer."
+          ]
+        },
+        {
+          "npc": "The mermaid has a tail. Does she swim?",
+          "vi": "Nàng tiên cá có đuôi. Cô ấy có bơi không?",
+          "choices": [
+            "Yes, she does.",
+            "Yes, she is a pencil.",
+            "No, she is a sandwich."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-music": [
+    {
+      "words": [
+        "guitar",
+        "piano"
+      ],
+      "turns": [
+        {
+          "npc": "Which instrument has six strings?",
+          "vi": "Nhạc cụ nào có sáu dây?",
+          "choices": [
+            "A guitar has six strings.",
+            "A piano has six wheels.",
+            "A bell has six legs."
+          ]
+        },
+        {
+          "npc": "Which instrument has black and white keys?",
+          "vi": "Nhạc cụ nào có phím đen và trắng?",
+          "choices": [
+            "A piano.",
+            "A banana.",
+            "A bicycle."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "drum",
+        "trumpet",
+        "bell"
+      ],
+      "turns": [
+        {
+          "npc": "Boom, boom! What are you playing?",
+          "vi": "Đùng đùng! Bạn đang chơi gì vậy?",
+          "choices": [
+            "I'm playing the drum.",
+            "I'm eating a shoe.",
+            "I'm riding a cloud."
+          ]
+        },
+        {
+          "npc": "Toot, toot! Which instrument do you blow?",
+          "vi": "Toe toe! Bạn thổi nhạc cụ nào?",
+          "choices": [
+            "We blow a trumpet.",
+            "We blow a table.",
+            "We blow a window."
+          ]
+        },
+        {
+          "npc": "Ding-dong! What is that sound?",
+          "vi": "Keng keng! Âm thanh đó là gì?",
+          "choices": [
+            "It's a bell.",
+            "It's a tomato.",
+            "It's a pencil."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "violin",
+        "radio",
+        "music"
+      ],
+      "turns": [
+        {
+          "npc": "Do you like music?",
+          "vi": "Bạn có thích âm nhạc không?",
+          "choices": [
+            "Yes, I do. I love music!",
+            "Yes, it is a tractor.",
+            "No, I am a chair."
+          ]
+        },
+        {
+          "npc": "Where can we listen to music at home?",
+          "vi": "Ta có thể nghe nhạc ở nhà bằng gì?",
+          "choices": [
+            "We can use a radio.",
+            "We can use a spoon.",
+            "We can use a sock."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-camping": [
+    {
+      "words": [
+        "tent",
+        "backpack"
+      ],
+      "turns": [
+        {
+          "npc": "We are at the campsite! Where do we sleep tonight?",
+          "vi": "Ta đến khu cắm trại rồi! Tối nay ta ngủ ở đâu?",
+          "choices": [
+            "We sleep in a tent.",
+            "We sleep in a bakery.",
+            "We sleep in a fridge."
+          ]
+        },
+        {
+          "npc": "What do I carry my things in?",
+          "vi": "Mình mang đồ trong cái gì?",
+          "choices": [
+            "You carry them in a backpack.",
+            "You carry them in a banana.",
+            "You carry them in a lamp."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "campfire",
+        "hot dog",
+        "log"
+      ],
+      "turns": [
+        {
+          "npc": "It's getting cold. What do we make?",
+          "vi": "Trời đang lạnh dần. Ta làm gì?",
+          "choices": [
+            "We make a campfire.",
+            "We make a swimming pool.",
+            "We make a statue."
+          ]
+        },
+        {
+          "npc": "What do we put on the fire?",
+          "vi": "Ta cho gì vào lửa?",
+          "choices": [
+            "We put a log on it.",
+            "We put a bus on it.",
+            "We put a book on it."
+          ]
+        },
+        {
+          "npc": "I'm hungry! What can we cook?",
+          "vi": "Mình đói rồi! Ta có thể nấu gì?",
+          "choices": [
+            "We can cook a hot dog.",
+            "We can cook a pencil.",
+            "We can cook a sock."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "flashlight",
+        "canoe",
+        "fishing rod"
+      ],
+      "turns": [
+        {
+          "npc": "It's dark outside. What do we need?",
+          "vi": "Bên ngoài tối rồi. Ta cần gì?",
+          "choices": [
+            "We need a flashlight.",
+            "We need an umbrella for the sun.",
+            "We need a swimming hat."
+          ]
+        },
+        {
+          "npc": "Tomorrow we are on the lake. What do we ride?",
+          "vi": "Ngày mai ta ra hồ. Ta đi gì?",
+          "choices": [
+            "We ride a canoe.",
+            "We ride a pillow.",
+            "We ride a kitchen."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-fruit": [
+    {
+      "words": [
+        "banana",
+        "strawberry"
+      ],
+      "turns": [
+        {
+          "npc": "Welcome to the market! What would you like?",
+          "vi": "Chào mừng đến chợ! Bạn muốn mua gì?",
+          "choices": [
+            "I'd like a banana, please.",
+            "I'd like a bicycle, please.",
+            "I'd like a sofa, please."
+          ]
+        },
+        {
+          "npc": "Which fruit is red and has tiny seeds outside?",
+          "vi": "Trái nào màu đỏ và có hạt nhỏ bên ngoài?",
+          "choices": [
+            "A strawberry.",
+            "A potato.",
+            "A lemon."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "lemon",
+        "watermelon",
+        "grapes"
+      ],
+      "turns": [
+        {
+          "npc": "Sour! Which yellow fruit is very sour?",
+          "vi": "Chua quá! Trái màu vàng nào rất chua?",
+          "choices": [
+            "A lemon is very sour.",
+            "A watermelon is very sour and blue.",
+            "A potato is yellow chocolate."
+          ]
+        },
+        {
+          "npc": "Which fruit is big, green and red inside?",
+          "vi": "Trái nào to, vỏ xanh, ruột đỏ?",
+          "choices": [
+            "A watermelon.",
+            "A cherry.",
+            "A kiwi."
+          ]
+        },
+        {
+          "npc": "Do you like grapes?",
+          "vi": "Bạn có thích nho không?",
+          "choices": [
+            "Yes, I do. They are sweet.",
+            "Yes, they are a bus.",
+            "No, I am a doctor."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "pineapple",
+        "coconut",
+        "tomato"
+      ],
+      "turns": [
+        {
+          "npc": "Which fruit has spiky leaves on top?",
+          "vi": "Trái nào có lá nhọn ở trên đầu?",
+          "choices": [
+            "A pineapple.",
+            "A cherry.",
+            "A pear."
+          ]
+        },
+        {
+          "npc": "Which fruit has water inside a hard brown shell?",
+          "vi": "Trái nào có nước bên trong vỏ nâu cứng?",
+          "choices": [
+            "A coconut.",
+            "A peach.",
+            "A grape."
+          ]
+        },
+        {
+          "npc": "I'd like to make a salad. What do I need?",
+          "vi": "Mình muốn làm salad. Mình cần gì?",
+          "choices": [
+            "You need a tomato.",
+            "You need a hammer.",
+            "You need a lamp."
+          ]
+        }
+      ]
+    }
+  ],
+  "x-emotions": [
+    {
+      "words": [
+        "happy",
+        "sad"
+      ],
+      "turns": [
+        {
+          "npc": "Hi! You are smiling. How do you feel?",
+          "vi": "Chào! Bạn đang cười. Bạn cảm thấy thế nào?",
+          "choices": [
+            "I feel happy.",
+            "I feel like a table.",
+            "I feel like a bus."
+          ]
+        },
+        {
+          "npc": "Oh no, my ice cream fell down. How do I feel?",
+          "vi": "Ôi không, kem của mình rơi mất rồi. Mình cảm thấy thế nào?",
+          "choices": [
+            "You feel sad.",
+            "You feel like a lamp.",
+            "You feel like a Monday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "scared",
+        "surprised",
+        "sleepy"
+      ],
+      "turns": [
+        {
+          "npc": "It's a dark night and I hear a noise. How do I feel?",
+          "vi": "Đêm tối và mình nghe thấy tiếng động. Mình cảm thấy thế nào?",
+          "choices": [
+            "You feel scared.",
+            "You feel purple.",
+            "You feel like a pencil."
+          ]
+        },
+        {
+          "npc": "Wow! A big birthday cake! How do you feel?",
+          "vi": "Ồ! Một chiếc bánh sinh nhật to! Bạn cảm thấy thế nào?",
+          "choices": [
+            "I feel surprised and happy.",
+            "I feel like a ruler.",
+            "I feel like a spoon."
+          ]
+        },
+        {
+          "npc": "It's very late at night. Are you sleepy?",
+          "vi": "Đêm đã khuya rồi. Bạn có buồn ngủ không?",
+          "choices": [
+            "Yes, I am. Good night!",
+            "Yes, I am a banana.",
+            "No, it is a cat's hat."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "hungry",
+        "cold",
+        "hot"
+      ],
+      "turns": [
+        {
+          "npc": "It's lunchtime and my tummy is rumbling. How do I feel?",
+          "vi": "Đến giờ ăn trưa và bụng mình kêu ọc ọc. Mình cảm thấy thế nào?",
+          "choices": [
+            "You feel hungry.",
+            "You feel like a window.",
+            "You feel like a carpet."
+          ]
+        },
+        {
+          "npc": "It's snowing and you have no coat. How do you feel?",
+          "vi": "Trời đang có tuyết và bạn không có áo khoác. Bạn cảm thấy thế nào?",
+          "choices": [
+            "I feel cold.",
+            "I feel hot like a sunny desert.",
+            "I feel like a pencil."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-breaktime": [
+    {
+      "words": [
+        "chess",
+        "puzzles"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like at break time?",
+          "vi": "Giờ ra chơi bạn thích gì?",
+          "choices": [
+            "I like chess.",
+            "I'm fine, thank you.",
+            "It's a book."
+          ]
+        },
+        {
+          "npc": "Do you like puzzles?",
+          "vi": "Bạn có thích trò xếp hình không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "I'm eight years old."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "table tennis",
+        "volleyball",
+        "basketball"
+      ],
+      "turns": [
+        {
+          "npc": "What do you play at break time?",
+          "vi": "Giờ ra chơi bạn chơi gì?",
+          "choices": [
+            "I play table tennis.",
+            "I'm a doctor.",
+            "It's red."
+          ]
+        },
+        {
+          "npc": "Do you play volleyball?",
+          "vi": "Bạn có chơi bóng chuyền không?",
+          "choices": [
+            "Yes, I do.",
+            "Goodbye!",
+            "It's a ball."
+          ]
+        },
+        {
+          "npc": "Where do you play basketball?",
+          "vi": "Bạn chơi bóng rổ ở đâu?",
+          "choices": [
+            "In the playground.",
+            "It's a cat.",
+            "I like pink."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "snacks",
+        "juice",
+        "music"
+      ],
+      "turns": [
+        {
+          "npc": "What do you eat at break time?",
+          "vi": "Giờ ra chơi bạn ăn gì?",
+          "choices": [
+            "I eat a snack.",
+            "I'm in Class 3A.",
+            "It's my pen."
+          ]
+        },
+        {
+          "npc": "Do you drink juice?",
+          "vi": "Bạn có uống nước ép không?",
+          "choices": [
+            "Yes, I do.",
+            "No, it isn't a bus.",
+            "I'm nine."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-classroom": [
+    {
+      "words": [
+        "stand up",
+        "sit down"
+      ],
+      "turns": [
+        {
+          "npc": "Stand up, please!",
+          "vi": "Xin mời đứng lên!",
+          "choices": [
+            "OK, I stand up.",
+            "No, I'm a pen.",
+            "It's a chair."
+          ]
+        },
+        {
+          "npc": "Now sit down, please.",
+          "vi": "Giờ xin mời ngồi xuống.",
+          "choices": [
+            "OK, I sit down.",
+            "Yes, it is red.",
+            "Goodbye, teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "come in",
+        "go out"
+      ],
+      "turns": [
+        {
+          "npc": "Can I come in, Ms Hoa?",
+          "vi": "Em vào lớp được không ạ, cô Hoa?",
+          "choices": [
+            "Yes, come in.",
+            "Yes, go out of the cake.",
+            "No, I'm fine."
+          ]
+        },
+        {
+          "npc": "Can I go out, Mr Nam?",
+          "vi": "Em ra ngoài được không ạ, thầy Nam?",
+          "choices": [
+            "Yes, go out.",
+            "Yes, I am a doctor.",
+            "It's a door."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "listen",
+        "look",
+        "write"
+      ],
+      "turns": [
+        {
+          "npc": "Listen to me, please. Are you ready?",
+          "vi": "Hãy nghe cô nào. Các em sẵn sàng chưa?",
+          "choices": [
+            "Yes, we are.",
+            "No, it's blue.",
+            "I'm a farmer."
+          ]
+        },
+        {
+          "npc": "Look at the board. What do we do now?",
+          "vi": "Nhìn lên bảng. Giờ chúng ta làm gì?",
+          "choices": [
+            "We write.",
+            "We swim in the sea.",
+            "We sleep in bed."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-schoolplaces": [
+    {
+      "words": [
+        "library",
+        "gym"
+      ],
+      "turns": [
+        {
+          "npc": "Is this the library?",
+          "vi": "Đây có phải thư viện không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "No, I'm eight."
+          ]
+        },
+        {
+          "npc": "What do you do in the gym?",
+          "vi": "Bạn làm gì ở phòng thể chất?",
+          "choices": [
+            "I do exercise.",
+            "I cook rice.",
+            "I sleep in bed."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "art room",
+        "music room",
+        "computer room"
+      ],
+      "turns": [
+        {
+          "npc": "Where do you draw pictures?",
+          "vi": "Bạn vẽ tranh ở đâu?",
+          "choices": [
+            "In the art room.",
+            "In the music room.",
+            "In the bathroom."
+          ]
+        },
+        {
+          "npc": "We sing songs. Where are we?",
+          "vi": "Chúng ta hát những bài hát. Chúng ta đang ở đâu?",
+          "choices": [
+            "In the music room.",
+            "In the computer room.",
+            "In the canteen."
+          ]
+        },
+        {
+          "npc": "Where do you use a computer?",
+          "vi": "Bạn dùng máy tính ở đâu?",
+          "choices": [
+            "In the computer room.",
+            "In the garden.",
+            "At the zoo."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "playground",
+        "canteen",
+        "school bell"
+      ],
+      "turns": [
+        {
+          "npc": "Where do you play football?",
+          "vi": "Bạn chơi bóng đá ở đâu?",
+          "choices": [
+            "In the playground.",
+            "In the library.",
+            "In the canteen."
+          ]
+        },
+        {
+          "npc": "Where do you eat lunch at school?",
+          "vi": "Bạn ăn trưa ở trường ở đâu?",
+          "choices": [
+            "In the canteen.",
+            "In the gym.",
+            "In the art room."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-rooms": [
+    {
+      "words": [
+        "living room",
+        "kitchen"
+      ],
+      "turns": [
+        {
+          "npc": "Where is Mum? She is cooking.",
+          "vi": "Mẹ đâu rồi? Mẹ đang nấu ăn.",
+          "choices": [
+            "She is in the kitchen.",
+            "She is in the garden.",
+            "She is in the shower."
+          ]
+        },
+        {
+          "npc": "Where do we watch TV?",
+          "vi": "Chúng ta xem ti vi ở đâu?",
+          "choices": [
+            "In the living room.",
+            "In the kitchen.",
+            "In the garden."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bed",
+        "door",
+        "window"
+      ],
+      "turns": [
+        {
+          "npc": "What's this? You sleep on it.",
+          "vi": "Đây là gì? Bạn ngủ trên nó.",
+          "choices": [
+            "It's a bed.",
+            "It's a door.",
+            "It's a window."
+          ]
+        },
+        {
+          "npc": "Is the door big?",
+          "vi": "Cánh cửa có to không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I do.",
+            "It's a lamp."
+          ]
+        },
+        {
+          "npc": "Look at the window. Is it open?",
+          "vi": "Nhìn cửa sổ kìa. Nó mở không?",
+          "choices": [
+            "Yes, it is.",
+            "I'm a farmer.",
+            "It's six."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bookshelf",
+        "mirror",
+        "clock"
+      ],
+      "turns": [
+        {
+          "npc": "Where are my books?",
+          "vi": "Sách của mình ở đâu?",
+          "choices": [
+            "They are on the bookshelf.",
+            "They are in the shower.",
+            "They are in the fridge."
+          ]
+        },
+        {
+          "npc": "What time is it? Look at the clock.",
+          "vi": "Mấy giờ rồi? Hãy nhìn đồng hồ.",
+          "choices": [
+            "It's seven o'clock.",
+            "It's a red clock.",
+            "It's my brother."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-dining": [
+    {
+      "words": [
+        "rice",
+        "fish"
+      ],
+      "turns": [
+        {
+          "npc": "What do you have for dinner?",
+          "vi": "Bữa tối bạn ăn gì?",
+          "choices": [
+            "I have rice and fish.",
+            "I have a red kite.",
+            "I'm at school."
+          ]
+        },
+        {
+          "npc": "Do you like fish?",
+          "vi": "Bạn có thích cá không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "It's a fork."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "milk",
+        "juice",
+        "water"
+      ],
+      "turns": [
+        {
+          "npc": "What would you like to drink?",
+          "vi": "Bạn muốn uống gì?",
+          "choices": [
+            "Some milk, please.",
+            "A big bed, please.",
+            "I'm nine, please."
+          ]
+        },
+        {
+          "npc": "Is this juice?",
+          "vi": "Đây là nước ép phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I can.",
+            "No, I'm a boy."
+          ]
+        },
+        {
+          "npc": "I'm thirsty!",
+          "vi": "Mình khát nước quá!",
+          "choices": [
+            "Have some water.",
+            "Have some chairs.",
+            "Have a new door."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "spoon",
+        "fork",
+        "chopsticks"
+      ],
+      "turns": [
+        {
+          "npc": "What do you eat soup with?",
+          "vi": "Bạn ăn súp bằng gì?",
+          "choices": [
+            "With a spoon.",
+            "With a door.",
+            "With a clock."
+          ]
+        },
+        {
+          "npc": "We eat rice with chopsticks. Do you?",
+          "vi": "Chúng mình ăn cơm bằng đũa. Bạn thì sao?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is a bus.",
+            "No, I'm a pilot."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-doing": [
+    {
+      "words": [
+        "reading",
+        "drawing"
+      ],
+      "turns": [
+        {
+          "npc": "What is Mai doing? She has a book.",
+          "vi": "Mai đang làm gì? Bạn ấy có một quyển sách.",
+          "choices": [
+            "She is reading.",
+            "She is dancing.",
+            "She is sleeping."
+          ]
+        },
+        {
+          "npc": "What are you doing? You have a crayon.",
+          "vi": "Bạn đang làm gì? Bạn cầm bút màu.",
+          "choices": [
+            "I'm drawing a picture.",
+            "I'm eating a bus.",
+            "I'm a teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "singing",
+        "dancing",
+        "listening"
+      ],
+      "turns": [
+        {
+          "npc": "Are they singing?",
+          "vi": "Các bạn ấy đang hát phải không?",
+          "choices": [
+            "Yes, they are.",
+            "Yes, I do.",
+            "No, it isn't a hat."
+          ]
+        },
+        {
+          "npc": "What is Linh doing? She has music on.",
+          "vi": "Linh đang làm gì? Bạn ấy đang bật nhạc.",
+          "choices": [
+            "She is dancing.",
+            "She is drinking a table.",
+            "She is a robot."
+          ]
+        },
+        {
+          "npc": "Is Tom listening to music?",
+          "vi": "Tom có đang nghe nhạc không?",
+          "choices": [
+            "Yes, he is.",
+            "Yes, it has.",
+            "No, I'm fine, thanks."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "watching tv",
+        "writing",
+        "sleeping"
+      ],
+      "turns": [
+        {
+          "npc": "What is your brother doing? He is on the sofa with the remote.",
+          "vi": "Anh bạn đang làm gì? Anh ấy ngồi ghế sofa cầm điều khiển.",
+          "choices": [
+            "He is watching TV.",
+            "He is swimming.",
+            "He is a farmer."
+          ]
+        },
+        {
+          "npc": "Shh! The baby is in bed. What is she doing?",
+          "vi": "Suỵt! Em bé đang trên giường. Em đang làm gì?",
+          "choices": [
+            "She is sleeping.",
+            "She is running fast.",
+            "She is cooking noodles."
+          ]
+        }
+      ]
+    }
+  ],
+  "g3-pets": [
+    {
+      "words": [
+        "parrot",
+        "goldfish"
+      ],
+      "turns": [
+        {
+          "npc": "Do you have a pet?",
+          "vi": "Bạn có thú cưng không?",
+          "choices": [
+            "Yes, I have a parrot.",
+            "Yes, I am a parrot.",
+            "No, I'm fine, thanks."
+          ]
+        },
+        {
+          "npc": "What colour is your goldfish?",
+          "vi": "Cá vàng của bạn màu gì?",
+          "choices": [
+            "It's orange.",
+            "It's a bus.",
+            "It's nine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "puppy",
+        "kitten",
+        "rabbit"
+      ],
+      "turns": [
+        {
+          "npc": "Look! What's that? It says woof.",
+          "vi": "Nhìn kìa! Đó là gì? Nó kêu gâu gâu.",
+          "choices": [
+            "It's a puppy.",
+            "It's a kitten.",
+            "It's a rabbit."
+          ]
+        },
+        {
+          "npc": "Do you have a kitten?",
+          "vi": "Bạn có mèo con không?",
+          "choices": [
+            "Yes, I do.",
+            "Yes, it is.",
+            "I'm a doctor."
+          ]
+        },
+        {
+          "npc": "The rabbit has long ears. Is it big?",
+          "vi": "Con thỏ có tai dài. Nó có to không?",
+          "choices": [
+            "No, it isn't. It's small.",
+            "Yes, I am.",
+            "It's a chair."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "frog",
+        "horse",
+        "hamster"
+      ],
+      "turns": [
+        {
+          "npc": "Where is the frog? Is it in the pond?",
+          "vi": "Con ếch đâu? Nó ở trong ao à?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I can.",
+            "It's my desk."
+          ]
+        },
+        {
+          "npc": "Is that horse big?",
+          "vi": "Con ngựa kia có to không?",
+          "choices": [
+            "Yes, it is.",
+            "No, I'm not.",
+            "It has a nose."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-party": [
+    {
+      "words": [
+        "balloon",
+        "present"
+      ],
+      "turns": [
+        {
+          "npc": "Happy birthday! This is a present for you.",
+          "vi": "Chúc mừng sinh nhật! Đây là quà cho bạn.",
+          "choices": [
+            "Thank you!",
+            "No, I'm not hungry.",
+            "It's Monday."
+          ]
+        },
+        {
+          "npc": "Look! I have a balloon for you. Do you like it?",
+          "vi": "Nhìn nè! Mình có một quả bóng bay cho bạn. Bạn có thích không?",
+          "choices": [
+            "Yes, I do. It's nice!",
+            "I'm ten years old.",
+            "It's a sandwich."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "lemonade",
+        "chips",
+        "grape"
+      ],
+      "turns": [
+        {
+          "npc": "Would you like some lemonade?",
+          "vi": "Bạn có muốn uống nước chanh không?",
+          "choices": [
+            "Yes, please.",
+            "It's seven o'clock.",
+            "I'm a teacher."
+          ]
+        },
+        {
+          "npc": "Would you like some chips?",
+          "vi": "Bạn có muốn ăn khoai tây chiên không?",
+          "choices": [
+            "No, thanks. I'm full.",
+            "Yes, I can swim.",
+            "It's a big bus."
+          ]
+        },
+        {
+          "npc": "Do you like grapes?",
+          "vi": "Bạn có thích nho không?",
+          "choices": [
+            "Yes, I do. They are sweet.",
+            "Yes, I am a nurse.",
+            "They are on the bus."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "candle",
+        "cupcake",
+        "ice cream"
+      ],
+      "turns": [
+        {
+          "npc": "How many candles are on the cupcake?",
+          "vi": "Có bao nhiêu cây nến trên bánh nhỏ?",
+          "choices": [
+            "There are five.",
+            "It's blue.",
+            "Yes, please."
+          ]
+        },
+        {
+          "npc": "Would you like some ice cream?",
+          "vi": "Bạn có muốn ăn kem không?",
+          "choices": [
+            "Yes, please. I love ice cream.",
+            "No, it's a cat.",
+            "Goodbye, see you on Monday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-weekend": [
+    {
+      "words": [
+        "have a picnic",
+        "fly a kite"
+      ],
+      "turns": [
+        {
+          "npc": "What do you do at the weekend?",
+          "vi": "Cuối tuần bạn làm gì?",
+          "choices": [
+            "We have a picnic.",
+            "It's Monday.",
+            "I'm a doctor."
+          ]
+        },
+        {
+          "npc": "Do you fly a kite in the park?",
+          "vi": "Bạn có thả diều ở công viên không?",
+          "choices": [
+            "Yes, we do.",
+            "Yes, it's red.",
+            "No, I'm nine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "go shopping",
+        "see a film",
+        "bake a cake"
+      ],
+      "turns": [
+        {
+          "npc": "What does your mum do on Saturday?",
+          "vi": "Thứ Bảy mẹ bạn làm gì?",
+          "choices": [
+            "She goes shopping.",
+            "She is nine.",
+            "It's blue."
+          ]
+        },
+        {
+          "npc": "Do you see a film on Sunday?",
+          "vi": "Chủ nhật bạn có đi xem phim không?",
+          "choices": [
+            "Yes, we do.",
+            "Yes, he is.",
+            "It's a cat."
+          ]
+        },
+        {
+          "npc": "What do you bake on Sunday?",
+          "vi": "Chủ nhật bạn nướng gì?",
+          "choices": [
+            "We bake a cake.",
+            "We bake a bus.",
+            "We bake a river."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "wash the car",
+        "clean house",
+        "walk the dog"
+      ],
+      "turns": [
+        {
+          "npc": "What does your dad do on Sunday?",
+          "vi": "Chủ nhật bố bạn làm gì?",
+          "choices": [
+            "He washes the car.",
+            "He is ten.",
+            "He is on Monday."
+          ]
+        },
+        {
+          "npc": "Who walks the dog?",
+          "vi": "Ai dắt chó đi dạo?",
+          "choices": [
+            "My brother does.",
+            "It's a blue bag.",
+            "It's eight o'clock."
+          ]
+        },
+        {
+          "npc": "Is the house clean?",
+          "vi": "Nhà có sạch không?",
+          "choices": [
+            "Yes, it is.",
+            "Yes, I can.",
+            "No, it's Friday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-subjects": [
+    {
+      "words": [
+        "maths",
+        "music"
+      ],
+      "turns": [
+        {
+          "npc": "What's your favourite subject?",
+          "vi": "Môn học yêu thích của bạn là gì?",
+          "choices": [
+            "It's maths.",
+            "It's Monday.",
+            "It's red."
+          ]
+        },
+        {
+          "npc": "Why do you like music?",
+          "vi": "Tại sao bạn thích môn Âm nhạc?",
+          "choices": [
+            "Because I like singing.",
+            "Because it's Sunday.",
+            "Because it's a big bus."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "sport",
+        "drawing",
+        "drama"
+      ],
+      "turns": [
+        {
+          "npc": "What do you do in sport lessons?",
+          "vi": "Bạn làm gì trong giờ Thể dục?",
+          "choices": [
+            "We play football.",
+            "We read a map.",
+            "We cook soup."
+          ]
+        },
+        {
+          "npc": "Do you like drawing?",
+          "vi": "Bạn có thích môn Vẽ không?",
+          "choices": [
+            "Yes, I do. I draw animals.",
+            "No, it's Wednesday.",
+            "Yes, it's a dog."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "geography",
+        "history",
+        "computing"
+      ],
+      "turns": [
+        {
+          "npc": "In which lesson do we use a computer?",
+          "vi": "Chúng ta dùng máy tính trong giờ nào?",
+          "choices": [
+            "In computing.",
+            "In sport.",
+            "In drama."
+          ]
+        },
+        {
+          "npc": "Do you like geography?",
+          "vi": "Bạn có thích môn Địa lý không?",
+          "choices": [
+            "Yes, I like maps.",
+            "Yes, it's a cat.",
+            "Sure, it's eight."
+          ]
+        },
+        {
+          "npc": "Why do you like history?",
+          "vi": "Tại sao bạn thích môn Lịch sử?",
+          "choices": [
+            "Because I like old stories.",
+            "Because it's a banana.",
+            "Because it's my pencil."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-clothes": [
+    {
+      "words": [
+        "t-shirt",
+        "skirt"
+      ],
+      "turns": [
+        {
+          "npc": "Can I help you?",
+          "vi": "Tôi giúp được gì cho bạn?",
+          "choices": [
+            "Yes, please. I'd like a T-shirt.",
+            "Yes, I can swim.",
+            "No, it's a dog."
+          ]
+        },
+        {
+          "npc": "How much is the skirt?",
+          "vi": "Chiếc váy giá bao nhiêu?",
+          "choices": [
+            "It's fifty thousand dong.",
+            "It's six o'clock.",
+            "It's my sister."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "coat",
+        "scarf",
+        "gloves"
+      ],
+      "turns": [
+        {
+          "npc": "It's very cold today! What do you wear?",
+          "vi": "Hôm nay lạnh quá! Bạn mặc gì?",
+          "choices": [
+            "I wear a coat and gloves.",
+            "I'm a teacher.",
+            "It's a pizza."
+          ]
+        },
+        {
+          "npc": "Is this scarf yours?",
+          "vi": "Chiếc khăn này là của bạn phải không?",
+          "choices": [
+            "Yes, it is. Thank you.",
+            "No, he is a pilot.",
+            "It's Friday."
+          ]
+        },
+        {
+          "npc": "Are these your gloves?",
+          "vi": "Đây là găng tay của bạn à?",
+          "choices": [
+            "Yes, they are.",
+            "No, it's a bus.",
+            "I'm nine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "socks",
+        "shoes",
+        "shorts"
+      ],
+      "turns": [
+        {
+          "npc": "It's hot. Let's play football! What should I wear?",
+          "vi": "Trời nóng. Đi đá bóng thôi! Mình nên mặc gì?",
+          "choices": [
+            "Wear your shorts.",
+            "Wear a big winter coat.",
+            "Wear a blue pencil."
+          ]
+        },
+        {
+          "npc": "Where are my socks?",
+          "vi": "Tất của mình đâu rồi?",
+          "choices": [
+            "They are under the bed.",
+            "I'm eight.",
+            "It's a cat."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-summer": [
+    {
+      "words": [
+        "beach",
+        "sea"
+      ],
+      "turns": [
+        {
+          "npc": "Where did you go last summer?",
+          "vi": "Mùa hè năm ngoái bạn đã đi đâu?",
+          "choices": [
+            "I went to the beach.",
+            "I'm fine, thanks.",
+            "It's a blue pen."
+          ]
+        },
+        {
+          "npc": "Was the sea warm?",
+          "vi": "Biển có ấm không?",
+          "choices": [
+            "Yes, it was.",
+            "It's on Monday.",
+            "I like pizza."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "campsite",
+        "forest",
+        "lake"
+      ],
+      "turns": [
+        {
+          "npc": "Where were you yesterday?",
+          "vi": "Hôm qua bạn ở đâu?",
+          "choices": [
+            "I was at the campsite.",
+            "I'm a farmer.",
+            "It's seven o'clock."
+          ]
+        },
+        {
+          "npc": "What did you see at the lake?",
+          "vi": "Bạn đã thấy gì ở hồ?",
+          "choices": [
+            "I saw some ducks.",
+            "I'm ten.",
+            "It's Friday."
+          ]
+        },
+        {
+          "npc": "Were there tall trees in the forest?",
+          "vi": "Trong rừng có những cây cao không?",
+          "choices": [
+            "Yes, there were.",
+            "Yes, I can.",
+            "No, it's red."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "hotel",
+        "countryside",
+        "city"
+      ],
+      "turns": [
+        {
+          "npc": "Did you stay in a hotel?",
+          "vi": "Bạn đã ở khách sạn phải không?",
+          "choices": [
+            "Yes, we did.",
+            "Yes, it's a cat.",
+            "No, he is a doctor."
+          ]
+        },
+        {
+          "npc": "Is your grandma's house in the city or the countryside?",
+          "vi": "Nhà bà bạn ở thành phố hay miền quê?",
+          "choices": [
+            "It's in the countryside.",
+            "It's very sweet.",
+            "It's Tuesday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-routines": [
+    {
+      "words": [
+        "get up",
+        "eat breakfast"
+      ],
+      "turns": [
+        {
+          "npc": "What time do you get up?",
+          "vi": "Bạn thức dậy lúc mấy giờ?",
+          "choices": [
+            "I get up at six o'clock.",
+            "I'm fine, thank you.",
+            "It's a book."
+          ]
+        },
+        {
+          "npc": "What do you do after you get up?",
+          "vi": "Sau khi thức dậy bạn làm gì?",
+          "choices": [
+            "I eat breakfast.",
+            "I go to bed.",
+            "I'm a pilot."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "brush teeth",
+        "take a bath",
+        "go to bed"
+      ],
+      "turns": [
+        {
+          "npc": "What do you do before bed?",
+          "vi": "Bạn làm gì trước khi đi ngủ?",
+          "choices": [
+            "I brush my teeth.",
+            "I get up.",
+            "I go to school."
+          ]
+        },
+        {
+          "npc": "When do you go to bed?",
+          "vi": "Bạn đi ngủ lúc nào?",
+          "choices": [
+            "At nine o'clock.",
+            "In the garden.",
+            "Yes, I do."
+          ]
+        },
+        {
+          "npc": "Do you take a bath every day?",
+          "vi": "Bạn có tắm mỗi ngày không?",
+          "choices": [
+            "Yes, I do.",
+            "It's a red bike.",
+            "I'm nine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "go to school",
+        "do homework",
+        "go home"
+      ],
+      "turns": [
+        {
+          "npc": "How do you go to school?",
+          "vi": "Bạn đến trường bằng gì?",
+          "choices": [
+            "I go by bike.",
+            "I'm Linh.",
+            "Because I'm hungry."
+          ]
+        },
+        {
+          "npc": "What do you do after school?",
+          "vi": "Sau giờ học bạn làm gì?",
+          "choices": [
+            "I do my homework.",
+            "I get up.",
+            "I brush my teeth in the morning."
+          ]
+        }
+      ]
+    }
+  ],
+  "g4-camp": [
+    {
+      "words": [
+        "campfire",
+        "guitar"
+      ],
+      "turns": [
+        {
+          "npc": "It's dark! What can we do at the campfire?",
+          "vi": "Trời tối rồi! Chúng ta làm gì ở bên lửa trại?",
+          "choices": [
+            "Let's sing and play the guitar.",
+            "Let's take a bus to school.",
+            "Let's go to the bank."
+          ]
+        },
+        {
+          "npc": "Can you play the guitar?",
+          "vi": "Bạn chơi đàn ghi-ta được không?",
+          "choices": [
+            "Yes, I can.",
+            "Yes, I'm nine.",
+            "It's a lake."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "map",
+        "compass",
+        "torch"
+      ],
+      "turns": [
+        {
+          "npc": "We are lost! What do we need?",
+          "vi": "Chúng ta bị lạc rồi! Chúng ta cần gì?",
+          "choices": [
+            "We need a map and a compass.",
+            "We need a pizza.",
+            "We need a swimming hat."
+          ]
+        },
+        {
+          "npc": "It's dark. What can I use?",
+          "vi": "Trời tối. Mình có thể dùng gì?",
+          "choices": [
+            "Use the torch.",
+            "Use the pizza.",
+            "Use the pillow."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "canoe",
+        "kite",
+        "telescope"
+      ],
+      "turns": [
+        {
+          "npc": "What are you going to do tomorrow?",
+          "vi": "Ngày mai bạn định làm gì?",
+          "choices": [
+            "I'm going to ride a canoe.",
+            "I'm very well, thanks.",
+            "It's two o'clock."
+          ]
+        },
+        {
+          "npc": "Look at the sky! What can you see?",
+          "vi": "Nhìn bầu trời kìa! Bạn thấy gì?",
+          "choices": [
+            "I can see a kite.",
+            "I'm going to bed.",
+            "It's nice."
+          ]
+        },
+        {
+          "npc": "Do you want to look through my telescope?",
+          "vi": "Bạn có muốn nhìn qua kính thiên văn của mình không?",
+          "choices": [
+            "Yes, please!",
+            "It's Monday.",
+            "No, it's a bus."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-future-jobs": [
+    {
+      "words": [
+        "gardener",
+        "writer"
+      ],
+      "turns": [
+        {
+          "npc": "What do you want to be in the future?",
+          "vi": "Sau này bạn muốn làm nghề gì?",
+          "choices": [
+            "I'd like to be a gardener.",
+            "I'm fine, thank you.",
+            "I'm ten years old."
+          ]
+        },
+        {
+          "npc": "Does a writer write stories?",
+          "vi": "Nhà văn có viết truyện không?",
+          "choices": [
+            "Yes, he does.",
+            "He is in the kitchen.",
+            "I like ice cream."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "reporter",
+        "scientist",
+        "dentist"
+      ],
+      "turns": [
+        {
+          "npc": "Who reports the news on TV?",
+          "vi": "Ai đưa tin trên TV?",
+          "choices": [
+            "A reporter.",
+            "A dentist.",
+            "A baker."
+          ]
+        },
+        {
+          "npc": "Who looks after your teeth?",
+          "vi": "Ai chăm sóc răng của bạn?",
+          "choices": [
+            "A dentist.",
+            "A clown.",
+            "A reporter."
+          ]
+        },
+        {
+          "npc": "What would you like to be?",
+          "vi": "Bạn muốn làm nghề gì?",
+          "choices": [
+            "I'd like to be a scientist.",
+            "Yes, it is.",
+            "It's on the table."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "baker",
+        "builder",
+        "clown"
+      ],
+      "turns": [
+        {
+          "npc": "Who makes bread?",
+          "vi": "Ai làm bánh mì?",
+          "choices": [
+            "A baker.",
+            "A builder.",
+            "A clown."
+          ]
+        },
+        {
+          "npc": "Who builds houses?",
+          "vi": "Ai xây nhà?",
+          "choices": [
+            "A builder.",
+            "A baker.",
+            "A clown."
+          ]
+        },
+        {
+          "npc": "Why would you like to be a clown?",
+          "vi": "Vì sao bạn muốn làm chú hề?",
+          "choices": [
+            "Because I like making people laugh.",
+            "Because I'm hungry.",
+            "Because it's Monday."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-school-rooms": [
+    {
+      "words": [
+        "science lab",
+        "clinic"
+      ],
+      "turns": [
+        {
+          "npc": "Where do we do experiments?",
+          "vi": "Chúng ta làm thí nghiệm ở đâu?",
+          "choices": [
+            "In the science lab.",
+            "In the kitchen.",
+            "On the stage."
+          ]
+        },
+        {
+          "npc": "I have a headache. Where should I go?",
+          "vi": "Mình bị đau đầu. Mình nên đi đâu?",
+          "choices": [
+            "To the clinic.",
+            "To the tennis court.",
+            "To the school garden."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "stage",
+        "kitchen",
+        "tennis court"
+      ],
+      "turns": [
+        {
+          "npc": "Where do pupils sing and dance in the school show?",
+          "vi": "Học sinh hát và nhảy trong buổi biểu diễn ở đâu?",
+          "choices": [
+            "On the stage.",
+            "In the toilet.",
+            "In the lift."
+          ]
+        },
+        {
+          "npc": "Where does the cook make our lunch?",
+          "vi": "Bác bếp nấu bữa trưa của chúng ta ở đâu?",
+          "choices": [
+            "In the kitchen.",
+            "On the stage.",
+            "At the school gate."
+          ]
+        },
+        {
+          "npc": "Where can we play tennis?",
+          "vi": "Chúng ta chơi quần vợt ở đâu?",
+          "choices": [
+            "On the tennis court.",
+            "In the clinic.",
+            "In the science lab."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "school bus",
+        "school gate",
+        "bike shed"
+      ],
+      "turns": [
+        {
+          "npc": "What do you take to school?",
+          "vi": "Bạn đi gì đến trường?",
+          "choices": [
+            "I take the school bus.",
+            "I take a tennis court.",
+            "I take a science lab."
+          ]
+        },
+        {
+          "npc": "Where do you park your bike?",
+          "vi": "Bạn để xe đạp ở đâu?",
+          "choices": [
+            "In the bike shed.",
+            "In the clinic.",
+            "On the stage."
+          ]
+        },
+        {
+          "npc": "Who stands at the school gate in the morning?",
+          "vi": "Ai đứng ở cổng trường vào buổi sáng?",
+          "choices": [
+            "Our teachers.",
+            "A giant fish.",
+            "The kitchen."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-classroom": [
+    {
+      "words": [
+        "crayon",
+        "paintbrush"
+      ],
+      "turns": [
+        {
+          "npc": "What do you use to colour your picture?",
+          "vi": "Bạn dùng gì để tô màu bức tranh?",
+          "choices": [
+            "I use a crayon.",
+            "I use a calculator.",
+            "I use a clock."
+          ]
+        },
+        {
+          "npc": "Where's my crayon?",
+          "vi": "Bút sáp màu của mình đâu?",
+          "choices": [
+            "It's under the desk.",
+            "It's nine o'clock.",
+            "I'm ten."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "calculator",
+        "set square",
+        "clock"
+      ],
+      "turns": [
+        {
+          "npc": "What do we use to do maths quickly?",
+          "vi": "Ta dùng gì để làm toán nhanh?",
+          "choices": [
+            "A calculator.",
+            "A globe.",
+            "A bin."
+          ]
+        },
+        {
+          "npc": "What's this? It has three sides and a square corner.",
+          "vi": "Đây là gì? Nó có ba cạnh và một góc vuông.",
+          "choices": [
+            "It's a set square.",
+            "It's a clock.",
+            "It's a flag."
+          ]
+        },
+        {
+          "npc": "Which one shows the time?",
+          "vi": "Cái nào cho biết giờ?",
+          "choices": [
+            "The clock.",
+            "The globe.",
+            "The folder."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "globe",
+        "map",
+        "backpack"
+      ],
+      "turns": [
+        {
+          "npc": "What's round and shows the whole world?",
+          "vi": "Cái gì tròn và cho thấy cả thế giới?",
+          "choices": [
+            "It's a globe.",
+            "It's a backpack.",
+            "It's a crayon."
+          ]
+        },
+        {
+          "npc": "What do you carry your books in?",
+          "vi": "Bạn đựng sách trong gì?",
+          "choices": [
+            "In my backpack.",
+            "In the bin.",
+            "On the map."
+          ]
+        },
+        {
+          "npc": "Is the map beside the board?",
+          "vi": "Bản đồ ở bên cạnh bảng phải không?",
+          "choices": [
+            "Yes, it is.",
+            "Thank you very much.",
+            "It's a pencil."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-summer-bag": [
+    {
+      "words": [
+        "sunscreen",
+        "hat",
+        "sunglasses"
+      ],
+      "turns": [
+        {
+          "npc": "It's very sunny at the beach! What do you wear on your head?",
+          "vi": "Ở biển nắng quá! Bạn đội gì trên đầu?",
+          "choices": [
+            "I wear a hat.",
+            "I wear sandals.",
+            "I wear shorts."
+          ]
+        },
+        {
+          "npc": "What do you put on your skin to stay safe in the sun?",
+          "vi": "Bạn thoa gì lên da để an toàn dưới nắng?",
+          "choices": [
+            "Sunscreen.",
+            "A suitcase.",
+            "A camera."
+          ]
+        },
+        {
+          "npc": "Do you wear sunglasses?",
+          "vi": "Bạn có đeo kính râm không?",
+          "choices": [
+            "Yes, I do.",
+            "It's under the table.",
+            "I'm ten."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "swimsuit",
+        "goggles",
+        "sandals"
+      ],
+      "turns": [
+        {
+          "npc": "We are going to swim. What do you need?",
+          "vi": "Chúng ta sắp đi bơi. Bạn cần gì?",
+          "choices": [
+            "A swimsuit and goggles.",
+            "A pencil and a ruler.",
+            "A coat and a scarf."
+          ]
+        },
+        {
+          "npc": "What do you wear on your feet at the beach?",
+          "vi": "Bạn mang gì ở chân khi ra biển?",
+          "choices": [
+            "Sandals.",
+            "Gloves.",
+            "A hat."
+          ]
+        },
+        {
+          "npc": "Is your swimsuit blue?",
+          "vi": "Đồ bơi của bạn màu xanh à?",
+          "choices": [
+            "Yes, it is.",
+            "I'm fine, thank you.",
+            "It's sunny."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "camera",
+        "ice cream",
+        "suitcase"
+      ],
+      "turns": [
+        {
+          "npc": "What do you take photos with?",
+          "vi": "Bạn chụp ảnh bằng gì?",
+          "choices": [
+            "A camera.",
+            "A suitcase.",
+            "Ice cream."
+          ]
+        },
+        {
+          "npc": "What do you pack your clothes in?",
+          "vi": "Bạn xếp quần áo vào đâu?",
+          "choices": [
+            "In a suitcase.",
+            "In an ice cream.",
+            "In a camera."
+          ]
+        },
+        {
+          "npc": "It's hot! Would you like some ice cream?",
+          "vi": "Nóng quá! Bạn có muốn ăn kem không?",
+          "choices": [
+            "Yes, please.",
+            "It's on Monday.",
+            "I'm eight years old."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-stories": [
+    {
+      "words": [
+        "tortoise",
+        "hare"
+      ],
+      "turns": [
+        {
+          "npc": "In the story, who runs fast?",
+          "vi": "Trong truyện, ai chạy nhanh?",
+          "choices": [
+            "The hare.",
+            "The tortoise.",
+            "The frog."
+          ]
+        },
+        {
+          "npc": "Who won the race?",
+          "vi": "Ai thắng cuộc đua?",
+          "choices": [
+            "The tortoise.",
+            "The hare.",
+            "The pig."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "ant",
+        "grasshopper",
+        "crow"
+      ],
+      "turns": [
+        {
+          "npc": "In the story, who works hard all summer?",
+          "vi": "Trong truyện, ai làm việc chăm chỉ cả mùa hè?",
+          "choices": [
+            "The ant.",
+            "The grasshopper.",
+            "The crow."
+          ]
+        },
+        {
+          "npc": "Who sings and plays all summer?",
+          "vi": "Ai hát và chơi suốt mùa hè?",
+          "choices": [
+            "The grasshopper.",
+            "The ant.",
+            "The witch."
+          ]
+        },
+        {
+          "npc": "What can the crow do?",
+          "vi": "Con quạ có thể làm gì?",
+          "choices": [
+            "It can fly.",
+            "It can drive a car.",
+            "It can cook."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "crow",
+        "fox",
+        "cheese"
+      ],
+      "turns": [
+        {
+          "npc": "In the story, what does the crow have in its beak?",
+          "vi": "Trong truyện, con quạ ngậm gì trong mỏ?",
+          "choices": [
+            "A piece of cheese.",
+            "A pencil.",
+            "A hat."
+          ]
+        },
+        {
+          "npc": "Who is clever and wants the cheese?",
+          "vi": "Ai thông minh và muốn có miếng phô mai?",
+          "choices": [
+            "The fox.",
+            "The tortoise.",
+            "The pig."
+          ]
+        },
+        {
+          "npc": "Does the fox get the cheese?",
+          "vi": "Con cáo có lấy được phô mai không?",
+          "choices": [
+            "Yes, it does.",
+            "It's a frog.",
+            "I'm ten."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-sights": [
+    {
+      "words": [
+        "pagoda",
+        "lake",
+        "bridge"
+      ],
+      "turns": [
+        {
+          "npc": "Where would you like to go this weekend?",
+          "vi": "Cuối tuần này bạn muốn đi đâu?",
+          "choices": [
+            "I'd like to visit a pagoda.",
+            "I'm eleven years old.",
+            "I like pizza."
+          ]
+        },
+        {
+          "npc": "What's the lake like?",
+          "vi": "Hồ nước thế nào?",
+          "choices": [
+            "It's peaceful.",
+            "It's Tuesday.",
+            "It's a pencil."
+          ]
+        },
+        {
+          "npc": "Is the bridge old?",
+          "vi": "Cây cầu có cũ không?",
+          "choices": [
+            "Yes, it is.",
+            "Thank you very much.",
+            "I'm fine."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "funfair",
+        "island",
+        "mountain"
+      ],
+      "turns": [
+        {
+          "npc": "Where can we ride a Ferris wheel?",
+          "vi": "Ta có thể đi vòng quay ở đâu?",
+          "choices": [
+            "At a funfair.",
+            "In a library.",
+            "At a bank."
+          ]
+        },
+        {
+          "npc": "What is the island like?",
+          "vi": "Hòn đảo thế nào?",
+          "choices": [
+            "It's beautiful and peaceful.",
+            "It's a bus.",
+            "It's half past six."
+          ]
+        },
+        {
+          "npc": "Do you like the mountain?",
+          "vi": "Bạn có thích ngọn núi không?",
+          "choices": [
+            "Yes, it's exciting.",
+            "It's on the table.",
+            "I'm eleven."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "tower",
+        "theatre",
+        "fountain"
+      ],
+      "turns": [
+        {
+          "npc": "Where can we watch a show?",
+          "vi": "Ta có thể xem biểu diễn ở đâu?",
+          "choices": [
+            "In a theatre.",
+            "At a fountain.",
+            "On a tower."
+          ]
+        },
+        {
+          "npc": "What's tall? You can see the city from the top.",
+          "vi": "Cái gì cao? Từ trên đỉnh bạn nhìn thấy thành phố.",
+          "choices": [
+            "A tower.",
+            "A fountain.",
+            "A lake."
+          ]
+        },
+        {
+          "npc": "Where does the water jump up and down?",
+          "vi": "Nước nhảy lên nhảy xuống ở đâu?",
+          "choices": [
+            "In a fountain.",
+            "In a tower.",
+            "In a theatre."
+          ]
+        }
+      ]
+    }
+  ],
+  "g5-seaside": [
+    {
+      "words": [
+        "beach",
+        "seashell"
+      ],
+      "turns": [
+        {
+          "npc": "What did you do at the beach?",
+          "vi": "Bạn đã làm gì ở bãi biển?",
+          "choices": [
+            "I collected seashells.",
+            "I read books at school.",
+            "I rode a bus to the zoo."
+          ]
+        },
+        {
+          "npc": "Do you like walking on the beach?",
+          "vi": "Bạn có thích đi dạo trên bãi biển không?",
+          "choices": [
+            "Yes, I do. It's fun.",
+            "It's a pencil.",
+            "I'm fine, thanks."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "seafood",
+        "souvenir",
+        "picnic"
+      ],
+      "turns": [
+        {
+          "npc": "What do you eat at the seaside?",
+          "vi": "Bạn ăn gì ở bờ biển?",
+          "choices": [
+            "Seafood.",
+            "A book.",
+            "A bicycle."
+          ]
+        },
+        {
+          "npc": "What do you buy for your friends?",
+          "vi": "Bạn mua gì cho bạn bè?",
+          "choices": [
+            "Some souvenirs.",
+            "A mountain.",
+            "A bus."
+          ]
+        },
+        {
+          "npc": "Shall we have a picnic?",
+          "vi": "Chúng ta đi dã ngoại nhé?",
+          "choices": [
+            "Yes, let's!",
+            "It's on the table.",
+            "I'm ten."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "canoe",
+        "sunset",
+        "wave"
+      ],
+      "turns": [
+        {
+          "npc": "What shall we do on the water?",
+          "vi": "Chúng ta làm gì trên mặt nước nhỉ?",
+          "choices": [
+            "Let's take a canoe trip.",
+            "Let's go to the library.",
+            "Let's do our homework."
+          ]
+        },
+        {
+          "npc": "Look at the sky! What colour is the sunset?",
+          "vi": "Nhìn bầu trời kìa! Hoàng hôn màu gì?",
+          "choices": [
+            "It's orange and pink.",
+            "It's a wave.",
+            "It's Monday."
+          ]
+        },
+        {
+          "npc": "The waves are big. Is it windy?",
+          "vi": "Sóng lớn quá. Trời có gió không?",
+          "choices": [
+            "Yes, it is.",
+            "It's an anchor.",
+            "I'm six."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-house": [
+    {
+      "words": [
+        "sofa",
+        "bed",
+        "door"
+      ],
+      "turns": [
+        {
+          "npc": "Welcome to my house! What's in the living room?",
+          "vi": "Chào mừng đến nhà mình! Phòng khách có gì?",
+          "choices": [
+            "There is a sofa.",
+            "I'm twelve years old.",
+            "It's Monday today."
+          ]
+        },
+        {
+          "npc": "Where do you sleep at night?",
+          "vi": "Bạn ngủ ở đâu vào ban đêm?",
+          "choices": [
+            "I sleep in my bed.",
+            "I sleep on the cooker.",
+            "I sleep in the sink."
+          ]
+        },
+        {
+          "npc": "Please close the door. It's cold!",
+          "vi": "Làm ơn đóng cửa lại. Lạnh quá!",
+          "choices": [
+            "OK, I will.",
+            "It's a big sofa.",
+            "I'm from Hue."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cooker",
+        "sink",
+        "shelf"
+      ],
+      "turns": [
+        {
+          "npc": "Where does your mum cook dinner?",
+          "vi": "Mẹ bạn nấu bữa tối ở đâu?",
+          "choices": [
+            "She cooks on the cooker.",
+            "She cooks in the bathtub.",
+            "She cooks on the bed."
+          ]
+        },
+        {
+          "npc": "Is there a sink in your kitchen?",
+          "vi": "Trong bếp nhà bạn có bồn rửa không?",
+          "choices": [
+            "Yes, there is.",
+            "I'm eight years old.",
+            "It's raining."
+          ]
+        },
+        {
+          "npc": "Where are the books?",
+          "vi": "Những quyển sách ở đâu?",
+          "choices": [
+            "They are on the shelf.",
+            "They are in the sink.",
+            "They are on the cooker."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "mirror",
+        "clock",
+        "picture",
+        "toilet",
+        "bathtub"
+      ],
+      "turns": [
+        {
+          "npc": "What can you see on the wall?",
+          "vi": "Bạn thấy gì trên tường?",
+          "choices": [
+            "I can see a picture and a clock.",
+            "I can see a car and a plane.",
+            "I can see a cow and a horse."
+          ]
+        },
+        {
+          "npc": "Where is the mirror?",
+          "vi": "Cái gương ở đâu?",
+          "choices": [
+            "It's in the bathroom, next to the bathtub.",
+            "It's in the sea.",
+            "It's my birthday."
+          ]
+        },
+        {
+          "npc": "Is the toilet in the kitchen?",
+          "vi": "Nhà vệ sinh ở trong bếp phải không?",
+          "choices": [
+            "No, it isn't. It's in the bathroom.",
+            "Yes, it is. We cook in it.",
+            "Yes, it is. We sleep in it."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-school": [
+    {
+      "words": [
+        "school",
+        "classmate"
+      ],
+      "turns": [
+        {
+          "npc": "Hi! Is this your new school?",
+          "vi": "Chào bạn! Đây là trường mới của bạn phải không?",
+          "choices": [
+            "Yes, it is. It's big and nice.",
+            "I'm fine, thank you.",
+            "It's ten o'clock."
+          ]
+        },
+        {
+          "npc": "Who is that boy? Is he your classmate?",
+          "vi": "Cậu bé kia là ai? Cậu ấy là bạn cùng lớp của bạn à?",
+          "choices": [
+            "Yes, he is. His name is Nam.",
+            "Yes, I do. I like pizza.",
+            "It's on the table."
+          ]
+        },
+        {
+          "npc": "What do you do at school?",
+          "vi": "Bạn làm gì ở trường?",
+          "choices": [
+            "I study and play with my classmates.",
+            "I fly to the moon every day.",
+            "I sleep in the pool all day."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bell",
+        "homework",
+        "timetable",
+        "lunchbox",
+        "globe"
+      ],
+      "turns": [
+        {
+          "npc": "The bell is ringing! What time is it?",
+          "vi": "Chuông reo rồi! Mấy giờ rồi?",
+          "choices": [
+            "It's time for class.",
+            "It's a blue lunchbox.",
+            "It's in the pool."
+          ]
+        },
+        {
+          "npc": "Do you have a lot of homework today?",
+          "vi": "Hôm nay bạn có nhiều bài tập về nhà không?",
+          "choices": [
+            "Yes, I do. I have maths and English.",
+            "Yes, it is. It's rainy.",
+            "No, he doesn't. He is tall."
+          ]
+        },
+        {
+          "npc": "What's in your lunchbox?",
+          "vi": "Trong hộp cơm của bạn có gì?",
+          "choices": [
+            "I have rice and some fish.",
+            "I have a bell and a globe.",
+            "I have a timetable and a bicycle."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "playground",
+        "pool",
+        "bicycle",
+        "medal"
+      ],
+      "turns": [
+        {
+          "npc": "Where do you play at break time?",
+          "vi": "Giờ ra chơi bạn chơi ở đâu?",
+          "choices": [
+            "I play in the playground.",
+            "I play on the moon.",
+            "I play inside the timetable."
+          ]
+        },
+        {
+          "npc": "How do you get to school?",
+          "vi": "Bạn đến trường bằng gì?",
+          "choices": [
+            "I go by bicycle.",
+            "I go by globe.",
+            "I go by homework."
+          ]
+        },
+        {
+          "npc": "You won a medal! What sport is it?",
+          "vi": "Bạn đã giành huy chương! Đó là môn thể thao nào?",
+          "choices": [
+            "Swimming. I swim in the pool.",
+            "Cooking. I cook on the bicycle.",
+            "Maths. I eat it for lunch."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-tv": [
+    {
+      "words": [
+        "television",
+        "popcorn",
+        "hero"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like watching on television?",
+          "vi": "Bạn thích xem gì trên ti vi?",
+          "choices": [
+            "I like watching cartoons.",
+            "I'm eleven years old.",
+            "I live in Hanoi."
+          ]
+        },
+        {
+          "npc": "Do you eat popcorn when you watch TV?",
+          "vi": "Bạn có ăn bỏng ngô khi xem ti vi không?",
+          "choices": [
+            "Yes, I do. It's yummy!",
+            "No, I'm in Da Nang.",
+            "Yes, it's a hero."
+          ]
+        },
+        {
+          "npc": "Who is your favourite hero?",
+          "vi": "Anh hùng yêu thích của bạn là ai?",
+          "choices": [
+            "My favourite hero is a brave girl.",
+            "I watch TV at home.",
+            "It's seven o'clock."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "camera",
+        "microphone",
+        "clip",
+        "viewer"
+      ],
+      "turns": [
+        {
+          "npc": "Look! The camera is on. Are we on TV?",
+          "vi": "Nhìn kìa! Máy quay đang bật. Chúng ta lên truyền hình rồi à?",
+          "choices": [
+            "Yes, we are! Say hello to the viewers!",
+            "No, thanks. I don't like rice.",
+            "I'm from Vietnam."
+          ]
+        },
+        {
+          "npc": "Can you hold the microphone, please?",
+          "vi": "Bạn cầm micro giúp mình nhé?",
+          "choices": [
+            "Sure. Hello, everyone!",
+            "It's on the bus.",
+            "I'm from Vietnam."
+          ]
+        },
+        {
+          "npc": "Do you want to watch a funny clip?",
+          "vi": "Bạn có muốn xem một đoạn phim vui không?",
+          "choices": [
+            "Yes, please. I love funny clips!",
+            "No, I'm twelve.",
+            "It's Sunday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "magician",
+        "clown",
+        "headphones"
+      ],
+      "turns": [
+        {
+          "npc": "The magician is on TV tonight! What can he do?",
+          "vi": "Tối nay ảo thuật gia lên ti vi! Anh ấy làm được gì?",
+          "choices": [
+            "He can do amazing magic tricks.",
+            "He is a big yellow bus.",
+            "It is my birthday today."
+          ]
+        },
+        {
+          "npc": "Look at the clown! Is he funny?",
+          "vi": "Nhìn chú hề kìa! Chú ấy có hài hước không?",
+          "choices": [
+            "Yes, he is. He makes me laugh.",
+            "No, he isn't. He is a fish.",
+            "I'm a student."
+          ]
+        },
+        {
+          "npc": "I can't hear anything. Where are my headphones?",
+          "vi": "Mình chẳng nghe thấy gì. Tai nghe của mình đâu?",
+          "choices": [
+            "They are on the table.",
+            "He is a clown.",
+            "It's rainy."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-green": [
+    {
+      "words": [
+        "bin",
+        "can",
+        "bag"
+      ],
+      "turns": [
+        {
+          "npc": "Where should I put this empty can?",
+          "vi": "Mình nên bỏ cái lon rỗng này ở đâu?",
+          "choices": [
+            "Put it in the recycling bin.",
+            "Put it on your head.",
+            "Put it in the oven."
+          ]
+        },
+        {
+          "npc": "Should we use plastic bags?",
+          "vi": "Chúng ta có nên dùng túi nhựa không?",
+          "choices": [
+            "No, we shouldn't. Let's use cloth bags.",
+            "Yes, it is. I like blue.",
+            "No, I can't. I'm tired."
+          ]
+        },
+        {
+          "npc": "What can we do to go green?",
+          "vi": "Chúng ta có thể làm gì để sống xanh?",
+          "choices": [
+            "We can reuse bags and recycle cans.",
+            "We can throw rubbish in the river.",
+            "We can leave the lights on all day."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bicycle",
+        "bulb",
+        "tree"
+      ],
+      "turns": [
+        {
+          "npc": "How can we reduce air pollution?",
+          "vi": "Làm sao để giảm ô nhiễm không khí?",
+          "choices": [
+            "We can ride bicycles to school.",
+            "We can burn plastic.",
+            "We can drive big cars everywhere."
+          ]
+        },
+        {
+          "npc": "Why should we turn off the light bulb?",
+          "vi": "Tại sao ta nên tắt bóng đèn?",
+          "choices": [
+            "To save electricity.",
+            "To waste electricity.",
+            "Because it is yellow."
+          ]
+        },
+        {
+          "npc": "Let's plant a tree. Do you agree?",
+          "vi": "Mình trồng cây nhé. Bạn đồng ý không?",
+          "choices": [
+            "Yes, good idea!",
+            "No, let's cut down all the trees.",
+            "I have two sisters."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "earth",
+        "newspaper",
+        "clipboard"
+      ],
+      "turns": [
+        {
+          "npc": "Why do we love our Earth?",
+          "vi": "Tại sao chúng ta yêu Trái Đất?",
+          "choices": [
+            "It is our home.",
+            "It is a small box.",
+            "It is Sunday."
+          ]
+        },
+        {
+          "npc": "I have old newspapers. What can I do?",
+          "vi": "Mình có nhiều báo cũ. Mình có thể làm gì?",
+          "choices": [
+            "You can recycle them.",
+            "You can eat them for dinner.",
+            "You can throw them into the sea."
+          ]
+        },
+        {
+          "npc": "I'm doing a survey with my clipboard. Can you help?",
+          "vi": "Mình đang khảo sát với bảng kẹp giấy. Bạn giúp được không?",
+          "choices": [
+            "Sure. I'm happy to help.",
+            "It's in the sea.",
+            "Yes, it's a sunny day."
+          ]
+        }
+      ]
+    }
+  ],
+  "g6-cities": [
+    {
+      "words": [
+        "palace",
+        "tower",
+        "bridge"
+      ],
+      "turns": [
+        {
+          "npc": "I'm visiting London! What can I see?",
+          "vi": "Mình sắp đến London! Mình sẽ thấy gì?",
+          "choices": [
+            "You can see a big palace and a bridge.",
+            "You can see a farm and some cows.",
+            "You can see a desert and camels."
+          ]
+        },
+        {
+          "npc": "Is the tower tall?",
+          "vi": "Tòa tháp có cao không?",
+          "choices": [
+            "Yes, it is. It's very tall.",
+            "No, I don't. I like tea.",
+            "It's twelve o'clock."
+          ]
+        },
+        {
+          "npc": "Is the bridge old or new?",
+          "vi": "Cây cầu cũ hay mới?",
+          "choices": [
+            "It's very old.",
+            "It's Monday.",
+            "It's a taxi."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "postcard",
+        "map",
+        "ticket",
+        "suitcase"
+      ],
+      "turns": [
+        {
+          "npc": "I want to send a postcard. What should I write?",
+          "vi": "Mình muốn gửi một tấm bưu thiếp. Mình nên viết gì?",
+          "choices": [
+            "Write: I love this city!",
+            "Write: I am a hotdog.",
+            "Write: The tower is a fish."
+          ]
+        },
+        {
+          "npc": "I'm lost. Do you have a map?",
+          "vi": "Mình bị lạc. Bạn có bản đồ không?",
+          "choices": [
+            "Yes, here you are.",
+            "Yes, it's a statue.",
+            "No, I'm twelve."
+          ]
+        },
+        {
+          "npc": "Where are your ticket and suitcase?",
+          "vi": "Vé và va li của bạn ở đâu?",
+          "choices": [
+            "They are in my bag.",
+            "It's a sunny day.",
+            "I'm a student."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "stall",
+        "hotdog",
+        "helmet",
+        "taxi",
+        "statue"
+      ],
+      "turns": [
+        {
+          "npc": "Let's eat street food! What do you want?",
+          "vi": "Mình ăn đồ ăn đường phố nhé! Bạn muốn gì?",
+          "choices": [
+            "A hotdog, please.",
+            "A helmet, please.",
+            "A taxi, please."
+          ]
+        },
+        {
+          "npc": "How can we get to the market quickly?",
+          "vi": "Làm sao đến chợ nhanh được?",
+          "choices": [
+            "Let's take a taxi.",
+            "Let's take a stall.",
+            "Let's eat a statue."
+          ]
+        },
+        {
+          "npc": "Is the statue famous?",
+          "vi": "Bức tượng có nổi tiếng không?",
+          "choices": [
+            "Yes, it is. Many people visit it.",
+            "Yes, I do. I like hotdogs.",
+            "No, they aren't. They are cats."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-health": [
+    {
+      "words": [
+        "doctor",
+        "thermometer",
+        "vitamin"
+      ],
+      "turns": [
+        {
+          "npc": "You look tired. What's the matter?",
+          "vi": "Trông bạn mệt quá. Bạn bị sao vậy?",
+          "choices": [
+            "I have a fever.",
+            "I'm from Hue.",
+            "I like blue."
+          ]
+        },
+        {
+          "npc": "The doctor uses a thermometer. What does it check?",
+          "vi": "Bác sĩ dùng nhiệt kế. Nó đo cái gì?",
+          "choices": [
+            "It checks your temperature.",
+            "It checks your favourite song.",
+            "It checks your shoe size."
+          ]
+        },
+        {
+          "npc": "Do you take vitamins every day?",
+          "vi": "Bạn có uống vitamin mỗi ngày không?",
+          "choices": [
+            "Yes, I do. They keep me healthy.",
+            "It's a hot day.",
+            "I'm twelve years old."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "toothbrush",
+        "soap",
+        "mask",
+        "virus"
+      ],
+      "turns": [
+        {
+          "npc": "How often do you use your toothbrush?",
+          "vi": "Bạn dùng bàn chải đánh răng thường xuyên thế nào?",
+          "choices": [
+            "Twice a day.",
+            "Once a year.",
+            "It's a red one."
+          ]
+        },
+        {
+          "npc": "Why do we wash our hands with soap?",
+          "vi": "Tại sao ta rửa tay bằng xà phòng?",
+          "choices": [
+            "To kill viruses and germs.",
+            "To make them dirty.",
+            "To catch a cold."
+          ]
+        },
+        {
+          "npc": "Should I wear a mask when I'm sick?",
+          "vi": "Khi bị ốm mình có nên đeo khẩu trang không?",
+          "choices": [
+            "Yes, you should. It protects other people.",
+            "No, you shouldn't. Please stay close to everyone.",
+            "I'm in grade six."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bandage",
+        "crutch",
+        "stethoscope"
+      ],
+      "turns": [
+        {
+          "npc": "Oh no! I hurt my leg. What should I do?",
+          "vi": "Ôi không! Mình bị đau chân. Mình nên làm gì?",
+          "choices": [
+            "Use a crutch and see a doctor.",
+            "Run a marathon.",
+            "Eat more candy."
+          ]
+        },
+        {
+          "npc": "I cut my finger. Do you have a bandage?",
+          "vi": "Mình bị đứt tay. Bạn có băng gạc không?",
+          "choices": [
+            "Yes, here you are.",
+            "Yes, I'm tall.",
+            "It's Sunday."
+          ]
+        },
+        {
+          "npc": "The nurse uses a stethoscope. What does she listen to?",
+          "vi": "Y tá dùng ống nghe. Cô ấy nghe cái gì?",
+          "choices": [
+            "She listens to your heart.",
+            "She listens to your shoes.",
+            "She listens to your bike."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-music": [
+    {
+      "words": [
+        "piano",
+        "guitar",
+        "violin"
+      ],
+      "turns": [
+        {
+          "npc": "What musical instrument can you play?",
+          "vi": "Bạn chơi được nhạc cụ nào?",
+          "choices": [
+            "I can play the guitar.",
+            "I can cook the guitar.",
+            "I'm from Hue."
+          ]
+        },
+        {
+          "npc": "Do you like the violin?",
+          "vi": "Bạn có thích đàn vi-ô-lông không?",
+          "choices": [
+            "Yes, I do. The music is beautiful.",
+            "No, I'm in the kitchen.",
+            "It's red."
+          ]
+        },
+        {
+          "npc": "Who plays the piano in your family?",
+          "vi": "Ai chơi đàn piano trong gia đình bạn?",
+          "choices": [
+            "My sister does.",
+            "It's seven o'clock.",
+            "I like pizza."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "trumpet",
+        "saxophone",
+        "drum",
+        "microphone"
+      ],
+      "turns": [
+        {
+          "npc": "Is the trumpet loud or quiet?",
+          "vi": "Kèn trumpet to hay nhỏ tiếng?",
+          "choices": [
+            "It's very loud.",
+            "It's very sweet.",
+            "It's my uncle."
+          ]
+        },
+        {
+          "npc": "Who is the singer with the microphone?",
+          "vi": "Ai là ca sĩ cầm micro kia?",
+          "choices": [
+            "She is a famous singer.",
+            "It is a drum.",
+            "He is under the table."
+          ]
+        },
+        {
+          "npc": "Can you play the drum in the school band?",
+          "vi": "Bạn chơi trống trong ban nhạc trường được không?",
+          "choices": [
+            "Yes, I can.",
+            "No, I'm in the kitchen.",
+            "It's Tuesday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "palette",
+        "painting",
+        "sculpture",
+        "camera",
+        "masks"
+      ],
+      "turns": [
+        {
+          "npc": "Let's go to the art exhibition. What do you want to see?",
+          "vi": "Mình đi xem triển lãm nghệ thuật nhé. Bạn muốn xem gì?",
+          "choices": [
+            "I want to see paintings and sculptures.",
+            "I want to eat noodles.",
+            "I want to play football."
+          ]
+        },
+        {
+          "npc": "What does an artist use to paint?",
+          "vi": "Họa sĩ dùng gì để vẽ?",
+          "choices": [
+            "An artist uses a palette and brushes.",
+            "An artist uses a trumpet.",
+            "An artist uses a bus."
+          ]
+        },
+        {
+          "npc": "Do you like taking photos with your camera?",
+          "vi": "Bạn có thích chụp ảnh bằng máy ảnh không?",
+          "choices": [
+            "Yes, I do. I love photography.",
+            "No, I'm in the kitchen.",
+            "I'm eleven."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-films": [
+    {
+      "words": [
+        "wizard",
+        "dragon",
+        "fairy"
+      ],
+      "turns": [
+        {
+          "npc": "What kind of film do you like?",
+          "vi": "Bạn thích thể loại phim nào?",
+          "choices": [
+            "I like fantasy films.",
+            "I'm in the kitchen.",
+            "It's at eight o'clock."
+          ]
+        },
+        {
+          "npc": "Is the wizard in the film good or bad?",
+          "vi": "Phù thủy trong phim tốt hay xấu?",
+          "choices": [
+            "He is good. He helps the fairy.",
+            "He is a big bus.",
+            "It is a sunny day."
+          ]
+        },
+        {
+          "npc": "Is the dragon scary?",
+          "vi": "Con rồng có đáng sợ không?",
+          "choices": [
+            "Yes, it is, but it's also kind.",
+            "No, I'm not. I'm tired.",
+            "It's on at eight."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "alien",
+        "robot",
+        "superhero"
+      ],
+      "turns": [
+        {
+          "npc": "I love science fiction films! Do you?",
+          "vi": "Mình mê phim khoa học viễn tưởng! Còn bạn?",
+          "choices": [
+            "Yes, I do. I love aliens and robots.",
+            "Yes, it is. It's my pen.",
+            "I'm from Da Nang."
+          ]
+        },
+        {
+          "npc": "Who is your favourite superhero?",
+          "vi": "Siêu anh hùng bạn thích nhất là ai?",
+          "choices": [
+            "I like the one who can fly and save people.",
+            "It's six o'clock.",
+            "I like noodles."
+          ]
+        },
+        {
+          "npc": "Was the film good?",
+          "vi": "Bộ phim hay không?",
+          "choices": [
+            "Yes, it was. It was exciting.",
+            "No, I don't. I like rice.",
+            "It's at the cinema."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "ghost",
+        "vampire",
+        "mermaid",
+        "genie",
+        "dinosaur",
+        "clown"
+      ],
+      "turns": [
+        {
+          "npc": "Are you afraid of the ghost in the scary film?",
+          "vi": "Bạn có sợ con ma trong phim kinh dị không?",
+          "choices": [
+            "A little, but I like it.",
+            "Yes, it's on Monday.",
+            "No, I'm twelve years old."
+          ]
+        },
+        {
+          "npc": "The mermaid lives in the sea. Where does the genie live?",
+          "vi": "Nàng tiên cá sống dưới biển. Thần đèn sống ở đâu?",
+          "choices": [
+            "In a magic lamp.",
+            "In a school bag.",
+            "On a bike."
+          ]
+        },
+        {
+          "npc": "Which one is funny, the clown or the dinosaur?",
+          "vi": "Ai hài hước hơn, chú hề hay con khủng long?",
+          "choices": [
+            "The clown is funny.",
+            "The dinosaur is a cup.",
+            "I'm from Hue."
+          ]
+        }
+      ]
+    }
+  ],
+  "g7-energy": [
+    {
+      "words": [
+        "sun",
+        "wind",
+        "wave"
+      ],
+      "turns": [
+        {
+          "npc": "What are renewable energy sources?",
+          "vi": "Những nguồn năng lượng tái tạo là gì?",
+          "choices": [
+            "The sun, the wind and the waves.",
+            "Oil and petrol.",
+            "Candles and plugs."
+          ]
+        },
+        {
+          "npc": "How can we get energy from the sun?",
+          "vi": "Làm sao lấy năng lượng từ mặt trời?",
+          "choices": [
+            "We use solar panels.",
+            "We use a toothbrush.",
+            "We use a bicycle bell."
+          ]
+        },
+        {
+          "npc": "Is wind energy clean?",
+          "vi": "Năng lượng gió có sạch không?",
+          "choices": [
+            "Yes, it is. It doesn't make smoke.",
+            "No, it isn't. It makes thick black smoke.",
+            "It's windy today."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "oil",
+        "petrol",
+        "factory"
+      ],
+      "turns": [
+        {
+          "npc": "Is oil renewable?",
+          "vi": "Dầu mỏ có phải năng lượng tái tạo không?",
+          "choices": [
+            "No, it isn't. We can't make more.",
+            "Yes, it is. It grows on trees.",
+            "Yes, it is. It comes from the moon."
+          ]
+        },
+        {
+          "npc": "What do cars use?",
+          "vi": "Ô tô dùng gì?",
+          "choices": [
+            "They use petrol.",
+            "They use candles.",
+            "They use soap."
+          ]
+        },
+        {
+          "npc": "Why should factories save energy?",
+          "vi": "Tại sao các nhà máy nên tiết kiệm năng lượng?",
+          "choices": [
+            "To protect the environment.",
+            "To make more pollution.",
+            "To grow bananas."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bulb",
+        "battery",
+        "plug",
+        "lightning"
+      ],
+      "turns": [
+        {
+          "npc": "It's dark! Please turn on the light bulb.",
+          "vi": "Tối quá! Làm ơn bật bóng đèn lên.",
+          "choices": [
+            "OK. The light is on.",
+            "OK. I'm hungry.",
+            "OK. It's a fish."
+          ]
+        },
+        {
+          "npc": "My torch doesn't work. What does it need?",
+          "vi": "Đèn pin của mình không sáng. Nó cần gì?",
+          "choices": [
+            "It needs a new battery.",
+            "It needs a new bus.",
+            "It needs a new fish."
+          ]
+        },
+        {
+          "npc": "How can we save electricity?",
+          "vi": "Làm sao tiết kiệm điện?",
+          "choices": [
+            "Pull out the plug and turn off the light.",
+            "Leave the TV on all night.",
+            "Open the window and the door all day."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-leisure": [
+    {
+      "words": [
+        "skateboard",
+        "guitar",
+        "karaoke"
+      ],
+      "turns": [
+        {
+          "npc": "What do you like doing in your free time?",
+          "vi": "Bạn thích làm gì lúc rảnh?",
+          "choices": [
+            "I enjoy playing the guitar and skateboarding with my friends.",
+            "It takes me about twenty minutes by bus.",
+            "I was born in Hue."
+          ]
+        },
+        {
+          "npc": "Which hobby are you crazy about?",
+          "vi": "Bạn mê sở thích nào?",
+          "choices": [
+            "I'm crazy about karaoke. I sing with my family every weekend.",
+            "It's a pair of blue sneakers.",
+            "No, I have never been to Da Nang."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "puzzle",
+        "chess",
+        "dice"
+      ],
+      "turns": [
+        {
+          "npc": "It's raining. What shall we do indoors?",
+          "vi": "Trời mưa. Chúng ta làm gì trong nhà nhỉ?",
+          "choices": [
+            "Let's play chess. I can teach you the rules.",
+            "Let's go swimming in the park outside.",
+            "Yes, it is a very sunny day."
+          ]
+        },
+        {
+          "npc": "Do you like board games?",
+          "vi": "Bạn có thích trò chơi bàn cờ không?",
+          "choices": [
+            "Yes, I do. I love solving a puzzle with my brother.",
+            "No, thanks. I'm not hungry.",
+            "Yes, it's on the second floor."
+          ]
+        },
+        {
+          "npc": "Whose turn is it to roll the dice?",
+          "vi": "Đến lượt ai tung xúc xắc?",
+          "choices": [
+            "It's mine. I hope I roll a six!",
+            "It's Tuesday today.",
+            "He is a doctor."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "headphones",
+        "popcorn",
+        "console"
+      ],
+      "turns": [
+        {
+          "npc": "Why do you wear headphones all the time?",
+          "vi": "Sao bạn lúc nào cũng đeo tai nghe vậy?",
+          "choices": [
+            "I listen to music while I do my homework.",
+            "Because my shoes are too tight.",
+            "Because it's two o'clock."
+          ]
+        },
+        {
+          "npc": "What snack do you like when you watch a film?",
+          "vi": "Bạn thích ăn vặt gì khi xem phim?",
+          "choices": [
+            "I like sweet popcorn.",
+            "I like playing the piano.",
+            "It's about two hours long."
+          ]
+        },
+        {
+          "npc": "Is playing games on a console bad for teenagers?",
+          "vi": "Chơi game trên máy chơi game có hại cho thiếu niên không?",
+          "choices": [
+            "It's fine if you play for only one hour a day.",
+            "It's a green and yellow box.",
+            "Yes, I'm thirteen years old."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-ethnic": [
+    {
+      "words": [
+        "stilt house",
+        "bamboo"
+      ],
+      "turns": [
+        {
+          "npc": "Why do some ethnic groups live in stilt houses?",
+          "vi": "Tại sao một số dân tộc sống trong nhà sàn?",
+          "choices": [
+            "Because stilt houses protect people from floods and wild animals.",
+            "Because it is a very expensive car.",
+            "Because they go to school by plane."
+          ]
+        },
+        {
+          "npc": "What is the house made of?",
+          "vi": "Ngôi nhà được làm bằng gì?",
+          "choices": [
+            "It is made of wood and bamboo.",
+            "It takes thirty minutes to walk.",
+            "I have two brothers."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "dress",
+        "scarf",
+        "needle"
+      ],
+      "turns": [
+        {
+          "npc": "Your friend's dress is so beautiful. Who made it?",
+          "vi": "Chiếc váy của bạn bạn đẹp quá. Ai làm vậy?",
+          "choices": [
+            "Her grandmother made it by hand with a needle and thread.",
+            "He is playing football at school.",
+            "It's about 200,000 dong."
+          ]
+        },
+        {
+          "npc": "What do the women wear on festival days?",
+          "vi": "Phụ nữ mặc gì vào ngày hội?",
+          "choices": [
+            "They wear colourful dresses and silk scarves.",
+            "They drink orange juice every morning.",
+            "They are watching TV in the kitchen."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "corn",
+        "rice",
+        "tea",
+        "bonfire",
+        "drum"
+      ],
+      "turns": [
+        {
+          "npc": "What do farmers in the highlands grow?",
+          "vi": "Nông dân vùng cao trồng những gì?",
+          "choices": [
+            "They grow rice, corn and tea.",
+            "They grow computers and phones.",
+            "They live in the city centre."
+          ]
+        },
+        {
+          "npc": "What happens at the festival at night?",
+          "vi": "Ban đêm ở lễ hội có gì?",
+          "choices": [
+            "People dance around the bonfire and beat the drums.",
+            "People do their maths homework in the classroom.",
+            "Nobody can see anything because it is summer."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-shopping": [
+    {
+      "words": [
+        "sneakers",
+        "price tag"
+      ],
+      "turns": [
+        {
+          "npc": "Excuse me, how much are these sneakers?",
+          "vi": "Xin lỗi, đôi giày thể thao này giá bao nhiêu?",
+          "choices": [
+            "They're 500,000 dong. Please look at the price tag.",
+            "They're in the garden.",
+            "I was born in May."
+          ]
+        },
+        {
+          "npc": "Can I try them on?",
+          "vi": "Tôi mang thử được không?",
+          "choices": [
+            "Of course. What size do you wear?",
+            "Yes, they are very hungry.",
+            "No, I'm a teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "credit card",
+        "banknote",
+        "coin",
+        "wallet",
+        "receipt"
+      ],
+      "turns": [
+        {
+          "npc": "How would you like to pay, by cash or by credit card?",
+          "vi": "Bạn muốn thanh toán thế nào, tiền mặt hay thẻ?",
+          "choices": [
+            "By credit card, please.",
+            "At six o'clock in the evening.",
+            "Yes, I like pizza."
+          ]
+        },
+        {
+          "npc": "Here's your change and your receipt.",
+          "vi": "Đây là tiền thừa và hóa đơn của bạn.",
+          "choices": [
+            "Thank you very much. Have a nice day!",
+            "I am from Viet Nam, and you?",
+            "It is my brother's bicycle."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "parcel",
+        "gift",
+        "handbag",
+        "coat",
+        "shopping cart"
+      ],
+      "turns": [
+        {
+          "npc": "Why do many people shop online these days?",
+          "vi": "Vì sao ngày nay nhiều người mua sắm trực tuyến?",
+          "choices": [
+            "It is convenient, and the parcel arrives at your door.",
+            "Because online shops are made of paper.",
+            "Because it takes many years to get a parcel."
+          ]
+        },
+        {
+          "npc": "What gift will you buy for your mum?",
+          "vi": "Bạn sẽ mua quà gì cho mẹ?",
+          "choices": [
+            "I'll buy her a nice handbag.",
+            "She is a very good cook.",
+            "I'm ten years old."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-tech": [
+    {
+      "words": [
+        "robot",
+        "laptop"
+      ],
+      "turns": [
+        {
+          "npc": "What can robots do for people?",
+          "vi": "Người máy có thể làm gì cho con người?",
+          "choices": [
+            "They can do dangerous or boring jobs.",
+            "They are my favourite colour.",
+            "They sleep in beds at night."
+          ]
+        },
+        {
+          "npc": "Do you use a laptop for your homework?",
+          "vi": "Bạn có dùng máy tính xách tay làm bài tập không?",
+          "choices": [
+            "Yes, I do. I use it to search for information.",
+            "No, it's raining heavily.",
+            "Yes, it is on Monday."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "microscope",
+        "test tube",
+        "dna",
+        "magnet"
+      ],
+      "turns": [
+        {
+          "npc": "What do scientists use to look at tiny things?",
+          "vi": "Các nhà khoa học dùng gì để nhìn những vật rất nhỏ?",
+          "choices": [
+            "They use a microscope.",
+            "They use a big umbrella.",
+            "They use a frying pan."
+          ]
+        },
+        {
+          "npc": "What is the experiment about?",
+          "vi": "Thí nghiệm này nói về điều gì?",
+          "choices": [
+            "It shows how a magnet attracts metal things.",
+            "It is about a trip to the beach.",
+            "It starts at nine o'clock tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "battery",
+        "plug",
+        "smartphone",
+        "printer",
+        "keyboard",
+        "gear"
+      ],
+      "turns": [
+        {
+          "npc": "My smartphone has died. What should I do?",
+          "vi": "Điện thoại của mình hết pin rồi. Mình nên làm gì?",
+          "choices": [
+            "Plug it in and charge the battery.",
+            "Put it in the fridge for a week.",
+            "Water it every morning."
+          ]
+        },
+        {
+          "npc": "How do I print my project?",
+          "vi": "Làm sao để in bài dự án của mình?",
+          "choices": [
+            "Connect the printer to your laptop and click Print.",
+            "Put the paper in your bag and go to sleep.",
+            "Wash the keyboard with soap."
+          ]
+        }
+      ]
+    }
+  ],
+  "g8-future": [
+    {
+      "words": [
+        "email",
+        "letter"
+      ],
+      "turns": [
+        {
+          "npc": "How do people send messages quickly?",
+          "vi": "Người ta gửi tin nhắn nhanh bằng cách nào?",
+          "choices": [
+            "They send an email, and it arrives in seconds.",
+            "They paint a picture on the wall.",
+            "They never send anything to anyone."
+          ]
+        },
+        {
+          "npc": "Do you still write letters?",
+          "vi": "Bạn còn viết thư tay không?",
+          "choices": [
+            "Not often. I usually send emails or chat online.",
+            "Yes, my letter is a big dog.",
+            "No, I'm twelve years old."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "signal",
+        "telephone",
+        "chat",
+        "emoji"
+      ],
+      "turns": [
+        {
+          "npc": "I can't hear you. The signal is weak.",
+          "vi": "Mình không nghe rõ. Tín hiệu yếu quá.",
+          "choices": [
+            "Let me move to another room and call you again.",
+            "I like your new school bag.",
+            "Then let's eat more rice."
+          ]
+        },
+        {
+          "npc": "Why do teens use emojis when they chat?",
+          "vi": "Vì sao thiếu niên dùng emoji khi nhắn tin?",
+          "choices": [
+            "They show feelings quickly and make messages fun.",
+            "They are used to cook noodles.",
+            "Because emojis are very tall."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "newspaper",
+        "television",
+        "radio",
+        "speaker",
+        "microphone",
+        "website"
+      ],
+      "turns": [
+        {
+          "npc": "How do you get the news?",
+          "vi": "Bạn đọc tin tức bằng cách nào?",
+          "choices": [
+            "I read news on a website and sometimes watch television.",
+            "I get news from my dinner plate.",
+            "I never go to school by bus."
+          ]
+        },
+        {
+          "npc": "Will we still need newspapers in the future?",
+          "vi": "Tương lai ta còn cần báo giấy không?",
+          "choices": [
+            "Maybe not many, because people prefer the Internet.",
+            "Yes, we will eat them for breakfast.",
+            "No, because the moon is far away."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-community": [
+    {
+      "words": [
+        "pottery",
+        "village"
+      ],
+      "turns": [
+        {
+          "npc": "What is your village famous for?",
+          "vi": "Làng bạn nổi tiếng về điều gì?",
+          "choices": [
+            "It is famous for pottery. Artisans make beautiful bowls and vases.",
+            "It's a very good film about animals.",
+            "I live with my parents and my sister."
+          ]
+        },
+        {
+          "npc": "Do the artisans still make things by hand?",
+          "vi": "Các nghệ nhân vẫn làm đồ thủ công bằng tay chứ?",
+          "choices": [
+            "Yes, they do. They want to keep the craft alive.",
+            "No, they are sleeping in the zoo.",
+            "Yes, I have lunch at noon."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "lantern",
+        "thread",
+        "scissors",
+        "paintbrush"
+      ],
+      "turns": [
+        {
+          "npc": "How do people make a lantern?",
+          "vi": "Người ta làm đèn lồng như thế nào?",
+          "choices": [
+            "They use thread to tie a frame, scissors to cut paper and a paintbrush to decorate it.",
+            "They plant it in the garden and water it daily.",
+            "They put it in the oven for ten hours."
+          ]
+        },
+        {
+          "npc": "Who buys these lanterns?",
+          "vi": "Ai mua những chiếc đèn lồng này?",
+          "choices": [
+            "Tourists and local people buy them for the Mid-Autumn Festival.",
+            "The shop is closed on Mondays.",
+            "Lanterns are red, yellow and green."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "firefighter",
+        "fire engine",
+        "ladder",
+        "hammer",
+        "toolbox",
+        "broom"
+      ],
+      "turns": [
+        {
+          "npc": "What does a firefighter do for the community?",
+          "vi": "Lính cứu hỏa làm gì cho cộng đồng?",
+          "choices": [
+            "They put out fires and rescue people.",
+            "They teach English at school.",
+            "They make bread at night."
+          ]
+        },
+        {
+          "npc": "Can I help clean the street with you?",
+          "vi": "Mình giúp dọn đường phố cùng bạn được không?",
+          "choices": [
+            "Sure! Take a broom and join our volunteer group.",
+            "Yes, my birthday is in May.",
+            "It's a red fire engine."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-past": [
+    {
+      "words": [
+        "candle",
+        "oil lamp"
+      ],
+      "turns": [
+        {
+          "npc": "How did people light their houses in the past?",
+          "vi": "Ngày xưa người ta thắp sáng nhà như thế nào?",
+          "choices": [
+            "They used candles and oil lamps.",
+            "They used big televisions.",
+            "They used smartphones and laptops."
+          ]
+        },
+        {
+          "npc": "Would you like to live in that time?",
+          "vi": "Bạn có muốn sống vào thời đó không?",
+          "choices": [
+            "No. I think life was harder without electricity.",
+            "Yes, it is made of wood and glass.",
+            "No, I am from Hue."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "bucket",
+        "rickshaw",
+        "steam train",
+        "rowboat"
+      ],
+      "turns": [
+        {
+          "npc": "How did your grandparents travel long distances?",
+          "vi": "Ông bà bạn đi xa bằng gì?",
+          "choices": [
+            "They went by steam train or rowboat, and sometimes by rickshaw in the city.",
+            "They flew on a rocket to Mars.",
+            "They always used electric scooters."
+          ]
+        },
+        {
+          "npc": "Did they have running water at home?",
+          "vi": "Nhà ông bà có nước máy không?",
+          "choices": [
+            "No, they carried water from the well in a bucket.",
+            "Yes, water came out of the television.",
+            "No, because they lived on the moon."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "castle",
+        "crown",
+        "scroll",
+        "notebook",
+        "clock",
+        "bell"
+      ],
+      "turns": [
+        {
+          "npc": "Who lived in that old castle?",
+          "vi": "Ai từng sống trong lâu đài cổ đó?",
+          "choices": [
+            "A king lived there. He wore a golden crown.",
+            "Nobody; it was built last night.",
+            "Fifty astronauts live there."
+          ]
+        },
+        {
+          "npc": "Did students write in notebooks in those days?",
+          "vi": "Học sinh ngày xưa có viết vào vở không?",
+          "choices": [
+            "Not many. They often wrote on scrolls, and a bell rang to start the lesson.",
+            "Yes, they sent emails to the teacher.",
+            "Yes, they used computers and the Internet."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-tourism": [
+    {
+      "words": [
+        "airport",
+        "ticket",
+        "suitcase"
+      ],
+      "turns": [
+        {
+          "npc": "Excuse me, where can I check in my suitcase?",
+          "vi": "Xin lỗi, tôi làm thủ tục gửi va li ở đâu?",
+          "choices": [
+            "Go to Counter 5 and show your ticket, please.",
+            "You can buy fresh fruit at the market.",
+            "The weather is lovely today."
+          ]
+        },
+        {
+          "npc": "Is this the right gate for Da Nang?",
+          "vi": "Đây có đúng cổng đi Đà Nẵng không?",
+          "choices": [
+            "Yes, the airplane leaves in thirty minutes.",
+            "Yes, it is my sister's birthday.",
+            "No, I eat noodles for lunch."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "resort",
+        "swimsuit",
+        "sunscreen",
+        "sunglasses"
+      ],
+      "turns": [
+        {
+          "npc": "What should I pack for a beach resort?",
+          "vi": "Mình nên mang gì cho kỳ nghỉ ở khu nghỉ dưỡng biển?",
+          "choices": [
+            "Take a swimsuit, sunglasses and some sunscreen.",
+            "Take a heavy winter coat, gloves and a snow hat.",
+            "Take only a dictionary and a big hammer."
+          ]
+        },
+        {
+          "npc": "Why is sunscreen important?",
+          "vi": "Vì sao kem chống nắng quan trọng?",
+          "choices": [
+            "It protects your skin from the strong sun.",
+            "It helps you fly like a bird.",
+            "It makes the sea warm for fish."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "cruise ship",
+        "cable car",
+        "statue",
+        "fountain"
+      ],
+      "turns": [
+        {
+          "npc": "What can tourists do in this city?",
+          "vi": "Du khách có thể làm gì ở thành phố này?",
+          "choices": [
+            "They can ride a cable car and see the famous statue and fountain.",
+            "They can only stay in bed all day.",
+            "They can borrow a rocket and visit Jupiter."
+          ]
+        },
+        {
+          "npc": "Is it a good idea to travel by cruise ship?",
+          "vi": "Đi du thuyền có phải ý hay không?",
+          "choices": [
+            "Yes, you can enjoy the sea view and visit many places.",
+            "No, because a cruise ship flies faster than a plane.",
+            "Yes, it is built of cheese."
+          ]
+        }
+      ]
+    }
+  ],
+  "g9-career": [
+    {
+      "words": [
+        "pilot",
+        "doctor",
+        "builder"
+      ],
+      "turns": [
+        {
+          "npc": "What do you want to be in the future?",
+          "vi": "Sau này bạn muốn làm nghề gì?",
+          "choices": [
+            "I'd like to be a pilot because I love travelling.",
+            "I live next to a post office.",
+            "My favourite colour is green."
+          ]
+        },
+        {
+          "npc": "Why do you want to be a doctor?",
+          "vi": "Vì sao bạn muốn làm bác sĩ?",
+          "choices": [
+            "Because I want to help sick people.",
+            "Because doctors drive racing cars every day.",
+            "Because I don't want to help anyone."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "chef",
+        "programmer",
+        "artist",
+        "scientist"
+      ],
+      "turns": [
+        {
+          "npc": "What skills does a good chef need?",
+          "vi": "Một đầu bếp giỏi cần kỹ năng gì?",
+          "choices": [
+            "A chef needs to be creative and work well in a team.",
+            "A chef needs to fly an airplane.",
+            "A chef needs to repair engines."
+          ]
+        },
+        {
+          "npc": "Which job is the best for a creative person like me?",
+          "vi": "Nghề nào hợp với người sáng tạo như mình?",
+          "choices": [
+            "You could be an artist or a programmer; both need creative ideas.",
+            "Creative people cannot work at all.",
+            "The best job is the weather."
+          ]
+        }
+      ]
+    },
+    {
+      "words": [
+        "singer",
+        "dancer",
+        "judge",
+        "detective",
+        "mechanic"
+      ],
+      "turns": [
+        {
+          "npc": "How can I become a good singer or dancer?",
+          "vi": "Làm sao để trở thành ca sĩ hay vũ công giỏi?",
+          "choices": [
+            "Practise every day and never give up.",
+            "Sleep all day and don't practise.",
+            "Never listen to music."
+          ]
+        },
+        {
+          "npc": "What does a mechanic do?",
+          "vi": "Thợ máy làm công việc gì?",
+          "choices": [
+            "A mechanic repairs cars and machines.",
+            "A mechanic sings on stage.",
+            "A mechanic decides cases in court."
+          ]
+        }
+      ]
+    }
+  ]
+}

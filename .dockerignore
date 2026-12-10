@@ -1,0 +1,9 @@
+node_modules
+data.db*
+.git
+.github
+docs
+legacy
+deploy
+*.log
+.env

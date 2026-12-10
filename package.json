@@ -1,0 +1,12 @@
+{
+  "name": "pippo-adventure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Game phiêu lưu học tiếng Anh cho trẻ tiểu học/THCS",
+  "scripts": {
+    "start": "node server/server.js",
+    "assets": "node scripts/fetch-assets.mjs"
+  },
+  "engines": { "node": ">=22.5" }
+}

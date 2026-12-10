@@ -1,0 +1,19 @@
+/* Nhiệm vụ hội thoại (Let's talk!) */
+.dlg{width:100%;max-width:560px;display:flex;flex-direction:column;gap:12px;margin:6px 0 10px;max-height:46vh;overflow-y:auto;padding:4px}
+.dmsg{display:flex;align-items:flex-end;gap:8px;animation:fadein .3s}
+.dmsg.me{justify-content:flex-end}
+.dface img{width:46px;height:46px;display:block}
+.dbub{background:#fff;border-radius:22px;padding:10px 14px;font-size:21px;font-weight:700;line-height:1.3;box-shadow:0 5px 0 rgba(0,0,0,.1);max-width:82%;position:relative}
+.dmsg.npc .dbub{border-bottom-left-radius:6px}
+.dmsg.me .dbub{background:var(--green);border-bottom-right-radius:6px}
+.dbub .say.sm{width:38px;height:38px;font-size:20px;margin-left:6px;vertical-align:middle}
+.dbub .say.sm img{width:22px;height:22px}
+.dhint{width:34px;height:34px;border-radius:50%;background:var(--yellow);margin-left:4px;vertical-align:middle}
+.dhint img{width:20px;height:20px}
+.dvi{display:block;margin-top:4px;font-weight:600;font-size:16px;opacity:.7}
+.dvi[hidden]{display:none}
+.dchoices{display:flex;flex-direction:column;gap:10px;width:100%;max-width:560px}
+.dopt{background:#fff;border-radius:20px;font-size:21px;font-weight:800;padding:11px 18px;box-shadow:0 6px 0 rgba(0,0,0,.14);text-align:left}
+.dopt.good{background:var(--green);animation:pop .4s}
+.dopt.bad{background:#ffb0b0;animation:shake .4s}
+.dopt.hintme{animation:pulse 1s infinite}
