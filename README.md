@@ -50,7 +50,7 @@ legacy/index.html         bản mẫu đầu tiên (trò chơi đơn giản), ch
 - Xu dùng ở **Cửa hàng / phòng thay đồ** (nút "Cửa hàng" trên bản đồ hoặc bấm pill xu ở thanh trên): đổi bạn đồng hành, mũ, kính, khăn, đồ cầm tay, thú cưng, hào quang. Chạm một món để thử, đủ xu thì mua và tự mặc. Mỗi món hiện tên tiếng Anh (có đọc to) + nghĩa tiếng Việt.
 - Nhân vật có trang trí được vẽ bằng `public/js/avatar.js` (các lớp ảnh xếp chồng, vị trí theo % trong `public/css/shop.css`, class `.av-<slot>`).
 - **Thêm vật phẩm mới**: thêm một mục vào `items` trong `public/data/shop.json` (`id` duy nhất dạng `<slot>_<tên>`, `slot` là một id trong `slots`, `name` tiếng Anh, `vi`, `img` = mã Twemoji, `price`), rồi chạy `npm run assets` để tải hình, tải lại trang. Muốn thêm nhân vật miễn phí: thêm mã vào `freeBase`.
-- **Phụ huynh tặng xu**: ở màn "Phụ huynh" (nhập lại mật khẩu) có phần tặng xu kèm lời nhắn (tối đa `parentGiftMax`/lần, `parentGiftDailyMax`/ngày). Lần sau bé vào bản đồ sẽ thấy hộp "Ba mẹ tặng bạn!" (lời nhắn hiển thị dạng chữ thuần), bấm "Cảm ơn ba mẹ" thì không hiện lại.
+- **Tài khoản phụ huynh**: nút "Phụ huynh" trên bản đồ → lần đầu **tạo tài khoản phụ huynh** riêng (tên đăng nhập + mật khẩu ≥ 6 ký tự, khác mật khẩu của bé; mỗi bé một tài khoản phụ huynh), các lần sau **đăng nhập tài khoản phụ huynh** (phiên riêng 30 phút, sai 5 lần bị khóa 5 phút). Đăng nhập rồi mới xem được tiến độ và tặng xu (tối đa `parentGiftMax`/lần, `parentGiftDailyMax`/ngày) kèm lời nhắn. Lần sau bé vào bản đồ sẽ thấy hộp "Ba mẹ tặng bạn!" (lời nhắn hiển thị dạng chữ thuần), bấm "Cảm ơn ba mẹ" thì không hiện lại.
 
 ## Luật chơi/mở khóa
 

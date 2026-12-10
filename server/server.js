@@ -28,6 +28,10 @@ db.exec(`
     id INTEGER PRIMARY KEY, user_id INTEGER NOT NULL, ts INTEGER NOT NULL, delta INTEGER NOT NULL, reason TEXT NOT NULL);
   CREATE INDEX IF NOT EXISTS tx_user ON tx(user_id, id);
   CREATE INDEX IF NOT EXISTS gifts_user ON gifts(user_id, id);
+  CREATE TABLE IF NOT EXISTS parents(
+    id INTEGER PRIMARY KEY, user_id INTEGER UNIQUE NOT NULL, username TEXT UNIQUE NOT NULL, name TEXT NOT NULL,
+    salt TEXT NOT NULL, hash TEXT NOT NULL, created INTEGER NOT NULL);
+  CREATE TABLE IF NOT EXISTS parent_sessions(token TEXT PRIMARY KEY, parent_id INTEGER NOT NULL, created INTEGER NOT NULL);
 `);
 
 const AVATARS = ['1f43b', '1f43c', '1f98a', '1f438', '1f42f', '1f428'];
@@ -130,9 +134,22 @@ function inventoryOf(uid) {
   return { owned: db.prepare('SELECT item_id FROM inventory WHERE user_id=? ORDER BY rowid').all(uid).map(r => r.item_id), equipped: eq };
 }
 const avatarOf = uid => db.prepare('SELECT id, username, name, avatar FROM users WHERE id=?').get(uid);
-function parentOk(uid, pw) {
-  const u = db.prepare('SELECT salt, hash FROM users WHERE id=?').get(uid);
-  return crypto.timingSafeEqual(Buffer.from(hash(String(pw || ''), u.salt), 'hex'), Buffer.from(u.hash, 'hex'));
+// Phụ huynh có tài khoản riêng (bảng parents), gắn với đúng một tài khoản của bé. Phiên phụ huynh (cookie psid) tách khỏi phiên của bé và ngắn hạn.
+const PARENT_SESSION_MS = 30 * 60 * 1000;
+const parentFails = new Map(); // parent username -> {n, until}: khóa tạm khi sai mật khẩu nhiều lần
+const parentCookie = (v, age) => `psid=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${COOKIE_SECURE}`;
+function parentOf(req, uid) { // phụ huynh đang đăng nhập và đúng là phụ huynh của bé uid
+  const t = cookies(req).psid;
+  if (!t) return null;
+  const s = db.prepare('SELECT parent_id, created FROM parent_sessions WHERE token=?').get(t);
+  if (!s || Date.now() - s.created > PARENT_SESSION_MS) return null;
+  return db.prepare('SELECT id, name, username FROM parents WHERE id=? AND user_id=?').get(s.parent_id, uid) || null;
+}
+function startParentSession(res, parentId, extra) {
+  const token = crypto.randomBytes(32).toString('hex');
+  db.prepare('DELETE FROM parent_sessions WHERE created<?').run(Date.now() - PARENT_SESSION_MS);
+  db.prepare('INSERT INTO parent_sessions(token,parent_id,created) VALUES(?,?,?)').run(token, parentId, Date.now());
+  send(res, 200, { ok: true, ...extra }, { 'Set-Cookie': parentCookie(token, PARENT_SESSION_MS / 1000) });
 }
 function startSession(res, uid, user) {
   const token = crypto.randomBytes(32).toString('hex');
@@ -331,7 +348,9 @@ async function api(req, res, url) {
   if (route === 'POST /api/logout') {
     const t = cookies(req).sid;
     if (t) db.prepare('DELETE FROM sessions WHERE token=?').run(t);
-    return send(res, 200, { ok: true }, { 'Set-Cookie': `sid=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0${COOKIE_SECURE}` });
+    const pt = cookies(req).psid;
+    if (pt) db.prepare('DELETE FROM parent_sessions WHERE token=?').run(pt);
+    return send(res, 200, { ok: true }, { 'Set-Cookie': [`sid=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0${COOKIE_SECURE}`, parentCookie('', 0)] });
   }
 
   const user = getUser(req);
@@ -425,11 +444,51 @@ async function api(req, res, url) {
     return send(res, 200, { wallet: walletOf(user.id) });
   }
 
-  // Báo cáo cho phụ huynh: cần đăng nhập + nhập lại mật khẩu
-  if (route === 'POST /api/parent/gift') {
+  /* ----- tài khoản phụ huynh ----- */
+  if (route === 'GET /api/parent/status') {
+    const row = db.prepare('SELECT id, name FROM parents WHERE user_id=?').get(user.id), p = parentOf(req, user.id);
+    return send(res, 200, { registered: !!row, loggedIn: !!p, name: p?.name || null });
+  }
+  if (route === 'POST /api/parent/register') {
     if (limited(req)) return send(res, 429, { error: 'Thử lại sau ít phút nhé.' });
     const b = await body(req);
-    if (!parentOk(user.id, b.password)) return send(res, 401, { error: 'Mật khẩu chưa đúng.' });
+    const username = String(b.username || '').trim().toLowerCase(), pw = String(b.password || '');
+    const name = String(b.name || '').trim().slice(0, 30) || 'Phụ huynh';
+    if (db.prepare('SELECT 1 FROM parents WHERE user_id=?').get(user.id)) return send(res, 409, { error: 'Bé đã có tài khoản phụ huynh rồi. Hãy đăng nhập.' });
+    if (!/^[a-z0-9_.@-]{4,40}$/.test(username)) return send(res, 400, { error: 'Tên đăng nhập 4–40 ký tự: chữ không dấu, số, . _ - @' });
+    if (pw.length < 6 || pw.length > 64) return send(res, 400, { error: 'Mật khẩu phụ huynh cần từ 6 ký tự.' });
+    const child = db.prepare('SELECT salt, hash FROM users WHERE id=?').get(user.id);
+    if (crypto.timingSafeEqual(Buffer.from(hash(pw, child.salt), 'hex'), Buffer.from(child.hash, 'hex'))) return send(res, 400, { error: 'Mật khẩu phụ huynh phải khác mật khẩu của bé.' });
+    if (db.prepare('SELECT 1 FROM parents WHERE username=?').get(username)) return send(res, 409, { error: 'Tên đăng nhập này đã có người dùng.' });
+    const salt = crypto.randomBytes(16).toString('hex');
+    const r = db.prepare('INSERT INTO parents(user_id,username,name,salt,hash,created) VALUES(?,?,?,?,?,?)').run(user.id, username, name, salt, hash(pw, salt), Date.now());
+    return startParentSession(res, Number(r.lastInsertRowid), { name });
+  }
+  if (route === 'POST /api/parent/login') {
+    if (limited(req)) return send(res, 429, { error: 'Thử lại sau ít phút nhé.' });
+    const b = await body(req), username = String(b.username || '').trim().toLowerCase();
+    const fk = user.id + ':' + username, f = parentFails.get(fk) || { n: 0, until: 0 };
+    if (f.until > Date.now()) return send(res, 429, { error: 'Sai nhiều lần quá. Thử lại sau vài phút nhé.' });
+    const row = db.prepare('SELECT * FROM parents WHERE username=? AND user_id=?').get(username, user.id);
+    const ok = row && crypto.timingSafeEqual(Buffer.from(hash(String(b.password || ''), row.salt), 'hex'), Buffer.from(row.hash, 'hex'));
+    if (!ok) {
+      f.n++; if (f.n >= 5) { f.until = Date.now() + 5 * 60000; f.n = 0; }
+      parentFails.set(fk, f);
+      return send(res, 401, { error: 'Sai tên đăng nhập hoặc mật khẩu phụ huynh.' });
+    }
+    parentFails.delete(fk);
+    return startParentSession(res, row.id, { name: row.name });
+  }
+  if (route === 'POST /api/parent/logout') {
+    const pt = cookies(req).psid;
+    if (pt) db.prepare('DELETE FROM parent_sessions WHERE token=?').run(pt);
+    return send(res, 200, { ok: true }, { 'Set-Cookie': parentCookie('', 0) });
+  }
+
+  // Tiến độ và tặng xu: chỉ khi đã đăng nhập tài khoản phụ huynh của bé này
+  if (route === 'POST /api/parent/gift') {
+    const b = await body(req);
+    if (!parentOf(req, user.id)) return send(res, 401, { error: 'Hãy đăng nhập tài khoản phụ huynh.', code: 'parent_auth' });
     const E = shop().data.economy;
     const coins = typeof b.coins === 'number' ? b.coins : NaN;
     if (!Number.isInteger(coins) || coins < 1 || coins > E.parentGiftMax) return send(res, 400, { error: `Số xu phải từ 1 đến ${E.parentGiftMax}.` });
@@ -448,9 +507,7 @@ async function api(req, res, url) {
   }
 
   if (route === 'POST /api/parent/report') {
-    if (limited(req)) return send(res, 429, { error: 'Thử lại sau ít phút nhé.' });
-    const b = await body(req);
-    if (!parentOk(user.id, b.password)) return send(res, 401, { error: 'Mật khẩu chưa đúng.' });
+    if (!parentOf(req, user.id)) return send(res, 401, { error: 'Hãy đăng nhập tài khoản phụ huynh.', code: 'parent_auth' });
     const u = db.prepare('SELECT * FROM users WHERE id=?').get(user.id);
     const wd = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/worlds.json'), 'utf8')); // đọc lại để theo kịp thế giới mới
     const pr = db.prepare('SELECT data, updated FROM progress WHERE user_id=?').get(user.id);
