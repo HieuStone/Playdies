@@ -2,7 +2,7 @@ import { api } from './api.js';
 import { $, $$, tw, rnd, sleep, confetti, starsHtml } from './ui.js';
 import { sfx, speak } from './audio.js';
 import { playQuest } from './quests.js';
-import { openParent } from './parent.js';
+import { parentAuth, parentHome } from './parent.js';
 import { avatarHtml, setShopItems } from './avatar.js';
 import { openShop } from './shop.js';
 import { skateScreen } from './games.js';
@@ -57,35 +57,27 @@ const guideHtml = (img, text, sm = false) =>
 const credit = '<div class="credit">Hình ảnh: Twemoji © Twitter, Inc. &amp; contributors – CC-BY 4.0</div>';
 
 /* ---------- đăng nhập / đăng ký ---------- */
-function authScreen(mode = 'login') {
-  const AVATARS = S.shop.freeBase;
-  let avatar = AVATARS[0];
+const parentCtx = () => ({ screen, onChildLogin: () => authScreen(), onLogout: () => authScreen() });
+function authScreen() {
   const el = screen(`
     <h1>${tw('1f43b')} Pippo Adventure</h1>
     ${guideHtml('1f43b', 'Chào bạn! Đăng nhập để cùng Pippo phiêu lưu nhé!')}
     <div class="panel">
-      <div class="tabs"><button class="tab ${mode === 'login' ? 'on' : ''}" data-m="login">Đăng nhập</button>
-        <button class="tab ${mode === 'register' ? 'on' : ''}" data-m="register">Tạo tài khoản</button></div>
+      <div class="tabs"><button class="tab on">Bé đăng nhập</button><button class="tab" id="tpar">Phụ huynh</button></div>
       <form id="f" autocomplete="off">
-        ${mode === 'register' ? `<label>Bé tên là gì?</label><input id="name" maxlength="20" placeholder="Ví dụ: Na">
-          <label>Chọn bạn đồng hành</label><div class="avatars">${AVATARS.map((a, i) => `<button type="button" class="av ${i ? '' : 'on'}" data-a="${a}">${tw(a)}</button>`).join('')}</div>` : ''}
-        <label>Tên đăng nhập</label><input id="u" autocapitalize="none" maxlength="20" placeholder="chữ không dấu, số">
-        <label>Mật khẩu</label><input id="p" type="password" maxlength="64" placeholder="ít nhất 4 ký tự">
+        <label>Tên đăng nhập</label><input id="u" autocapitalize="none" maxlength="20" placeholder="tên đăng nhập của bé">
+        <label>Mật khẩu</label><input id="p" type="password" maxlength="64" placeholder="mật khẩu của bé">
         <div class="err" id="err"></div>
-        <div class="row"><button class="btn green" id="go">${mode === 'login' ? 'Vào chơi ▶' : 'Bắt đầu ▶'}</button></div>
+        <div class="row"><button class="btn green" id="go">Vào chơi ▶</button></div>
+        <p class="par-note"><small>Chưa có tài khoản? Nhờ ba mẹ vào mục <b>Phụ huynh</b> để tạo tài khoản cho bé nhé.</small></p>
       </form>
     </div>${credit}`);
-  $$('.tab', el).forEach(t => t.onclick = () => authScreen(t.dataset.m));
-  $$('.av', el).forEach(b => b.onclick = () => { avatar = b.dataset.a; $$('.av', el).forEach(x => x.classList.toggle('on', x === b)); sfx.tap(); });
+  $('#tpar', el).onclick = () => parentAuth(parentCtx());
   $('#f', el).onsubmit = async e => {
     e.preventDefault();
     const btn = $('#go', el); btn.disabled = true;
-    try {
-      const u = $('#u', el).value, p = $('#p', el).value;
-      const r = mode === 'login' ? await api.login(u, p)
-        : await api.register({ username: u, password: p, name: $('#name', el).value, avatar });
-      setSession(r); sfx.good(); home();
-    } catch (err) { $('#err', el).textContent = err.message; btn.disabled = false; sfx.bad(); }
+    try { setSession(await api.login($('#u', el).value, $('#p', el).value)); sfx.good(); home(); }
+    catch (err) { $('#err', el).textContent = err.message; btn.disabled = false; sfx.bad(); }
   };
 }
 
@@ -126,9 +118,7 @@ function mapScreen() {
     }).join('')}</div>
     <div class="row"><button class="btn blue" id="book">${tw('1f4d2')} Sổ từ vựng</button>
       <button class="btn pink" id="shopbtn">Cửa hàng ${tw('1f6cd')}</button></div>
-    <div class="row"><button class="btn sm" id="parent">Phụ huynh 👪</button>
-      <button class="btn sm" id="out">Đăng xuất</button></div>${credit}`, 'sky', ['2601', '2600', '2601']);
-  $('#parent', el).onclick = () => openParent({ user: S.user, screen, onBack: backFromParent });
+    <div class="row"><button class="btn sm" id="out">Đăng xuất</button></div>${credit}`, 'sky', ['2601', '2600', '2601']);
   $('#skate', el).onclick = () => { sfx.tap(); skateScreen(gameCtx()); };
   $('#race', el).onclick = () => { sfx.tap(); raceHome(gameCtx()); };
   $('#shopbtn', el).onclick = () => { sfx.tap(); shopScreen(); };
@@ -153,10 +143,6 @@ function dailyCard() {
       <div class="dbar"><i style="width:${pct}%"></i></div></div></div>`;
 }
 
-async function backFromParent() { // phụ huynh có thể vừa tặng xu: đồng bộ lại ví
-  try { setSession(await api.me()); } catch { /* giữ dữ liệu cũ */ }
-  mapScreen();
-}
 function shopScreen() {
   openShop({ S, screen, bar, onBack: mapScreen, onLogout: () => { S.user = null; authScreen(); } });
 }
@@ -405,7 +391,10 @@ function bookScreen() {
     }
     S.joinCode = (new URLSearchParams(location.search).get('room') || '').trim().toUpperCase().slice(0, 4) || null;
     try { setSession(await api.me()); home(); }
-    catch { authScreen(); }
+    catch {
+      try { parentHome(parentCtx(), await api.parentMe()); } // chưa là bé đăng nhập: thử phiên phụ huynh
+      catch { authScreen(); }
+    }
   } catch (e) {
     console.error(e);
     app.innerHTML = '<div class="screen"><h2>Không tải được game. Hãy chạy server (npm start) rồi mở lại nhé.</h2></div>';

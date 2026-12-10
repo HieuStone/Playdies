@@ -8,7 +8,6 @@ async function call(method, url, data) {
   if (!r.ok) { const e = new Error(j.error || 'Có lỗi xảy ra'); e.status = r.status; e.code = j.code; throw e; }
   return j;
 }
-const fetchReport = () => call('POST', '/api/parent/report', {});
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const fmtDate = t => t ? new Date(t).toLocaleDateString('vi-VN') : '—';
 function ago(t) {
@@ -22,52 +21,91 @@ function ago(t) {
   return d < 30 ? `${d} ngày trước` : fmtDate(t);
 }
 
-// Tài khoản phụ huynh riêng: chưa có -> tạo; có rồi -> đăng nhập; đăng nhập xong mới xem được tiến độ và tặng xu.
-export async function openParent(ctx) {
-  let st;
-  try { st = await call('GET', '/api/parent/status'); } catch (e) { return ctx.onBack(); }
-  if (st.loggedIn) { try { return dashboard(ctx, await fetchReport()); } catch (e) { if (e.code !== 'parent_auth') return ctx.onBack(); } }
-  authForm(ctx, st.registered ? 'login' : 'register');
-}
+// Phụ huynh: đăng ký/đăng nhập tài khoản phụ huynh -> danh sách các bé -> tạo tài khoản cho bé, xem tiến độ, tặng quà.
+// ctx = { screen(html,bg,decor), onChildLogin() (quay về màn đăng nhập của bé), onLogout() }
+const AVATARS = ['1f43b', '1f43c', '1f98a', '1f438', '1f42f', '1f428'];
 
-function authForm(ctx, mode) {
+export function parentAuth(ctx, mode = 'login') {
   const reg = mode === 'register';
   const el = ctx.screen(`
-    <div class="topbar"><div class="grp"><button class="btn blue sm" id="back">◀ Quay lại</button></div></div>
-    <h1>👪 Dành cho phụ huynh</h1>
+    <h1>${tw('1f43b')} Pippo Adventure</h1>
     <div class="panel">
+      <div class="tabs"><button class="tab" id="tkid">Bé đăng nhập</button><button class="tab on">Phụ huynh</button></div>
+      <div class="tabs sub"><button class="tab ${reg ? '' : 'on'}" data-m="login">Đăng nhập</button><button class="tab ${reg ? 'on' : ''}" data-m="register">Tạo tài khoản phụ huynh</button></div>
       <form id="f" autocomplete="off">
-        <p class="par-note">${reg
-          ? `Tạo <b>tài khoản phụ huynh</b> riêng cho bé ${esc(ctx.user.name)}. Có tài khoản này mới xem được tiến độ học và tặng xu cho bé.`
-          : `Đăng nhập <b>tài khoản phụ huynh</b> để xem tiến độ học của bé ${esc(ctx.user.name)} và tặng xu.`}</p>
+        <p class="par-note">${reg ? 'Tạo tài khoản phụ huynh để <b>tạo tài khoản cho bé</b>, theo dõi tiến độ học và tặng quà.' : 'Đăng nhập để theo dõi việc học của các bé và tặng quà.'}</p>
         ${reg ? '<label>Tên phụ huynh (tùy chọn)</label><input id="pn" maxlength="30" placeholder="Ví dụ: Mẹ Na">' : ''}
-        <label>Tên đăng nhập phụ huynh</label><input id="pu" autocapitalize="none" maxlength="40" placeholder="chữ không dấu, số" autocomplete="off">
-        <label>Mật khẩu phụ huynh</label><input id="pp" type="password" maxlength="64" placeholder="${reg ? 'ít nhất 6 ký tự, khác mật khẩu của bé' : ''}" autocomplete="${reg ? 'new-password' : 'current-password'}">
+        <label>Tên đăng nhập</label><input id="pu" autocapitalize="none" maxlength="40" placeholder="chữ không dấu, số" autocomplete="username">
+        <label>Mật khẩu</label><input id="pp" type="password" maxlength="64" placeholder="${reg ? 'ít nhất 6 ký tự' : ''}" autocomplete="${reg ? 'new-password' : 'current-password'}">
         ${reg ? '<label>Nhập lại mật khẩu</label><input id="pp2" type="password" maxlength="64" autocomplete="new-password">' : ''}
         <div class="err" id="err"></div>
         <div class="row"><button class="btn green" id="go">${reg ? 'Tạo tài khoản ▶' : 'Đăng nhập ▶'}</button></div>
-        ${reg ? '<p class="par-note"><small>Hãy để phụ huynh tự đặt mật khẩu và đừng cho bé biết nhé.</small></p>' : ''}
       </form>
     </div>`);
-  $('#back', el).onclick = ctx.onBack;
+  $('#tkid', el).onclick = ctx.onChildLogin;
+  $$('.sub .tab', el).forEach(t => t.onclick = () => parentAuth(ctx, t.dataset.m));
   $('#f', el).onsubmit = async e => {
     e.preventDefault();
-    const err = $('#err', el), btn = $('#go', el);
-    const username = $('#pu', el).value, password = $('#pp', el).value;
+    const err = $('#err', el), btn = $('#go', el), username = $('#pu', el).value, password = $('#pp', el).value;
     if (reg && password !== $('#pp2', el).value) { err.textContent = 'Hai mật khẩu chưa giống nhau.'; return; }
     btn.disabled = true; err.textContent = '';
-    try {
-      await call('POST', reg ? '/api/parent/register' : '/api/parent/login', reg ? { username, password, name: $('#pn', el).value } : { username, password });
-      dashboard(ctx, await fetchReport());
-    } catch (x) { err.textContent = x.message; btn.disabled = false; }
+    try { parentHome(ctx, await call('POST', reg ? '/api/parent/register' : '/api/parent/login', reg ? { username, password, name: $('#pn', el).value } : { username, password })); }
+    catch (x) { err.textContent = x.message; btn.disabled = false; }
   };
   $('#pu', el).focus();
+}
+
+// data = { parent:{name,username}, children:[...] }
+export function parentHome(ctx, data) {
+  const kids = data.children;
+  const el = ctx.screen(`
+    <div class="topbar"><div class="grp"><span class="pill">👪 ${esc(data.parent.name)}</span></div>
+      <div class="grp"><button class="btn sm" id="out">Đăng xuất</button></div></div>
+    <h1>👪 Các bé của bạn</h1>
+    ${kids.length ? `<div class="par-kids">${kids.map(k => `<div class="par-kid" data-id="${k.id}">
+        <div class="par-kav">${tw(k.avatar)}</div>
+        <div class="par-kinfo"><b>${esc(k.name)}</b><small>Tên đăng nhập: ${esc(k.username)}</small>
+          <span>${tw('2b50')} ${k.totalStars} · ${tw('1f4d2')} ${k.wordsLearned} từ · ${tw('1fa99')} ${k.coins}</span>
+          <small>Chơi gần nhất: ${ago(k.lastPlayed)}</small></div>
+        <button class="btn green sm" data-id="${k.id}">Tiến độ & quà ▶</button></div>`).join('')}</div>`
+      : '<p class="par-note">Chưa có bé nào. Hãy tạo tài khoản cho bé bên dưới để bé bắt đầu chơi nhé!</p>'}
+    <h2>➕ Thêm bé</h2>
+    <form class="panel" id="af" autocomplete="off">
+      <p class="par-note">Tạo tài khoản cho bé. Bé dùng tên đăng nhập và mật khẩu này để vào chơi (bé không tự tạo tài khoản được).</p>
+      <label>Tên của bé</label><input id="cn" maxlength="20" placeholder="Ví dụ: Na">
+      <label>Chọn bạn đồng hành</label><div class="avatars">${AVATARS.map((a, i) => `<button type="button" class="av ${i ? '' : 'on'}" data-a="${a}">${tw(a)}</button>`).join('')}</div>
+      <label>Tên đăng nhập của bé</label><input id="cu" autocapitalize="none" maxlength="20" placeholder="chữ không dấu, số" autocomplete="off">
+      <label>Mật khẩu của bé</label><input id="cp" type="text" maxlength="64" placeholder="ít nhất 4 ký tự, dễ nhớ" autocomplete="off">
+      <div class="err" id="aerr"></div>
+      <div class="row"><button class="btn green" id="ago">Tạo tài khoản cho bé ▶</button></div>
+    </form>
+    <details class="panel par-link"><summary>Bé đã có tài khoản từ trước?</summary>
+      <form id="lf" autocomplete="off"><p class="par-note">Nhập tên đăng nhập và mật khẩu hiện tại của bé để đưa bé vào danh sách của bạn.</p>
+        <input id="lu" placeholder="Tên đăng nhập của bé" autocapitalize="none"><label>Mật khẩu của bé</label><input id="lp" type="password" autocomplete="off">
+        <div class="err" id="lerr"></div><div class="row"><button class="btn blue">Thêm bé ▶</button></div></form></details>`);
+  let avatar = AVATARS[0];
+  $$('.av', el).forEach(b => b.onclick = () => { avatar = b.dataset.a; $$('.av', el).forEach(x => x.classList.toggle('on', x === b)); });
+  $('#out', el).onclick = async () => { try { await call('POST', '/api/parent/logout'); } catch { /* bỏ qua */ } ctx.onLogout(); };
+  $$('.par-kid .btn', el).forEach(b => b.onclick = () => childDashboard(ctx, data, +b.dataset.id));
+  const submit = (formId, btnSel, errId, url, getBody) => $(formId, el).onsubmit = async e => {
+    e.preventDefault();
+    const err = $(errId, el), btn = $(btnSel, el); err.textContent = ''; btn.disabled = true;
+    try { const r = await call('POST', url, getBody()); parentHome(ctx, { ...data, children: r.children }); }
+    catch (x) { if (x.status === 401) return parentAuth(ctx); err.textContent = x.message; btn.disabled = false; }
+  };
+  submit('#af', '#ago', '#aerr', '/api/parent/children', () => ({ name: $('#cn', el).value, avatar, username: $('#cu', el).value, password: $('#cp', el).value }));
+  submit('#lf', '#lf .btn', '#lerr', '/api/parent/children/link', () => ({ username: $('#lu', el).value, password: $('#lp', el).value }));
+}
+
+async function childDashboard(ctx, data, childId) {
+  try { dashboard(ctx, data, await call('POST', '/api/parent/report', { child: childId }), childId); }
+  catch (e) { if (e.status === 401) return parentAuth(ctx); parentHome(ctx, data); }
 }
 
 const fmtTime = t => new Date(t).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false });
 const fmtDay = k => k ? k.split('-').reverse().join('/') : 'chưa có';
 
-function dashboard(ctx, r) {
+function dashboard(ctx, data, r, childId) {
   const worldHtml = w => {
     const pct = w.maxStars ? Math.round(w.stars / w.maxStars * 100) : 0;
     return `<div class="par-world ${w.theme || ''}">
@@ -82,7 +120,7 @@ function dashboard(ctx, r) {
   };
   const el = ctx.screen(`
     <div class="topbar"><div class="grp"><button class="btn blue sm" id="back">◀ Quay lại</button></div>
-      <div class="grp"><span class="pill">${tw(r.avatar)} ${esc(r.name)}</span><button class="btn sm" id="plogout">Đăng xuất PH</button></div></div>
+      <div class="grp"><span class="pill">${tw(r.avatar)} ${esc(r.name)}</span></div></div>
     <h1>👪 Tiến độ của bé ${esc(r.name)}</h1>
     <div class="par-cards">
       <div class="par-card">${tw('2b50')}<b>${r.totalStars}</b><span>Tổng số sao</span></div>
@@ -113,7 +151,10 @@ function dashboard(ctx, r) {
       ? `<p class="par-note">Bấm vào từ để nghe phát âm và cùng bé luyện lại nhé.</p>
          <div class="par-wl">${r.weakWords.map(w => `<button class="par-w" data-en="${esc(w.en)}">${tw('1f50a')}<b>${esc(w.en)}</b><small>sai ${w.miss} · đúng ${w.ok}</small></button>`).join('')}</div>`
       : `<p class="par-note">Chưa có từ nào bé hay sai. Giỏi quá!</p>`}</div>
-    <div class="row"><button class="btn" id="back2">◀ Quay lại bản đồ</button></div>`);
+    <details class="panel par-link"><summary>Đổi mật khẩu cho bé</summary>
+      <form id="pwf" autocomplete="off"><input id="np" type="text" maxlength="64" placeholder="Mật khẩu mới (ít nhất 4 ký tự)" autocomplete="off">
+        <div class="err" id="perr"></div><div class="par-ok" id="pok"></div><div class="row"><button class="btn blue sm">Đổi mật khẩu</button></div></form></details>
+    <div class="row"><button class="btn" id="back2">◀ Về danh sách các bé</button></div>`);
   const renderTx = list => {
     const box = $('#txl', el); box.textContent = '';
     if (!list.length) { box.innerHTML = '<p class="par-note">Chưa có hoạt động nào.</p>'; return; }
@@ -137,18 +178,23 @@ function dashboard(ctx, r) {
     btn.disabled = true;
     try {
       const res = await fetch('/api/parent/gift', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ coins, message: $('#gm', el).value }) });
+        body: JSON.stringify({ child: childId, coins, message: $('#gm', el).value }) });
       const j = await res.json().catch(() => ({}));
-      if (res.status === 401 && j.code === 'parent_auth') return authForm(ctx, 'login');
+      if (res.status === 401) return parentAuth(ctx);
       if (!res.ok) throw new Error(j.error || 'Có lỗi xảy ra');
       ok.textContent = `Đã tặng ${coins} xu cho bé ${r.name}!`;
       $('#gc', el).value = ''; $('#gm', el).value = '';
-      const r2 = await fetchReport();
+      const r2 = await call('POST', '/api/parent/report', { child: childId });
       $('#coins', el).textContent = r2.coins; renderTx(r2.recentTx || []);
     } catch (x) { err.textContent = x.message; }
     btn.disabled = false;
   };
-  $('#back', el).onclick = $('#back2', el).onclick = ctx.onBack;
-  $('#plogout', el).onclick = async () => { try { await call('POST', '/api/parent/logout'); } catch { /* bỏ qua */ } ctx.onBack(); };
+  $('#back', el).onclick = $('#back2', el).onclick = () => parentHome(ctx, data);
+  
   $$('.par-w', el).forEach(b => b.onclick = () => speak(b.dataset.en));
+  $('#pwf', el).onsubmit = async e => {
+    e.preventDefault(); $('#perr', el).textContent = ''; $('#pok', el).textContent = '';
+    try { await call('POST', '/api/parent/children/password', { child: childId, password: $('#np', el).value }); $('#pok', el).textContent = 'Đã đổi mật khẩu cho bé.'; $('#np', el).value = ''; }
+    catch (x) { if (x.status === 401) return parentAuth(ctx); $('#perr', el).textContent = x.message; }
+  };
 }

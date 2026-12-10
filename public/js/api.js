@@ -11,7 +11,7 @@ async function call(method, url, data) {
 export const api = {
   me: () => call('GET', '/api/me'),
   login: (username, password) => call('POST', '/api/login', { username, password }),
-  register: d => call('POST', '/api/register', d),
+  parentMe: () => call('GET', '/api/parent/me'),
   logout: () => call('POST', '/api/logout'),
   quest: d => call('POST', '/api/quest', d),
   claimDaily: () => call('POST', '/api/daily/claim'),
