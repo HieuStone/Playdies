@@ -155,7 +155,7 @@ function awardGame(uid, want, label) {
 const worldById = id => worlds.worlds.find(w => w.id === id);
 const topicInfo = id => { const w = worldById(id); return w ? { id: w.id, name: w.name, vi: w.vi, img: w.guide.img, grade: w.grade || 0 } : null; };
 
-const RACE = { MAX: 6, TOTAL: 10, LOCK_MS: Number(process.env.RACE_LOCK_MS) || 2500, COUNTDOWN_MS: 3500, GRACE_MS: 30000, MAX_MS: 5 * 60000 };
+const RACE = { MAX: 8, TOTAL: 10, LOCK_MS: Number(process.env.RACE_LOCK_MS) || 2500, COUNTDOWN_MS: 3500, GRACE_MS: 30000, MAX_MS: 5 * 60000 };
 const rooms = new Map(), roomOf = new Map(); // code -> room, userId -> code
 const CODE_CH = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
 function newCode() { for (;;) { const c = Array.from({ length: 4 }, () => CODE_CH[crypto.randomInt(CODE_CH.length)]).join(''); if (!rooms.has(c)) return c; } }

@@ -76,7 +76,7 @@ export async function mountRace3d(host, players, total, ownId, lockMs = 2500) {
 
   /* ----- nhân vật ----- */
   const runners = new Map();
-  const scaleOf = nLane <= 2 ? .9 : nLane <= 4 ? .72 : .58;
+  const scaleOf = nLane <= 2 ? .9 : nLane <= 4 ? .72 : nLane <= 6 ? .58 : .5;
   function addRunner(p, lane) {
     const g = grp(), hero = grp(), rig = grp(); g.add(hero); hero.add(rig); hero.rotation.y = 1.15;
     const c = buildChar(K, p.avatar), parts = c.parts, ch = c.g; rig.add(ch); K.outline(ch);

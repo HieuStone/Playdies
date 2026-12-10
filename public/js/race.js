@@ -86,7 +86,7 @@ function raceRoom(ctx, code) {
       <div class="panel gm-room">
         <div class="gm-code" title="Mã phòng">${R.code}</div>
         <div class="row"><button class="btn pink sm" id="cp">${tw('1f517')} Chép liên kết mời bạn</button></div>
-        <small class="gm-note">Bạn bè mở game, bấm "Chạy đua" rồi nhập mã <b>${R.code}</b> (tối đa 6 người).</small>
+        <small class="gm-note">Bạn bè mở game, bấm "Chạy đua" rồi nhập mã <b>${R.code}</b> (tối đa 8 người).</small>
         <div class="gm-players">${R.players.map(p => `<div class="gm-pl ${p.connected ? '' : 'off'}">
           <div class="gm-pav">${avatarHtml(p.avatar, p.equipped, { size: '58px' })}</div><b>${esc(p.name)}</b>${p.id === R.host ? `<span class="gm-host">${tw('1f451')}</span>` : ''}</div>`).join('')}</div>
         <div class="gm-topiclbl">Chủ đề: <b>${topicLabel(R.topic)}</b></div>
@@ -121,7 +121,7 @@ function raceRoom(ctx, code) {
     const el = screen(`
       ${bar(`<button class="btn blue sm" id="back">✖ Rời đua</button>`, true)}
       <div class="gm-rhead"><span>${topicLabel(topic)}</span><b id="tm">0.0s</b></div>
-      <div class="gm-r3d" id="r3d" style="height:${Math.round(Math.min(440, Math.max(300, innerWidth / 2.6)))}px"></div>
+      <div class="gm-r3d" id="r3d" style="height:${Math.round(Math.min(580, Math.max(300, innerWidth / 2.6) + Math.max(0, R.players.length - 4) * 48))}px"></div>
       <div class="gm-lanes">${lanesHtml()}</div>
       <div id="qw" class="gm-qwrap"></div><div class="gm-count" id="cd"></div>`, 'sky', ['2601']);
     $('#back', el).onclick = () => { if (confirm('Rời cuộc đua nhé?')) leave(); };

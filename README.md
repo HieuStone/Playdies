@@ -77,7 +77,7 @@ legacy/index.html         bản mẫu đầu tiên (trò chơi đơn giản), ch
 ## Chế độ chơi (trên bản đồ)
 
 - **Trượt patin** (`public/js/games.js`): nhân vật trượt trên đường, gặp chướng ngại vật thì dừng lại trả lời 1 câu tiếng Anh (hình→từ, nghĩa→từ, nghe-tìm hình, điền câu, hội thoại) rồi nhảy qua. Chọn một thế giới làm chủ đề hoặc ngẫu nhiên; 10 chướng ngại vật; sao theo số lần sai (≤1 sai = 3 sao). Kết quả gửi `POST /api/skate/finish`, từ đúng/sai được ghi vào sổ ôn.
-- **Chạy đua nhiều người** (`public/js/race.js`, `raceApi` trong `server/server.js`): tạo phòng (mã 4 ký tự, hoặc liên kết `/?room=MÃ`), chủ phòng chọn chủ đề/ngẫu nhiên rồi bắt đầu (tối đa 6 người). Mọi người nhận cùng 10 câu; **server giữ đáp án và tính giờ** (kênh SSE `GET /api/race/events`, trả lời `POST /api/race/answer`). Sai bị khóa 2,5 giây; về đích sớm hơn = hạng cao hơn. Phòng một người không có xu.
+- **Chạy đua nhiều người** (`public/js/race.js`, `raceApi` trong `server/server.js`): tạo phòng (mã 4 ký tự, hoặc liên kết `/?room=MÃ`), chủ phòng chọn chủ đề/ngẫu nhiên rồi bắt đầu (tối đa 8 người). Mọi người nhận cùng 10 câu; **server giữ đáp án và tính giờ** (kênh SSE `GET /api/race/events`, trả lời `POST /api/race/answer`). Sai bị khóa 2,5 giây; về đích sớm hơn = hạng cao hơn. Phòng một người không có xu.
 - Xu từ trò chơi: `skateRunCoins`, `raceRankCoins`, `raceFinishCoins` và trần `gameDailyCap`/ngày trong `shop.json`.
 - Câu hỏi sinh bởi `public/js/qbank.js` (dùng chung trình duyệt + server) từ từ vựng, mẫu câu và hội thoại của thế giới, nên thế giới mới tự có câu hỏi cho cả hai chế độ.
 - Phòng đua nằm trong bộ nhớ server (khởi động lại là mất phòng); chạy nhiều tiến trình thì cần sticky session hoặc đưa phòng ra Redis.
