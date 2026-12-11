@@ -1,48 +1,49 @@
-# Triển khai lên web
+﻿# Triá»ƒn khai lÃªn web
 
-Game cần **một tiến trình Node chạy liên tục** (SQLite + phòng chạy đua giữ trong bộ nhớ + SSE), nên dùng VPS/VM hoặc dịch vụ chạy container có ổ đĩa bền. Không hợp với hosting tĩnh hay serverless (Vercel/Netlify).
+Game cáº§n **má»™t tiáº¿n trÃ¬nh Node cháº¡y liÃªn tá»¥c** (SQLite + phÃ²ng cháº¡y Ä‘ua giá»¯ trong bá»™ nhá»› + SSE), nÃªn dÃ¹ng VPS/VM hoáº·c dá»‹ch vá»¥ cháº¡y container cÃ³ á»• Ä‘Ä©a bá»n. KhÃ´ng há»£p vá»›i hosting tÄ©nh hay serverless (Vercel/Netlify).
 
-## Cách 1: VPS + Docker (khuyến nghị)
+## CÃ¡ch 1: VPS + Docker (khuyáº¿n nghá»‹)
 
-1. Trỏ bản ghi DNS `A` của tên miền về IP VPS; mở cổng 80/443.
-2. Cài Docker, rồi:
+1. Trá» báº£n ghi DNS `A` cá»§a tÃªn miá»n vá» IP VPS; má»Ÿ cá»•ng 80/443.
+2. CÃ i Docker, rá»“i:
    ```
    git clone https://github.com/HieuStone/Playdies.git && cd Playdies
-   cp .env.example .env      # sửa DOMAIN=tên-miền-của-bạn
+   cp .env.example .env      # sá»­a DOMAIN=tÃªn-miá»n-cá»§a-báº¡n
    docker compose up -d --build
    ```
-   Caddy tự lấy chứng chỉ HTTPS. Cookie `Secure` và `TRUST_PROXY` đã bật sẵn trong Dockerfile.
-3. Cập nhật: `git pull && docker compose up -d --build`.
-4. Sao lưu: tắt app (`docker compose stop app`) rồi chép file `data.db` trong volume `data`, ví dụ
+   Caddy tá»± láº¥y chá»©ng chá»‰ HTTPS. Cookie `Secure` vÃ  `TRUST_PROXY` Ä‘Ã£ báº­t sáºµn trong Dockerfile.
+3. Cáº­p nháº­t: `git pull && docker compose up -d --build`.
+4. Sao lÆ°u: táº¯t app (`docker compose stop app`) rá»“i chÃ©p file `data.db` trong volume `data`, vÃ­ dá»¥
    `docker run --rm -v playdies_data:/d -v $PWD:/b alpine cp /d/data.db /b/data.db.bak`; xong `docker compose start app`.
 
-## Cách 2a: Render (tự deploy từ GitHub, có sẵn `render.yaml`)
+## CÃ¡ch 2a: Render (tá»± deploy tá»« GitHub, cÃ³ sáºµn `render.yaml`)
 
-1. Vào https://dashboard.render.com → **New → Blueprint** → kết nối GitHub và chọn repo `HieuStone/Playdies`.
-2. Render đọc `render.yaml`, tạo web service Docker + ổ đĩa 1GB gắn vào `/data`. Bấm **Apply**.
-3. Xong có địa chỉ `https://pippo-adventure.onrender.com`. Từ giờ mỗi lần `git push` lên `main`, Render tự build và deploy lại.
-4. Hiện `render.yaml` dùng gói **free**: không có ổ đĩa bền nên `data.db` (tài khoản, tiến độ) mất mỗi lần deploy hoặc khởi động lại; dịch vụ ngủ sau 15 phút không có người vào (lần mở đầu tiên chậm ~30 giây, phòng chạy đua đang mở cũng mất). Muốn giữ dữ liệu thì đổi `plan: starter` (khoảng 7 USD/tháng), bỏ chú thích khối `disk` và `DB_FILE: /data/data.db` trong `render.yaml`.
+1. VÃ o https://dashboard.render.com â†’ **New â†’ Blueprint** â†’ káº¿t ná»‘i GitHub vÃ  chá»n repo `HieuStone/Playdies`.
+2. Render Ä‘á»c `render.yaml`, táº¡o web service Docker + á»• Ä‘Ä©a 1GB gáº¯n vÃ o `/data`. Báº¥m **Apply**.
+3. Xong cÃ³ Ä‘á»‹a chá»‰ `https://pippo-adventure.onrender.com`. Tá»« giá» má»—i láº§n `git push` lÃªn `main`, Render tá»± build vÃ  deploy láº¡i.
+4. Hiá»‡n `render.yaml` dÃ¹ng gÃ³i **free**: khÃ´ng cÃ³ á»• Ä‘Ä©a bá»n nÃªn `data.db` (tÃ i khoáº£n, tiáº¿n Ä‘á»™) máº¥t má»—i láº§n deploy hoáº·c khá»Ÿi Ä‘á»™ng láº¡i; dá»‹ch vá»¥ ngá»§ sau 15 phÃºt khÃ´ng cÃ³ ngÆ°á»i vÃ o (láº§n má»Ÿ Ä‘áº§u tiÃªn cháº­m ~30 giÃ¢y, phÃ²ng cháº¡y Ä‘ua Ä‘ang má»Ÿ cÅ©ng máº¥t). Muá»‘n giá»¯ dá»¯ liá»‡u thÃ¬ Ä‘á»•i `plan: starter` (khoáº£ng 7 USD/thÃ¡ng), bá» chÃº thÃ­ch khá»‘i `disk` vÃ  `DB_FILE: /data/data.db` trong `render.yaml`.
 
-## Cách 2b: Dịch vụ container khác (Railway, Fly.io…)
+## CÃ¡ch 2b: Dá»‹ch vá»¥ container khÃ¡c (Railway, Fly.ioâ€¦)
 
-Trỏ vào repo (có sẵn `Dockerfile`), gắn **volume bền** vào `/data`, mở cổng 3000. Nền tảng tự cấp HTTPS; giữ nguyên biến `COOKIE_SECURE=1`, `TRUST_PROXY=1`. Chỉ chạy **1 instance** (phòng chạy đua nằm trong bộ nhớ).
+Trá» vÃ o repo (cÃ³ sáºµn `Dockerfile`), gáº¯n **volume bá»n** vÃ o `/data`, má»Ÿ cá»•ng 3000. Ná»n táº£ng tá»± cáº¥p HTTPS; giá»¯ nguyÃªn biáº¿n `COOKIE_SECURE=1`, `TRUST_PROXY=1`. Chá»‰ cháº¡y **1 instance** (phÃ²ng cháº¡y Ä‘ua náº±m trong bá»™ nhá»›).
 
-## Cách 3: Chạy trực tiếp (không Docker)
+## CÃ¡ch 3: Cháº¡y trá»±c tiáº¿p (khÃ´ng Docker)
 
-Node ≥ 22.5: `COOKIE_SECURE=1 TRUST_PROXY=1 PORT=3000 DB_FILE=/var/lib/pippo/data.db node server/server.js` bằng systemd/pm2, đặt nginx hoặc Caddy phía trước (nginx cần `proxy_buffering off;` cho `/api/race/events`).
+Node â‰¥ 22.5: `COOKIE_SECURE=1 TRUST_PROXY=1 PORT=3000 DB_FILE=/var/lib/pippo/data.db node server/server.js` báº±ng systemd/pm2, Ä‘áº·t nginx hoáº·c Caddy phÃ­a trÆ°á»›c (nginx cáº§n `proxy_buffering off;` cho `/api/race/events`).
 
-## Biến môi trường
+## Biáº¿n mÃ´i trÆ°á»ng
 
-| Biến | Ý nghĩa |
+| Biáº¿n | Ã nghÄ©a |
 |---|---|
-| `PORT` | cổng server (mặc định 3000) |
-| `DB_FILE` | đường dẫn SQLite, đặt trên ổ bền |
-| `COOKIE_SECURE=1` | cookie đăng nhập có cờ Secure (bắt buộc khi chạy HTTPS) |
-| `TRUST_PROXY=1` | tin `X-Forwarded-For` của proxy để giới hạn tốc độ theo IP thật |
+| `PORT` | cá»•ng server (máº·c Ä‘á»‹nh 3000) |
+| `DB_FILE` | Ä‘Æ°á»ng dáº«n SQLite, Ä‘áº·t trÃªn á»• bá»n |
+| `COOKIE_SECURE=1` | cookie Ä‘Äƒng nháº­p cÃ³ cá» Secure (báº¯t buá»™c khi cháº¡y HTTPS) |
+| `TRUST_PROXY=1` | tin `X-Forwarded-For` cá»§a proxy Ä‘á»ƒ giá»›i háº¡n tá»‘c Ä‘á»™ theo IP tháº­t |
 
 ## Chay tren may Windows + Cloudflare Tunnel
 
 - Server: `deploy\run-local.ps1` (cong 3010, TRUST_PROXY=1, COOKIE_SECURE=1)
 - Tunnel: `cloudflared tunnel run playdies` (config o `%USERPROFILE%\.cloudflared\config.yml`), dia chi https://playdies.eduzone.io.vn
-- Tu chay khi dang nhap Windows: Task Scheduler `Playdies-Server`, `Playdies-Tunnel`; sao luu 3h sang: `Playdies-Backup` (`deploy\backup.mjs` -> `backups/`, giu 14 ban)
+- Tu chay luc bat may (SYSTEM, khong can dang nhap; cai bang ``deploy\install-service.ps1`` quyen admin): Task Scheduler `Playdies-Server`, `Playdies-Tunnel`; sao luu 3h sang: `Playdies-Backup` (`deploy\backup.mjs` -> `backups/`, giu 14 ban)
 - Them ung dung khac: them 1 khoi `hostname/service` vao config.yml, roi `cloudflared tunnel route dns playdies app2.eduzone.io.vn`
+
