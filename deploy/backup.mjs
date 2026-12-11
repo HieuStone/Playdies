@@ -1,0 +1,13 @@
+﻿import { DatabaseSync } from 'node:sqlite';
+import fs from 'node:fs';
+import path from 'node:path';
+const root = path.resolve(import.meta.dirname, '..');
+const dir = path.join(root, 'backups');
+fs.mkdirSync(dir, { recursive: true });
+const d = new Date(), p = n => String(n).padStart(2, '0');
+const out = path.join(dir, `data-${d.getFullYear()}${p(d.getMonth()+1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}.db`);
+const db = new DatabaseSync(process.env.DB_FILE || path.join(root, 'data.db'));
+db.exec(`VACUUM INTO '${out.replace(/'/g, "''")}'`);
+const files = fs.readdirSync(dir).filter(f => /^data-.*\.db$/.test(f)).sort().reverse();
+for (const f of files.slice(14)) fs.unlinkSync(path.join(dir, f));
+console.log('backup ->', out);

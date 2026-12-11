@@ -39,3 +39,10 @@ Node ≥ 22.5: `COOKIE_SECURE=1 TRUST_PROXY=1 PORT=3000 DB_FILE=/var/lib/pippo/d
 | `DB_FILE` | đường dẫn SQLite, đặt trên ổ bền |
 | `COOKIE_SECURE=1` | cookie đăng nhập có cờ Secure (bắt buộc khi chạy HTTPS) |
 | `TRUST_PROXY=1` | tin `X-Forwarded-For` của proxy để giới hạn tốc độ theo IP thật |
+
+## Chay tren may Windows + Cloudflare Tunnel
+
+- Server: `deploy\run-local.ps1` (cong 3010, TRUST_PROXY=1, COOKIE_SECURE=1)
+- Tunnel: `cloudflared tunnel run playdies` (config o `%USERPROFILE%\.cloudflared\config.yml`), dia chi https://playdies.eduzone.io.vn
+- Tu chay khi dang nhap Windows: Task Scheduler `Playdies-Server`, `Playdies-Tunnel`; sao luu 3h sang: `Playdies-Backup` (`deploy\backup.mjs` -> `backups/`, giu 14 ban)
+- Them ung dung khac: them 1 khoi `hostname/service` vao config.yml, roi `cloudflared tunnel route dns playdies app2.eduzone.io.vn`
