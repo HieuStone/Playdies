@@ -47,3 +47,9 @@ Node â‰¥ 22.5: `COOKIE_SECURE=1 TRUST_PROXY=1 PORT=3000 DB_FILE=/var/lib/pip
 - Tu chay luc bat may (SYSTEM, khong can dang nhap; cai bang ``deploy\install-service.ps1`` quyen admin): Task Scheduler `Playdies-Server`, `Playdies-Tunnel`; sao luu 3h sang: `Playdies-Backup` (`deploy\backup.mjs` -> `backups/`, giu 14 ban)
 - Them ung dung khac: them 1 khoi `hostname/service` vao config.yml, roi `cloudflared tunnel route dns playdies app2.eduzone.io.vn`
 
+
+## Trang quan tri
+
+- Mo `/admin.html` (khong co link tu game). Tai khoan admin tao/dat lai mat khau bang: `node scripts/create-admin.mjs <ten>` (chay trong thu muc du an, nhap mat khau an).
+- Quan ly phu huynh, be: khoa/mo khoa, dat lai mat khau, cong/tru xu, doi phu huynh, xoa; nhat ky thao tac o tab Nhat ky.
+- Nen them Cloudflare Access cho duong dan `/admin*` va `/api/admin*` de co lop bao ve thu hai.

@@ -5,6 +5,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 import { buildQuestions, publicQuestion } from '../public/js/qbank.js';
+import { setupAdmin } from './admin.js';
 
 const PORT = process.env.PORT || 3000;
 const ROOT = path.resolve(import.meta.dirname, '../public');
@@ -78,12 +79,13 @@ function limited(req) {
   a.push(now); hits.set(ip, a);
   return a.length > (Number(process.env.RATE_MAX) || 15);
 }
+const clientIp = req => (TRUST_PROXY && String(req.headers['x-forwarded-for'] || '').split(',')[0].trim()) || req.socket.remoteAddress;
 function getUser(req) {
   const t = cookies(req).sid;
   if (!t) return null;
   const s = db.prepare('SELECT user_id, created FROM sessions WHERE token=?').get(t);
   if (!s || Date.now() - s.created > SESSION_MS) return null;
-  return db.prepare('SELECT id, username, name, avatar FROM users WHERE id=?').get(s.user_id);
+  return db.prepare('SELECT id, username, name, avatar FROM users WHERE id=? AND disabled=0').get(s.user_id) || null;
 }
 function getProgress(uid) {
   const r = db.prepare('SELECT data FROM progress WHERE user_id=?').get(uid);
@@ -152,7 +154,7 @@ function getParent(req) {
   if (!t) return null;
   const s = db.prepare('SELECT parent_id, created FROM parent_sessions WHERE token=?').get(t);
   if (!s || Date.now() - s.created > SESSION_MS) return null;
-  return db.prepare('SELECT id, username, name FROM parent_accounts WHERE id=?').get(s.parent_id) || null;
+  return db.prepare('SELECT id, username, name FROM parent_accounts WHERE id=? AND disabled=0').get(s.parent_id) || null;
 }
 function startParentSession(res, p) {
   const token = crypto.randomBytes(32).toString('hex');
@@ -363,8 +365,11 @@ function reportOf(c) {
     };
 }
 
+const adminApi = setupAdmin(db, { hash, send, body, cookies, limited, ip: clientIp, tx, addCoins, getWallet, reportOf, childrenOf, inventoryOf, COOKIE_SECURE, AVATARS });
+
 async function api(req, res, url) {
   const route = req.method + ' ' + url.pathname;
+  if (url.pathname.startsWith('/api/admin/')) return adminApi(req, res, url, route);
 
   // Bé không tự tạo tài khoản được: tài khoản của bé do phụ huynh tạo trong màn Phụ huynh (POST /api/parent/children)
   if (route === 'POST /api/register') return send(res, 403, { error: 'Tài khoản của bé do ba mẹ tạo. Hãy nhờ ba mẹ vào mục Phụ huynh nhé!' });
@@ -375,6 +380,7 @@ async function api(req, res, url) {
     const u = db.prepare('SELECT * FROM users WHERE username=?').get(String(b.username || '').trim().toLowerCase());
     const bad = () => send(res, 401, { error: 'Sai tên đăng nhập hoặc mật khẩu.' });
     if (!u) return bad();
+    if (u.disabled) return send(res, 403, { error: 'Tài khoản này đang bị khóa. Hãy nhờ ba mẹ nhé.' });
     const a = Buffer.from(hash(String(b.password || ''), u.salt), 'hex'), c = Buffer.from(u.hash, 'hex');
     if (!crypto.timingSafeEqual(a, c)) return bad();
     return startSession(res, u.id, { id: u.id, username: u.username, name: u.name, avatar: u.avatar });
@@ -410,6 +416,7 @@ async function api(req, res, url) {
     const ok = row && crypto.timingSafeEqual(Buffer.from(hash(String(b.password || ''), row.salt), 'hex'), Buffer.from(row.hash, 'hex'));
     if (!ok) { f.n++; if (f.n >= 5) { f.until = Date.now() + 5 * 60000; f.n = 0; } parentFails.set(fk, f); return send(res, 401, { error: 'Sai tên đăng nhập hoặc mật khẩu phụ huynh.' }); }
     parentFails.delete(fk);
+    if (row.disabled) return send(res, 403, { error: 'Tài khoản phụ huynh này đang bị khóa.' });
     return startParentSession(res, row);
   }
   if (route.startsWith('GET /api/parent/') || route.startsWith('POST /api/parent/')) {
